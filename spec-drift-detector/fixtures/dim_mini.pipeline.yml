@@ -1,0 +1,15 @@
+name: 'Dim_Mini'
+orientation: target
+sources:
+  s_wakr:
+    pipeline: !include ../../source/SAP_ECC/WAKR_promotions_v2.pipeline.yml
+schema:
+  columns:
+    - name: DimMiniKey
+      dataType: LongType
+    - name: PromotionID
+      dataType: StringType
+transformations:
+  - function:
+      module: dim_mini_transform
+      transformation: DimMini

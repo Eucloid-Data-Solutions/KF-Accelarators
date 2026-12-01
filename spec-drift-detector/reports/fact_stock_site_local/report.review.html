@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drift review</title><style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#e2e2e2;--hi:#c0362c;--med:#b8860b;--low:#888;
+--acc:#1f7a3d;--rej:#b23;--def:#5560d0;--focus:#e8f0ff}
+*{box-sizing:border-box}body{font:14px/1.4 system-ui,sans-serif;margin:0;color:var(--fg);background:var(--bg)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;z-index:5}
+.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.counts{margin-left:auto;font-variant-numeric:tabular-nums}
+select,input{font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:4px}
+main{padding:8px 16px;max-width:1100px}
+.row{border-bottom:1px solid var(--line);padding:8px 6px}
+.row.focus{background:var(--focus)}
+.row .line{display:flex;gap:8px;align-items:center;cursor:pointer}
+.chip{font-size:11px;padding:1px 6px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}
+.sev-high{color:var(--hi);border-color:var(--hi)}.sev-medium{color:var(--med)}.sev-low{color:var(--low)}
+.col{font-weight:600}.meta{color:var(--muted);font-size:12px}
+.actions{margin-left:auto;display:flex;gap:4px}
+button.act{border:1px solid var(--line);background:#fafafa;border-radius:4px;padding:3px 8px;cursor:pointer}
+button.act.on-accept{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.act.on-reject{background:var(--rej);color:#fff;border-color:var(--rej)}
+button.act.on-defer{background:var(--def);color:#fff;border-color:var(--def)}
+.detail{display:none;margin:6px 0 2px;padding:8px;background:#fafafa;border:1px solid var(--line);border-radius:4px}
+.row.open .detail{display:block}
+.detail code{background:#eee;padding:1px 4px;border-radius:3px}
+.stopline{margin:14px 0;border-top:2px dashed var(--muted);color:var(--muted);text-align:center;font-size:12px}
+.note{margin-top:4px;width:100%}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--line:#333;--focus:#22314d}
+button.act{background:#222;color:#eee} .detail,.row.open .detail{background:#1e1e1e}
+.detail code{background:#333;color:#eee} .chip{border-color:#444}}
+</style></head><body>
+<header><div class="bar">
+  <strong id="spec"></strong>
+  <select id="f-kind"><option value="">all kinds</option></select>
+  <select id="f-pipe"><option value="">all pipelines</option></select>
+  <select id="f-state">
+    <option value="">any state</option><option value="undecided">undecided</option>
+    <option value="accept">accepted</option><option value="reject">rejected</option><option value="defer">deferred</option>
+  </select>
+  <input id="f-text" placeholder="filter column..." size="14">
+  <span class="counts" id="counts"></span>
+  <button id="export">Export decisions</button>
+</div></header>
+<main id="list"></main>
+<script>
+const DATA = {"spec": "site_and_stock.fact_stock_site", "generated": "2026-09-24T14:04:40", "fingerprint": "47fe296345ef", "items": [{"id": "4b61ffca", "kind": "MISSING_COLUMN", "severity": "high", "confidence": "deterministic", "pipelines": "all", "layer": "View", "column": "AvailableFreeQuantityValue", "spec": "decimal", "code": "", "reason": "[View] spec column not produced by code", "fix": {"column": "AvailableFreeQuantityValue", "type": "decimal", "change": "REMOVE", "current": "code does not produce it", "transform": ""}}, {"id": "171f8969", "kind": "MISSING_COLUMN", "severity": "high", "confidence": "deterministic", "pipelines": "all", "layer": "View", "column": "AvailableQuantityValue", "spec": "decimal", "code": "", "reason": "[View] spec column not produced by code", "fix": {"column": "AvailableQuantityValue", "type": "decimal", "change": "REMOVE", "current": "code does not produce it", "transform": ""}}, {"id": "243ae86c", "kind": "MISSING_COLUMN", "severity": "high", "confidence": "deterministic", "pipelines": "all", "layer": "View", "column": "SourceSytem", "spec": "string", "code": "", "reason": "[View] spec column not produced by code", "fix": {"column": "SourceSytem", "type": "string", "change": "REMOVE", "current": "code does not produce it", "transform": ""}}, {"id": "6d6b282f", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "all", "layer": "", "column": "bic/azcomstkw00", "spec": "bic/azcomstkw00", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "e02b8cb7", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "d_currency", "spec": "d_currency", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "1e398d74", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "d_hold_state", "spec": "d_hold_state", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "13a38912", "kind": "JOIN_TYPE_DRIFT", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite_OBI, fact_stocksite_history", "layer": "", "column": "", "spec": "full", "code": "", "reason": "join type in spec absent from code (set comparison)", "fix": null}, {"id": "5bdb872c", "kind": "JOIN_TYPE_DRIFT", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite_OBI", "layer": "", "column": "", "spec": "left", "code": "", "reason": "join type in spec absent from code (set comparison)", "fix": null}, {"id": "0703d685", "kind": "EXTRA_COLUMN", "severity": "medium", "confidence": "deterministic", "pipelines": "all", "layer": "View", "column": "AvailableFreeStockValue", "spec": "", "code": "decimal", "reason": "[View] code produces a column absent from spec", "fix": {"column": "AvailableFreeStockValue", "type": "decimal", "change": "ADD", "current": "not in spec", "transform": ""}}, {"id": "7f57aba6", "kind": "EXTRA_COLUMN", "severity": "medium", "confidence": "deterministic", "pipelines": "all", "layer": "View", "column": "AvailableStockValue", "spec": "", "code": "decimal", "reason": "[View] code produces a column absent from spec", "fix": {"column": "AvailableStockValue", "type": "decimal", "change": "ADD", "current": "not in spec", "transform": ""}}, {"id": "94135c96", "kind": "EXTRA_COLUMN", "severity": "medium", "confidence": "deterministic", "pipelines": "all", "layer": "View", "column": "SourceSystem", "spec": "", "code": "string", "reason": "[View] code produces a column absent from spec", "fix": {"column": "SourceSystem", "type": "string", "change": "ADD", "current": "not in spec", "transform": ""}}, {"id": "44ed38ca", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "azbiro00100", "spec": "", "code": "azbiro00100", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "b8f80d23", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite_history", "layer": "", "column": "azcomstkw00", "spec": "", "code": "azcomstkw00", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "5478e16f", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite_history", "layer": "", "column": "azsalstkw2", "spec": "", "code": "azsalstkw2", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "85f6b1cd", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "f_stock", "spec": "f_stock", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "3d885acd", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "dim_banner", "spec": "", "code": "dim_banner", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "a43dc7f2", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite_OBI, fact_stocksite_history", "layer": "", "column": "mard", "spec": "mard", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "4a7db804", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite_history", "layer": "", "column": "dim_date", "spec": "", "code": "dim_date", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "71ce6b8f", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite_OBI, fact_stocksite_history", "layer": "", "column": "mska", "spec": "mska", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "86f19bff", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "likp", "spec": "", "code": "likp", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "1d64ee2c", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite_OBI, fact_stocksite_history", "layer": "", "column": "t001", "spec": "t001", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "6e1e3843", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "lips_full", "spec": "", "code": "lips_full", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "cdcd6df5", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "v_location_scd", "spec": "v_location_scd", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "2aa321a3", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "mara", "spec": "", "code": "mara", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "9ed21a68", "kind": "SOURCE_MISSING", "severity": "high", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "v_product_scd", "spec": "v_product_scd", "code": "", "reason": "spec joins a source the code does not read", "fix": null}, {"id": "f9cd5014", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "marc", "spec": "", "code": "marc", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "b33c69e3", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "mbew", "spec": "", "code": "mbew", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "29486a19", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "mean", "spec": "", "code": "mean", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "adf4bc4c", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "mssa", "spec": "", "code": "mssa", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "ef449e81", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite, fact_stocksite_history", "layer": "", "column": "t001w", "spec": "", "code": "t001w", "reason": "code reads a source the spec does not list", "fix": null}, {"id": "43585ae6", "kind": "SOURCE_EXTRA", "severity": "medium", "confidence": "deterministic", "pipelines": "fact_stocksite", "layer": "", "column": "vbup", "spec": "", "code": "vbup", "reason": "code reads a source the spec does not list", "fix": null}]};
+const KEY = "driftreview:" + DATA.fingerprint;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e){ state = {}; }
+let focus = 0;
+const $ = s => document.querySelector(s);
+document.getElementById("spec").textContent = DATA.spec + "  ·  " + DATA.items.length + " findings";
+const kinds = [...new Set(DATA.items.map(i=>i.kind))].sort();
+const pipes = [...new Set(DATA.items.map(i=>i.pipelines))].sort();
+for (const k of kinds){ const o=document.createElement("option"); o.value=o.textContent=k; $("#f-kind").appendChild(o); }
+for (const p of pipes){ const o=document.createElement("option"); o.value=o.textContent=p; $("#f-pipe").appendChild(o); }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+function visible(){
+  const fk=$("#f-kind").value, fp=$("#f-pipe").value, fs=$("#f-state").value, ft=$("#f-text").value.toLowerCase();
+  return DATA.items.filter(i=>{
+    if(fk && i.kind!==fk) return false;
+    if(fp && i.pipelines!==fp) return false;
+    if(ft && !i.column.toLowerCase().includes(ft)) return false;
+    const v=(state[i.id]||{}).verdict||"undecided";
+    if(fs && v!==fs) return false;
+    return true;
+  });
+}
+function setVerdict(id, verdict){
+  const cur=(state[id]||{}).verdict;
+  if(cur===verdict){ delete state[id]; } else { state[id]=Object.assign(state[id]||{},{verdict}); }
+  save(); render();
+}
+function setNote(id, note){ state[id]=Object.assign(state[id]||{},{note}); save(); }
+function counts(){
+  let a=0,r=0,d=0,dec=0;
+  for(const k in state){ const v=state[k].verdict; if(v==="accept")a++; else if(v==="reject")r++; else if(v==="defer")d++; if(v)dec++; }
+  $("#counts").textContent = dec+" / "+DATA.items.length+" decided · "+a+" acc · "+r+" rej · "+d+" def";
+}
+function _demoted(i){ return (i.kind==="CASE_MISMATCH"||i.kind==="RECASE"); }
+function btn(v,label,cur){ return '<button class="act'+(cur===v?" on-"+v:"")+'" data-v="'+v+'">'+label+'</button>'; }
+function esc(s){ return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function render(){
+  const list=$("#list"); list.innerHTML=""; const vis=visible();
+  vis.forEach((i,idx)=>{
+    if(idx>0 && _demoted(i) && !_demoted(vis[idx-1])){
+      const s=document.createElement("div"); s.className="stopline";
+      s.textContent="— below: cosmetic + repeated shape, safe to stop —"; list.appendChild(s);
+    }
+    const v=(state[i.id]||{}); const row=document.createElement("div");
+    row.className="row"+(idx===focus?" focus":"")+(i._open?" open":"");
+    row.innerHTML =
+      '<div class="line"><span class="chip">'+i.kind+'</span>'+
+      '<span class="chip sev-'+i.severity+'">'+i.severity+'</span>'+
+      '<span class="col">'+esc(i.column)+'</span>'+
+      '<span class="meta">'+esc(i.pipelines)+(i.layer?" · "+esc(i.layer):"")+' · '+i.confidence+'</span>'+
+      '<span class="actions">'+
+        btn("accept","Accept",v.verdict)+btn("reject","Reject",v.verdict)+btn("defer","Defer",v.verdict)+
+      '</span></div>'+
+      '<div class="detail"><div>spec: <code>'+esc(i.spec)+'</code></div>'+
+        '<div>code: <code>'+esc(i.code)+'</code></div>'+
+        (i.fix?'<div>fix: '+i.fix.change+' → <code>'+esc(i.fix.transform||i.fix.type)+'</code></div>':'<div>(no mechanical spec fix)</div>')+
+        (i.reason?'<div class="meta">'+esc(i.reason)+'</div>':'')+
+        '<input class="note" placeholder="note (reject/defer)..." value="'+esc(v.note||"")+'">'+
+      '</div>';
+    row.querySelector(".line").onclick=e=>{ if(e.target.tagName!=="BUTTON"){ i._open=!i._open; render(); } };
+    row.querySelectorAll("button.act").forEach(b=>b.onclick=()=>setVerdict(i.id,b.dataset.v));
+    row.querySelector(".note").onchange=e=>setNote(i.id,e.target.value);
+    list.appendChild(row);
+  });
+  counts();
+}
+["f-kind","f-pipe","f-state","f-text"].forEach(id=>$("#"+id).addEventListener("input",()=>{focus=0;render();}));
+$("#export").onclick=()=>{
+  const decisions={};
+  for(const k in state){ if(state[k].verdict) decisions[k]={verdict:state[k].verdict, note:state[k].note||undefined}; }
+  const out={fingerprint:DATA.fingerprint, spec:DATA.spec, generated:DATA.generated, decisions};
+  const blob=new Blob([JSON.stringify(out,null,2)],{type:"application/json"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="decisions.json"; a.click();
+};
+document.addEventListener("keydown",e=>{
+  if(/INPUT|SELECT/.test(document.activeElement.tagName)) return;
+  const vis=visible(); if(!vis.length) return;
+  if(e.key==="j"){ focus=Math.min(focus+1,vis.length-1); render(); }
+  else if(e.key==="k"){ focus=Math.max(focus-1,0); render(); }
+  else if(e.key==="a"){ setVerdict(vis[focus].id,"accept"); }
+  else if(e.key==="r"){ setVerdict(vis[focus].id,"reject"); }
+  else if(e.key==="d"){ setVerdict(vis[focus].id,"defer"); }
+  else if(e.key==="x"){ vis[focus]._open=!vis[focus]._open; render(); }
+  else if(e.key==="/"){ e.preventDefault(); $("#f-text").focus(); }
+});
+render();
+</script></body></html>

@@ -1,0 +1,25 @@
+---
+name: 'mini_event'
+target:
+  lakeLocation:
+    - Synerise
+    - Mini_Event
+    - schemaVersion=
+schema:
+  columns:
+    - name: clientId
+      dataType: LongType
+    - name: businessProfileId
+      dataType: IntegerType
+    - name: time
+      dataType: LongType
+transformations:
+  - rename:
+      from: clientId
+      to: CustomerAccountSyneriseId
+  - rename:
+      from: time
+      to: EventDateTime
+  - function:
+      module: mini_transform
+      transformation: MiniEvent

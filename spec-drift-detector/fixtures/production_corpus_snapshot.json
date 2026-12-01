@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "physical_documents": 49,
+  "logical_documents": 47,
+  "relation_count": 59,
+  "mapping_rows": 1147,
+  "materializations": {
+    "table": 1,
+    "view": 58
+  }
+}

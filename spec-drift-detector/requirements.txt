@@ -1,0 +1,6 @@
+pandas>=2.0
+odfpy>=1.4
+pyyaml>=6.0
+databricks-sdk>=0.20
+pytest>=7.0
+openpyxl>=3.1

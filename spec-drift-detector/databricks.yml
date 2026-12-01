@@ -1,0 +1,27 @@
+bundle:
+  name: spec-drift-detector
+
+include:
+  - resources/*.yml
+
+sync:
+  exclude:
+    - .pytest_cache/**
+    - .ruff_cache/**
+    - "**/__pycache__/**"
+    - .gitignore
+    - databricks.yml
+    - "*.md"
+    - requirements.txt
+    - test_*.py
+    - docs/superpowers/plans/**
+    - docs/superpowers/specs/**
+    - fixtures/**
+    - reports/**
+    - resources/*.yml
+    - skill/**
+
+targets:
+  dev:
+    default: true
+    mode: development

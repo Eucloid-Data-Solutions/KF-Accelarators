@@ -1,0 +1,33 @@
+resources:
+  jobs:
+    spec_drift_detector:
+      name: Spec Drift Detector
+      parameters:
+        - name: spec
+          default: /Workspace/Users/${workspace.current_user.userName}/kf-specs/Fact_Stock_Site.xlsx
+        - name: repo
+          default: /Workspace/Users/${workspace.current_user.userName}/kf-repo/nucleus,/Workspace/Users/${workspace.current_user.userName}/kf-repo/security-views
+        - name: workdir
+          default: /Workspace/Users/${workspace.current_user.userName}/kf-drift-run-fact
+        - name: campaign_template
+          default: ""
+        - name: endpoint
+          default: databricks-claude-sonnet-4-5
+        - name: warehouse_id
+          default: ""
+        - name: concurrency
+          default: "8"
+      tasks:
+        - task_key: detect_drift
+          notebook_task:
+            notebook_path: ../drift_detector_notebook.py
+            source: WORKSPACE
+            base_parameters:
+              spec: "{{job.parameters.spec}}"
+              repo: "{{job.parameters.repo}}"
+              scripts_dir: ${workspace.file_path}
+              workdir: "{{job.parameters.workdir}}"
+              campaign_template: "{{job.parameters.campaign_template}}"
+              endpoint: "{{job.parameters.endpoint}}"
+              warehouse_id: "{{job.parameters.warehouse_id}}"
+              concurrency: "{{job.parameters.concurrency}}"

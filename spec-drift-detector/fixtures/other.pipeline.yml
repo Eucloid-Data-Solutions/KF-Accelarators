@@ -1,0 +1,10 @@
+---
+name: 'other_event'
+target:
+  lakeLocation:
+    - Synerise
+    - Other_Event
+transformations:
+  - function:
+      module: other_transform
+      transformation: OtherEvent
