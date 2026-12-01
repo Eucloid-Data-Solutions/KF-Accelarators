@@ -1,0 +1,139 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdfr_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicebdfr
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: bdro_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicebdro
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: bqie_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicebqie
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: bquk_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicebquk
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: cafr_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicecafr
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: capl_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicecapl
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: sfuk_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicesfuk
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: tpuk_bazaarvoice
+  database: native_gcp
+  meta:
+    source_system: BazaarVoice
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bazaarvoicetpuk
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

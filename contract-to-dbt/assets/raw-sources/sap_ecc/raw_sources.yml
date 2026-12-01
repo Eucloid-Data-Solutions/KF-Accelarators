@@ -1,0 +1,6675 @@
+# NOT PREDICTED: native pattern is connector-defined or undecided; V1 columns shown as-is.
+version: 2
+sources:
+- name: sap_ecc
+  database: native_gcp
+  meta:
+    source_system: SAP_ECC
+    native_pattern: sap_datasphere_publish
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: a017
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KAPPL
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: ESOKZ
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: DATAB
+      data_type: string
+    - name: DATBI
+      data_type: string
+    - name: LIFNR
+      data_type: string
+  - name: a018
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KAPPL
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: ESOKZ
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: DATAB
+      data_type: string
+    - name: DATBI
+      data_type: string
+    - name: LIFNR
+      data_type: string
+  - name: a044
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KNUMH
+      data_type: string
+  - name: a071_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: VRKME
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KNUMH
+      data_type: string
+  - name: a073_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: VRKME
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KNUMH
+      data_type: string
+  - name: a507
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: a515
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: LTSNR
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: a521
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: string
+    - name: DATAB
+      data_type: string
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: a526
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: INCO1
+      data_type: string
+    - name: INCO2
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KNUMH
+      data_type: string
+  - name: a802
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: a914
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: RESWK
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KNUMH
+      data_type: string
+  - name: a988
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: ZZ_HERKL_TAC
+      data_type: string
+    - name: LLAND
+      data_type: string
+    - name: STAWN
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: a992
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: ZZ_HERKL_TAC
+      data_type: string
+    - name: INCO1
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: a994
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: DATAB
+      data_type: date
+    - name: KBSTAT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+  - name: dd07t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DOMNAME
+      data_type: string
+    - name: DDLANGUAGE
+      data_type: string
+    - name: AS4LOCAL
+      data_type: string
+    - name: VALPOS
+      data_type: string
+    - name: AS4VERS
+      data_type: string
+    - name: DDTEXT
+      data_type: string
+    - name: DOMVAL_LD
+      data_type: string
+    - name: DOMVAL_HD
+      data_type: string
+    - name: DOMVALUE_L
+      data_type: string
+  - name: eina
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: INFNR
+      data_type: string
+    - name: RELIF
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: LOEKZ
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: TXZ01
+      data_type: string
+    - name: LTSNR
+      data_type: string
+    - name: SORTL
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: IDNLF
+      data_type: string
+    - name: VERKF
+      data_type: string
+    - name: TELF1
+      data_type: string
+    - name: URZNR
+      data_type: string
+    - name: URZLA
+      data_type: string
+    - name: URZTP
+      data_type: string
+    - name: URZZT
+      data_type: string
+    - name: LMEIN
+      data_type: string
+    - name: REGIO
+      data_type: string
+    - name: VABME
+      data_type: string
+    - name: LTSSF
+      data_type: string
+    - name: WGLIF
+      data_type: string
+    - name: RUECK
+      data_type: string
+    - name: KOLIF
+      data_type: string
+    - name: MFRNR
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: UMREZ
+      data_type: double
+    - name: UMREN
+      data_type: double
+    - name: MAHN1
+      data_type: double
+    - name: MAHN2
+      data_type: double
+    - name: MAHN3
+      data_type: double
+    - name: URZDT
+      data_type: string
+    - name: LIFAB
+      data_type: string
+    - name: LIFBI
+      data_type: string
+    - name: ANZPU
+      data_type: float
+    - name: PUNEI
+      data_type: string
+  - name: eine
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: INFNR
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: ESOKZ
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LOEKZ
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: BONUS
+      data_type: string
+    - name: MGBON
+      data_type: string
+    - name: UEBTK
+      data_type: string
+    - name: ANGNR
+      data_type: string
+    - name: ANFNR
+      data_type: string
+    - name: ANFPS
+      data_type: string
+    - name: ABSKZ
+      data_type: string
+    - name: AMORS
+      data_type: string
+    - name: BSTYP
+      data_type: string
+    - name: EBELN
+      data_type: string
+    - name: EBELP
+      data_type: string
+    - name: BPRME
+      data_type: string
+    - name: MTXNO
+      data_type: string
+    - name: WEBRE
+      data_type: string
+    - name: EKKOL
+      data_type: string
+    - name: SKTOF
+      data_type: string
+    - name: KZABS
+      data_type: string
+    - name: MWSKZ
+      data_type: string
+    - name: BWTAR
+      data_type: string
+    - name: EBONU
+      data_type: string
+    - name: EVERS
+      data_type: string
+    - name: EXPRF
+      data_type: string
+    - name: BSTAE
+      data_type: string
+    - name: MEPRF
+      data_type: string
+    - name: INCO1
+      data_type: string
+    - name: INCO2
+      data_type: string
+    - name: XERSN
+      data_type: string
+    - name: EBON2
+      data_type: string
+    - name: EBON3
+      data_type: string
+    - name: EBONF
+      data_type: string
+    - name: VERID
+      data_type: string
+    - name: RDPRF
+      data_type: string
+    - name: MEGRU
+      data_type: string
+    - name: J_1BNBM
+      data_type: string
+    - name: SPE_CRE_REF_DOC
+      data_type: string
+    - name: IPRKZ
+      data_type: string
+    - name: CO_ORDER
+      data_type: string
+    - name: VENDOR_RMA_REQ
+      data_type: string
+    - name: DIFF_INVOICE
+      data_type: string
+    - name: INCOV
+      data_type: string
+    - name: INCO2_L
+      data_type: string
+    - name: INCO3_L
+      data_type: string
+    - name: FSH_DCI_CORR
+      data_type: string
+    - name: MRPIND
+      data_type: string
+    - name: SGT_SSREL
+      data_type: string
+    - name: TRANSPORT_CHAIN
+      data_type: string
+    - name: ZZ_QASTATUS
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: MINBM
+      data_type: float
+    - name: NORBM
+      data_type: float
+    - name: APLFZ
+      data_type: double
+    - name: UEBTO
+      data_type: double
+    - name: UNTTO
+      data_type: double
+    - name: ANGDT
+      data_type: string
+    - name: AMODV
+      data_type: string
+    - name: AMODB
+      data_type: string
+    - name: AMOBM
+      data_type: float
+    - name: AMOBW
+      data_type: float
+    - name: AMOAM
+      data_type: float
+    - name: AMOAW
+      data_type: float
+    - name: DATLB
+      data_type: string
+    - name: NETPR
+      data_type: float
+    - name: PEINH
+      data_type: double
+    - name: PRDAT
+      data_type: string
+    - name: BPUMZ
+      data_type: double
+    - name: BPUMN
+      data_type: double
+    - name: EFFPR
+      data_type: float
+    - name: MHDRZ
+      data_type: double
+    - name: BSTMA
+      data_type: float
+    - name: FSH_RLT
+      data_type: double
+    - name: FSH_MLT
+      data_type: double
+    - name: FSH_PLT
+      data_type: double
+    - name: FSH_TLT
+      data_type: double
+    - name: STAGING_TIME
+      data_type: double
+    - name: ZZ_QASTATUS_IR
+      data_type: string
+  - name: konbbyh_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BBYNR
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: BPROF
+      data_type: string
+    - name: OFFER_ID
+      data_type: string
+    - name: BBYCURH
+      data_type: string
+    - name: BUY_PRQCUR
+      data_type: string
+    - name: BUY_PRQVAL_MIN
+      data_type: double
+    - name: BUYCON
+      data_type: string
+    - name: CATEG
+      data_type: string
+    - name: CHDATE
+      data_type: date
+    - name: CHNAME
+      data_type: string
+    - name: CRAPPL
+      data_type: string
+    - name: CRDATE
+      data_type: date
+    - name: CRDOCN
+      data_type: string
+    - name: CRNAME
+      data_type: string
+    - name: DATAB
+      data_type: date
+    - name: DATBI
+      data_type: date
+    - name: GETCON
+      data_type: string
+    - name: LIMITNR
+      data_type: float
+    - name: MAXCOUNT
+      data_type: string
+    - name: NEWMAIN
+      data_type: string
+    - name: POINT
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: SYNCH_TO_PROMO
+      data_type: string
+    - name: TYPE
+      data_type: string
+  - name: konbbyh_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: BBYNR
+      data_type: string
+    - name: CRDATE
+      data_type: string
+    - name: CRNAME
+      data_type: string
+    - name: CHDATE
+      data_type: string
+    - name: CHNAME
+      data_type: string
+    - name: CATEG
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: POINT
+      data_type: string
+    - name: MAXCOUNT
+      data_type: string
+    - name: BPROF
+      data_type: string
+    - name: DATAB
+      data_type: string
+    - name: DATBI
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: BUYCON
+      data_type: string
+    - name: GETCON
+      data_type: string
+    - name: CRAPPL
+      data_type: string
+    - name: CRDOCN
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: BBYCURH
+      data_type: string
+    - name: OFFER_ID
+      data_type: string
+    - name: NEWMAIN
+      data_type: string
+    - name: LIMITNR
+      data_type: string
+    - name: BUY_PRQVAL_MIN
+      data_type: string
+    - name: BUY_PRQCUR
+      data_type: string
+    - name: SYNCH_TO_PROMO
+      data_type: string
+  - name: konbbyprq_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BBYNR
+      data_type: string
+    - name: MATPOSNR
+      data_type: string
+    - name: PRQNR
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: GRPGNR
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: DISCTYPE
+      data_type: string
+    - name: MATQUAN
+      data_type: double
+    - name: MATUNIT
+      data_type: string
+    - name: PRQCUR
+      data_type: string
+    - name: PRQTYPE
+      data_type: string
+    - name: PRQVAL_MIN
+      data_type: double
+    - name: STGRP
+      data_type: string
+    - name: SUMFLAG
+      data_type: string
+  - name: konbbyt_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BBYNR
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: BBYTEXT
+      data_type: string
+  - name: kondn_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KNUMH
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: BBYNR
+      data_type: string
+    - name: KMEIN
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: VRKME
+      data_type: string
+    - name: KVEWE
+      data_type: string
+    - name: KNRME
+      data_type: string
+    - name: KNREZ
+      data_type: string
+    - name: KNRMAT
+      data_type: string
+    - name: KNR_PI
+      data_type: string
+    - name: KNR_AG
+      data_type: string
+    - name: KNR_SQ
+      data_type: string
+    - name: KNR_AK
+      data_type: string
+    - name: KOTABNR
+      data_type: string
+    - name: GRPNR
+      data_type: string
+    - name: MQUAN
+      data_type: decimal
+    - name: BBYVAL
+      data_type: double
+    - name: BBYPER
+      data_type: float
+    - name: BBYTYPE
+      data_type: string
+    - name: BBYCUR
+      data_type: string
+    - name: KPEIN
+      data_type: float
+    - name: REWREF
+      data_type: string
+    - name: SUMFLAG
+      data_type: string
+    - name: STFKZ
+      data_type: string
+    - name: KNRMM
+      data_type: double
+    - name: KNRNM
+      data_type: double
+    - name: KNRZM
+      data_type: double
+    - name: KNRRR
+      data_type: string
+    - name: KNRDD
+      data_type: string
+    - name: VAKEY
+      data_type: string
+    - name: LSTANR
+      data_type: string
+    - name: BBYREQNR
+      data_type: string
+    - name: BBYRQMIN
+      data_type: double
+    - name: BBYRQMAX
+      data_type: double
+    - name: BBYCUSCARD
+      data_type: string
+    - name: BBYSCALETYPE
+      data_type: string
+    - name: BBYRQCUR
+      data_type: string
+    - name: BGINT
+      data_type: string
+    - name: STPLGR
+      data_type: string
+    - name: FILGR
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: STGRP
+      data_type: string
+  - name: konh
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KAPPL
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: KNUMH
+      data_type: string
+    - name: KOTABNR
+      data_type: string
+    - name: KVEWE
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: LICDT
+      data_type: date
+    - name: AKTNR
+      data_type: string
+    - name: KNUMA_PI
+      data_type: string
+    - name: ERDAT
+      data_type: date
+    - name: KZUST
+      data_type: string
+    - name: KNUMA_AG
+      data_type: string
+    - name: KNUMA_SQ
+      data_type: string
+    - name: KOSRT
+      data_type: string
+    - name: KNUMA_SD
+      data_type: string
+    - name: KNUMA_BO
+      data_type: string
+    - name: LICNO
+      data_type: string
+    - name: DATAB
+      data_type: date
+    - name: DATBI
+      data_type: date
+    - name: VADAT
+      data_type: string
+    - name: VAKEY
+      data_type: string
+  - name: konh_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KAPPL
+      data_type: string
+    - name: MANDT
+      data_type: tinyint
+    - name: KNUMH
+      data_type: string
+    - name: KOTABNR
+      data_type: string
+    - name: KVEWE
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: LICDT
+      data_type: date
+    - name: AKTNR
+      data_type: string
+    - name: KNUMA_PI
+      data_type: string
+    - name: ERDAT
+      data_type: date
+    - name: KZUST
+      data_type: string
+    - name: KNUMA_AG
+      data_type: string
+    - name: KNUMA_SQ
+      data_type: string
+    - name: KOSRT
+      data_type: string
+    - name: KNUMA_SD
+      data_type: string
+    - name: KNUMA_BO
+      data_type: string
+    - name: LICNO
+      data_type: string
+    - name: DATAB
+      data_type: date
+    - name: DATABI
+      data_type: date
+    - name: VADAT
+      data_type: string
+    - name: VAKEY
+      data_type: string
+  - name: konp
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KBRUE
+      data_type: double
+    - name: RSWRT
+      data_type: double
+    - name: VALTG
+      data_type: string
+    - name: KBETR
+      data_type: double
+    - name: KAPPL
+      data_type: string
+    - name: BOMAT
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: MANDT
+      data_type: tinyint
+    - name: KRECH
+      data_type: string
+    - name: ZAEHK_IND
+      data_type: string
+    - name: KOPOS
+      data_type: string
+    - name: KPEIN
+      data_type: smallint
+    - name: MXWRT
+      data_type: double
+    - name: KONWA
+      data_type: string
+    - name: KNUMH
+      data_type: string
+    - name: KSTBM
+      data_type: float
+    - name: KONMS
+      data_type: tinyint
+    - name: KSCHL
+      data_type: string
+    - name: KMEIN
+      data_type: string
+    - name: KUMNE
+      data_type: smallint
+    - name: KUMZA
+      data_type: smallint
+    - name: /BEV1/ECRTN
+      data_type: string
+    - name: VERTN
+      data_type: string
+    - name: /BEV1/ECRTT
+      data_type: string
+    - name: VERTT
+      data_type: string
+    - name: FKWRT
+      data_type: double
+    - name: KWAEH
+      data_type: string
+    - name: VALDT
+      data_type: string
+    - name: /BEV1/ECEWA
+      data_type: string
+    - name: VBEWA
+      data_type: string
+    - name: KZNEP
+      data_type: boolean
+    - name: LOEVM_KO
+      data_type: string
+    - name: MDFLG
+      data_type: boolean
+    - name: KSPAE
+      data_type: boolean
+    - name: KZBZG
+      data_type: boolean
+    - name: MXKBAS
+      data_type: float
+    - name: KOMXWRT
+      data_type: double
+    - name: ANZAUF
+      data_type: string
+    - name: MIKBAS
+      data_type: float
+    - name: KLF_STG
+      data_type: string
+    - name: KNUMT
+      data_type: string
+    - name: UKBAS
+      data_type: double
+    - name: PKWRT
+      data_type: double
+    - name: AKTNR
+      data_type: string
+    - name: KNUMA_PI
+      data_type: string
+    - name: BOSTA
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: KNUMA_AG
+      data_type: string
+    - name: VKKAL
+      data_type: string
+    - name: KNUMA_SQ
+      data_type: string
+    - name: KONWS
+      data_type: string
+    - name: PRSCH
+      data_type: string
+    - name: KLF_KAL
+      data_type: string
+    - name: STFKZ
+      data_type: string
+    - name: KSTBW
+      data_type: double
+    - name: KUNNR
+      data_type: string
+    - name: UASTA
+      data_type: string
+    - name: KNUMA_BO
+      data_type: string
+    - name: MWSK1
+      data_type: string
+    - name: ZTERM
+      data_type: string
+    - name: GKWRT
+      data_type: double
+    - name: LIFNR
+      data_type: string
+    - name: MWSK2
+      data_type: string
+  - name: konp_commercial
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KBRUE
+      data_type: double
+    - name: RSWRT
+      data_type: double
+    - name: VALTG
+      data_type: string
+    - name: KBETR
+      data_type: double
+    - name: KAPPL
+      data_type: string
+    - name: BOMAT
+      data_type: string
+    - name: MEINS
+      data_type: tinyint
+    - name: MANDT
+      data_type: tinyint
+    - name: KRECH
+      data_type: string
+    - name: ZAEHK_IND
+      data_type: string
+    - name: KOPOS
+      data_type: string
+    - name: KPEIN
+      data_type: smallint
+    - name: MXWRT
+      data_type: double
+    - name: KONWA
+      data_type: string
+    - name: KNUMH
+      data_type: string
+    - name: KSTBM
+      data_type: float
+    - name: KONMS
+      data_type: tinyint
+    - name: KSCHL
+      data_type: string
+    - name: KMEIN
+      data_type: tinyint
+    - name: KUMNE
+      data_type: smallint
+    - name: KUMZA
+      data_type: smallint
+    - name: /BEV1/ECRTN
+      data_type: string
+    - name: VERTN
+      data_type: string
+    - name: /BEV1/ECRTT
+      data_type: string
+    - name: VERTT
+      data_type: string
+    - name: FKWRT
+      data_type: double
+    - name: KWAEH
+      data_type: string
+    - name: VALDT
+      data_type: string
+    - name: /BEV1/ECEWA
+      data_type: string
+    - name: VBEWA
+      data_type: string
+    - name: KZNEP
+      data_type: boolean
+    - name: LOEVM_KO
+      data_type: string
+    - name: MDFLG
+      data_type: boolean
+    - name: KSPAE
+      data_type: boolean
+    - name: KZBZG
+      data_type: boolean
+    - name: MXKBAS
+      data_type: float
+    - name: KOMXWRT
+      data_type: double
+    - name: ANZAUF
+      data_type: string
+    - name: MIKBAS
+      data_type: float
+    - name: KLF_STG
+      data_type: string
+    - name: KNUMT
+      data_type: string
+    - name: UKBAS
+      data_type: double
+    - name: PKWRT
+      data_type: double
+    - name: AKTNR
+      data_type: string
+    - name: KNUMA_PI
+      data_type: string
+    - name: BOSTA
+      data_type: string
+    - name: KFRST
+      data_type: string
+    - name: KNUMA_AG
+      data_type: string
+    - name: VKKAL
+      data_type: string
+    - name: KNUMA_SQ
+      data_type: string
+    - name: KONWS
+      data_type: string
+    - name: PRSCH
+      data_type: string
+    - name: KLF_KAL
+      data_type: string
+    - name: STFKZ
+      data_type: string
+    - name: KSTBW
+      data_type: double
+    - name: KUNNR
+      data_type: string
+    - name: UASTA
+      data_type: string
+    - name: KNUMA_BO
+      data_type: string
+    - name: MWSK1
+      data_type: string
+    - name: ZTERM
+      data_type: string
+    - name: GKWRT
+      data_type: double
+    - name: LIFNR
+      data_type: string
+    - name: MWSK2
+      data_type: string
+  - name: kotn201_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KAPPL
+      data_type: string
+    - name: BBYNR
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VRKME
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: KNUMH
+      data_type: string
+    - name: DATAB
+      data_type: date
+  - name: kotn203_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: KAPPL
+      data_type: string
+    - name: BBYNR
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VRKME
+      data_type: string
+    - name: DATBI
+      data_type: date
+    - name: KNUMH
+      data_type: string
+    - name: DATAB
+      data_type: date
+  - name: lfa1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: NAME1
+      data_type: string
+    - name: NAME2
+      data_type: string
+    - name: NAME3
+      data_type: string
+    - name: NAME4
+      data_type: string
+    - name: ORT01
+      data_type: string
+    - name: ORT02
+      data_type: string
+    - name: PFACH
+      data_type: string
+    - name: PSTL2
+      data_type: string
+    - name: PSTLZ
+      data_type: string
+    - name: REGIO
+      data_type: string
+    - name: SORTL
+      data_type: string
+    - name: STRAS
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: MCOD1
+      data_type: string
+    - name: MCOD2
+      data_type: string
+    - name: MCOD3
+      data_type: string
+    - name: ANRED
+      data_type: string
+    - name: BAHNS
+      data_type: string
+    - name: BBBNR
+      data_type: string
+    - name: BBSNR
+      data_type: string
+    - name: BEGRU
+      data_type: string
+    - name: BRSCH
+      data_type: string
+    - name: BUBKZ
+      data_type: string
+    - name: DATLT
+      data_type: string
+    - name: DTAMS
+      data_type: string
+    - name: DTAWS
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: ESRNR
+      data_type: string
+    - name: KONZS
+      data_type: string
+    - name: KTOKK
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: LNRZA
+      data_type: string
+    - name: LOEVM
+      data_type: string
+    - name: SPERR
+      data_type: string
+    - name: SPERM
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: STCD1
+      data_type: string
+    - name: STCD2
+      data_type: string
+    - name: STKZA
+      data_type: string
+    - name: STKZU
+      data_type: string
+    - name: TELBX
+      data_type: string
+    - name: TELF1
+      data_type: string
+    - name: TELF2
+      data_type: string
+    - name: TELFX
+      data_type: string
+    - name: TELTX
+      data_type: string
+    - name: TELX1
+      data_type: string
+    - name: XCPDK
+      data_type: string
+    - name: XZEMP
+      data_type: string
+    - name: VBUND
+      data_type: string
+    - name: FISKN
+      data_type: string
+    - name: STCEG
+      data_type: string
+    - name: STKZN
+      data_type: string
+    - name: SPERQ
+      data_type: string
+    - name: GBORT
+      data_type: string
+    - name: GBDAT
+      data_type: string
+    - name: SEXKZ
+      data_type: string
+    - name: KRAUS
+      data_type: string
+    - name: REVDB
+      data_type: string
+    - name: QSSYS
+      data_type: string
+    - name: KTOCK
+      data_type: string
+    - name: PFORT
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LTSNA
+      data_type: string
+    - name: WERKR
+      data_type: string
+    - name: PLKAL
+      data_type: string
+    - name: DUEFL
+      data_type: string
+    - name: TXJCD
+      data_type: string
+    - name: SPERZ
+      data_type: string
+    - name: SCACD
+      data_type: string
+    - name: SFRGR
+      data_type: string
+    - name: LZONE
+      data_type: string
+    - name: XLFZA
+      data_type: string
+    - name: DLGRP
+      data_type: string
+    - name: FITYP
+      data_type: string
+    - name: STCDT
+      data_type: string
+    - name: REGSS
+      data_type: string
+    - name: ACTSS
+      data_type: string
+    - name: STCD3
+      data_type: string
+    - name: STCD4
+      data_type: string
+    - name: STCD5
+      data_type: string
+    - name: STCD6
+      data_type: string
+    - name: IPISP
+      data_type: string
+    - name: TAXBS
+      data_type: string
+    - name: PROFS
+      data_type: string
+    - name: STGDL
+      data_type: string
+    - name: EMNFR
+      data_type: string
+    - name: LFURL
+      data_type: string
+    - name: J_1KFREPRE
+      data_type: string
+    - name: J_1KFTBUS
+      data_type: string
+    - name: J_1KFTIND
+      data_type: string
+    - name: CONFS
+      data_type: string
+    - name: UPDAT
+      data_type: string
+    - name: UPTIM
+      data_type: string
+    - name: NODEL
+      data_type: string
+    - name: QSSYSDAT
+      data_type: string
+    - name: PODKZB
+      data_type: string
+    - name: FISKU
+      data_type: string
+    - name: STENR
+      data_type: string
+    - name: CARRIER_CONF
+      data_type: string
+    - name: MIN_COMP
+      data_type: string
+    - name: TERM_LI
+      data_type: string
+    - name: CRC_NUM
+      data_type: string
+    - name: CVP_XBLCK
+      data_type: string
+    - name: RG
+      data_type: string
+    - name: EXP
+      data_type: string
+    - name: UF
+      data_type: string
+    - name: RGDATE
+      data_type: string
+    - name: RIC
+      data_type: string
+    - name: RNE
+      data_type: string
+    - name: RNEDATE
+      data_type: string
+    - name: CNAE
+      data_type: string
+    - name: LEGALNAT
+      data_type: string
+    - name: CRTN
+      data_type: string
+    - name: ICMSTAXPAY
+      data_type: string
+    - name: INDTYP
+      data_type: string
+    - name: TDT
+      data_type: string
+    - name: COMSIZE
+      data_type: string
+    - name: DECREGPC
+      data_type: string
+    - name: J_SC_CAPITAL
+      data_type: string
+    - name: J_SC_CURRENCY
+      data_type: string
+    - name: ALC
+      data_type: string
+    - name: PMT_OFFICE
+      data_type: string
+    - name: PPA_RELEVANT
+      data_type: string
+    - name: SAM_UE_ID
+      data_type: string
+    - name: SAM_EFT_IND
+      data_type: string
+    - name: PSOFG
+      data_type: string
+    - name: PSOIS
+      data_type: string
+    - name: PSON1
+      data_type: string
+    - name: PSON2
+      data_type: string
+    - name: PSON3
+      data_type: string
+    - name: PSOVN
+      data_type: string
+    - name: PSOTL
+      data_type: string
+    - name: PSOHS
+      data_type: string
+    - name: PSOST
+      data_type: string
+    - name: TRANSPORT_CHAIN
+      data_type: string
+    - name: STAGING_TIME
+      data_type: string
+    - name: SCHEDULING_TYPE
+      data_type: string
+    - name: SUBMI_RELEVANT
+      data_type: string
+  - name: lfb1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LIFNR
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: SPERR
+      data_type: string
+    - name: LOEVM
+      data_type: string
+    - name: ZUAWA
+      data_type: string
+    - name: AKONT
+      data_type: string
+    - name: BEGRU
+      data_type: string
+    - name: ZWELS
+      data_type: string
+    - name: XVERR
+      data_type: string
+    - name: ZAHLS
+      data_type: string
+    - name: ZTERM
+      data_type: string
+    - name: FDGRV
+      data_type: string
+    - name: LNRZB
+      data_type: string
+    - name: REPRF
+      data_type: string
+    - name: HBKID
+      data_type: string
+    - name: MINDK
+      data_type: string
+    - name: ALTKN
+      data_type: string
+    - name: XEDIP
+      data_type: string
+    - name: XAUSZ
+      data_type: string
+    - name: NODEL
+      data_type: string
+  - name: lfm1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: SPERM
+      data_type: string
+    - name: LOEVM
+      data_type: string
+    - name: LFABC
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: VERKF
+      data_type: string
+    - name: TELF1
+      data_type: string
+    - name: MINBW
+      data_type: string
+    - name: ZTERM
+      data_type: string
+    - name: INCO1
+      data_type: string
+    - name: INCO2
+      data_type: string
+    - name: WEBRE
+      data_type: string
+    - name: KZABS
+      data_type: string
+    - name: KALSK
+      data_type: string
+    - name: KZAUT
+      data_type: string
+    - name: EXPVZ
+      data_type: string
+    - name: ZOLLA
+      data_type: string
+    - name: MEPRF
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: XERSY
+      data_type: string
+    - name: PLIFZ
+      data_type: string
+    - name: MRPPP
+      data_type: string
+    - name: LFRHY
+      data_type: string
+    - name: LIBES
+      data_type: string
+    - name: LIPRE
+      data_type: string
+    - name: LISER
+      data_type: string
+    - name: INCOV
+      data_type: string
+    - name: INCO2_L
+      data_type: string
+    - name: INCO3_L
+      data_type: string
+    - name: PRFRE
+      data_type: string
+    - name: NRGEW
+      data_type: string
+    - name: BOIND
+      data_type: string
+    - name: BLIND
+      data_type: string
+    - name: KZRET
+      data_type: string
+    - name: SKRIT
+      data_type: string
+    - name: BSTAE
+      data_type: string
+    - name: RDPRF
+      data_type: string
+    - name: MEGRU
+      data_type: string
+    - name: VENSL
+      data_type: string
+    - name: BOPNR
+      data_type: string
+    - name: XERSR
+      data_type: string
+    - name: EIKTO
+      data_type: string
+    - name: ABUEB
+      data_type: string
+    - name: PAPRF
+      data_type: string
+    - name: AGREL
+      data_type: string
+    - name: XNBWY
+      data_type: string
+    - name: VSBED
+      data_type: string
+    - name: LEBRE
+      data_type: string
+    - name: BOLRE
+      data_type: string
+    - name: UMSAE
+      data_type: string
+    - name: VENDOR_RMA_REQ
+      data_type: string
+    - name: FSH_SC_CID
+      data_type: string
+    - name: FSH_VAS_DETC
+      data_type: string
+    - name: ACTIVITY_PROFIL
+      data_type: string
+    - name: TRANSPORT_CHAIN
+      data_type: string
+    - name: STAGING_TIME
+      data_type: string
+  - name: lfm2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LTSNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: ERDAT
+      data_type: date
+    - name: ERNAM
+      data_type: string
+    - name: SPERM
+      data_type: string
+    - name: LOEVM
+      data_type: string
+    - name: LFABC
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: VERKF
+      data_type: string
+    - name: TELF1
+      data_type: string
+    - name: MINBW
+      data_type: string
+    - name: ZTERM
+      data_type: string
+    - name: INCO1
+      data_type: string
+    - name: INCO2
+      data_type: string
+    - name: WEBRE
+      data_type: string
+    - name: KZABS
+      data_type: string
+    - name: KALSK
+      data_type: string
+    - name: KZAUT
+      data_type: string
+    - name: EXPVZ
+      data_type: string
+    - name: ZOLLA
+      data_type: string
+    - name: MEPRF
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: XERSY
+      data_type: string
+    - name: PLIFZ
+      data_type: string
+    - name: MRPPP
+      data_type: string
+    - name: LFRHY
+      data_type: string
+    - name: LIBES
+      data_type: string
+    - name: LIPRE
+      data_type: string
+    - name: LISER
+      data_type: string
+    - name: INCOV
+      data_type: string
+    - name: INCO2_L
+      data_type: string
+    - name: INCO3_L
+      data_type: string
+    - name: DISPO
+      data_type: string
+    - name: BOIND
+      data_type: string
+    - name: BSTAE
+      data_type: string
+    - name: RDPRF
+      data_type: string
+    - name: MEGRU
+      data_type: string
+    - name: BOPNR
+      data_type: string
+    - name: XERSR
+      data_type: string
+    - name: ABUEB
+      data_type: string
+    - name: PAPRF
+      data_type: string
+    - name: XNBWY
+      data_type: string
+    - name: LEBRE
+      data_type: string
+    - name: BOLRE
+      data_type: string
+    - name: UMSAE
+      data_type: string
+    - name: TRANSPORT_CHAIN
+      data_type: string
+    - name: STAGING_TIME
+      data_type: string
+  - name: likp_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: VBELN
+      data_type: string
+    - name: ERZET
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: LFDAT
+      data_type: string
+    - name: VBTYP
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: TRAID
+      data_type: string
+    - name: WADAT_IST
+      data_type: string
+    - name: LIFEX
+      data_type: string
+    - name: VLSTK
+      data_type: string
+  - name: lips
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: VBELN
+      data_type: string
+    - name: POSNR
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: LGMNG
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: AEDAT
+      data_type: string
+    - name: VGBEL
+      data_type: string
+    - name: VGPOS
+      data_type: string
+    - name: LFIMG
+      data_type: string
+    - name: UMVKZ
+      data_type: string
+    - name: UMVKN
+      data_type: string
+    - name: ORMNG
+      data_type: string
+  - name: malg
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: MEINH
+      data_type: string
+    - name: LAYGR
+      data_type: string
+    - name: LMNUM
+      data_type: string
+    - name: SORF1
+      data_type: string
+    - name: HPLGR
+      data_type: string
+    - name: FACIN
+      data_type: decimal
+    - name: SHELF
+      data_type: string
+    - name: LMVER
+      data_type: string
+    - name: FRONT
+      data_type: decimal
+    - name: SHQNM
+      data_type: decimal
+    - name: SHQNO
+      data_type: decimal
+    - name: PREQN
+      data_type: decimal
+    - name: EXFLG
+      data_type: string
+    - name: LMVAR
+      data_type: string
+    - name: TISTP
+      data_type: timestamp
+    - name: OSPSK
+      data_type: string
+    - name: LABEL_TYPE_CODE
+      data_type: string
+    - name: LABEL_NUM_VALUE
+      data_type: string
+  - name: mamt_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: MEINH
+      data_type: string
+    - name: MTXID
+      data_type: string
+    - name: LFDNR
+      data_type: string
+    - name: MAKTM
+      data_type: string
+  - name: mara_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: ERSDA
+      data_type: date
+    - name: ERNAM
+      data_type: string
+    - name: LAEDA
+      data_type: date
+    - name: AENAM
+      data_type: string
+    - name: VPSTA
+      data_type: string
+    - name: PSTAT
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: MTART
+      data_type: string
+    - name: MBRSH
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: BISMT
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: BSTME
+      data_type: string
+    - name: ZEINR
+      data_type: string
+    - name: ZEIAR
+      data_type: string
+    - name: ZEIVR
+      data_type: string
+    - name: ZEIFO
+      data_type: string
+    - name: AESZN
+      data_type: string
+    - name: BLATT
+      data_type: string
+    - name: BLANZ
+      data_type: string
+    - name: FERTH
+      data_type: string
+    - name: FORMT
+      data_type: string
+    - name: GROES
+      data_type: string
+    - name: WRKST
+      data_type: string
+    - name: NORMT
+      data_type: string
+    - name: LABOR
+      data_type: string
+    - name: EKWSL
+      data_type: string
+    - name: BRGEW
+      data_type: string
+    - name: NTGEW
+      data_type: string
+    - name: GEWEI
+      data_type: string
+    - name: VOLUM
+      data_type: string
+    - name: VOLEH
+      data_type: string
+    - name: BEHVO
+      data_type: string
+    - name: RAUBE
+      data_type: string
+    - name: TEMPB
+      data_type: string
+    - name: DISST
+      data_type: string
+    - name: TRAGR
+      data_type: string
+    - name: STOFF
+      data_type: string
+    - name: SPART
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: EANNR
+      data_type: string
+    - name: WESCH
+      data_type: string
+    - name: BWVOR
+      data_type: string
+    - name: BWSCL
+      data_type: string
+    - name: SAISO
+      data_type: string
+    - name: ETIAR
+      data_type: string
+    - name: ETIFO
+      data_type: string
+    - name: ENTAR
+      data_type: string
+    - name: EAN11
+      data_type: string
+    - name: NUMTP
+      data_type: string
+    - name: LAENG
+      data_type: string
+    - name: BREIT
+      data_type: string
+    - name: HOEHE
+      data_type: string
+    - name: MEABM
+      data_type: string
+    - name: PRDHA
+      data_type: string
+    - name: AEKLK
+      data_type: string
+    - name: CADKZ
+      data_type: string
+    - name: QMPUR
+      data_type: string
+    - name: ERGEW
+      data_type: string
+    - name: ERGEI
+      data_type: string
+    - name: ERVOL
+      data_type: string
+    - name: ERVOE
+      data_type: string
+    - name: GEWTO
+      data_type: string
+    - name: VOLTO
+      data_type: string
+    - name: VABME
+      data_type: string
+    - name: KZREV
+      data_type: string
+    - name: KZKFG
+      data_type: string
+    - name: XCHPF
+      data_type: string
+    - name: VHART
+      data_type: string
+    - name: FUELG
+      data_type: string
+    - name: STFAK
+      data_type: string
+    - name: MAGRV
+      data_type: string
+    - name: BEGRU
+      data_type: string
+    - name: DATAB
+      data_type: date
+    - name: LIQDT
+      data_type: date
+    - name: SAISJ
+      data_type: string
+    - name: PLGTP
+      data_type: string
+    - name: MLGUT
+      data_type: string
+    - name: EXTWG
+      data_type: string
+    - name: SATNR
+      data_type: string
+    - name: ATTYP
+      data_type: string
+    - name: KZKUP
+      data_type: string
+    - name: KZNFM
+      data_type: string
+    - name: PMATA
+      data_type: string
+    - name: MSTAE
+      data_type: string
+    - name: MSTAV
+      data_type: string
+    - name: MSTDE
+      data_type: date
+    - name: MSTDV
+      data_type: date
+    - name: TAKLV
+      data_type: string
+    - name: RBNRM
+      data_type: string
+    - name: MHDRZ
+      data_type: string
+    - name: MHDHB
+      data_type: string
+    - name: MHDLP
+      data_type: string
+    - name: INHME
+      data_type: string
+    - name: INHAL
+      data_type: string
+    - name: VPREH
+      data_type: string
+    - name: ETIAG
+      data_type: string
+    - name: INHBR
+      data_type: string
+    - name: CMETH
+      data_type: string
+    - name: CUOBF
+      data_type: string
+    - name: KZUMW
+      data_type: string
+    - name: KOSCH
+      data_type: string
+    - name: SPROF
+      data_type: string
+    - name: NRFHG
+      data_type: string
+    - name: MFRPN
+      data_type: string
+    - name: MFRNR
+      data_type: string
+    - name: BMATN
+      data_type: string
+    - name: MPROF
+      data_type: string
+    - name: KZWSM
+      data_type: string
+    - name: SAITY
+      data_type: string
+    - name: PROFL
+      data_type: string
+    - name: IHIVI
+      data_type: string
+    - name: ILOOS
+      data_type: string
+    - name: SERLV
+      data_type: string
+    - name: KZGVH
+      data_type: string
+    - name: XGCHP
+      data_type: string
+    - name: KZEFF
+      data_type: string
+    - name: COMPL
+      data_type: string
+    - name: IPRKZ
+      data_type: string
+    - name: RDMHD
+      data_type: string
+    - name: PRZUS
+      data_type: string
+    - name: MTPOS_MARA
+      data_type: string
+    - name: BFLME
+      data_type: string
+    - name: MATFI
+      data_type: string
+    - name: CMREL
+      data_type: string
+    - name: BBTYP
+      data_type: string
+    - name: SLED_BBD
+      data_type: string
+    - name: GTIN_VARIANT
+      data_type: string
+    - name: GENNR
+      data_type: string
+    - name: RMATP
+      data_type: string
+    - name: GDS_RELEVANT
+      data_type: string
+    - name: WEORA
+      data_type: string
+    - name: HUTYP_DFLT
+      data_type: string
+    - name: PILFERABLE
+      data_type: string
+    - name: WHSTC
+      data_type: string
+    - name: WHMATGR
+      data_type: string
+    - name: HNDLCODE
+      data_type: string
+    - name: HAZMAT
+      data_type: string
+    - name: HUTYP
+      data_type: string
+    - name: TARE_VAR
+      data_type: string
+    - name: MAXC
+      data_type: string
+    - name: MAXC_TOL
+      data_type: string
+    - name: MAXL
+      data_type: string
+    - name: MAXB
+      data_type: string
+    - name: MAXH
+      data_type: string
+    - name: MAXDIM_UOM
+      data_type: string
+    - name: HERKL
+      data_type: string
+    - name: MFRGR
+      data_type: string
+    - name: QQTIME
+      data_type: string
+    - name: QQTIMEUOM
+      data_type: string
+    - name: QGRP
+      data_type: string
+    - name: SERIAL
+      data_type: string
+    - name: PS_SMARTFORM
+      data_type: string
+    - name: LOGUNIT
+      data_type: string
+    - name: CWQREL
+      data_type: string
+    - name: CWQPROC
+      data_type: string
+    - name: CWQTOLGR
+      data_type: string
+    - name: ADPROF
+      data_type: string
+    - name: IPMIPPRODUCT
+      data_type: string
+    - name: ALLOW_PMAT_IGNO_MAT
+      data_type: string
+    - name: MEDIUM
+      data_type: string
+    - name: COMMODITY
+      data_type: string
+    - name: ANIMAL_ORIGIN
+      data_type: string
+    - name: TEXTILE_COMP_IND
+      data_type: string
+    - name: SGT_CSGR
+      data_type: string
+    - name: SGT_COVSA
+      data_type: string
+    - name: SGT_STAT
+      data_type: string
+    - name: SGT_SCOPE
+      data_type: string
+    - name: SGT_REL
+      data_type: string
+    - name: FSH_MG_AT1
+      data_type: string
+    - name: FSH_MG_AT2
+      data_type: string
+    - name: FSH_MG_AT3
+      data_type: string
+    - name: FSH_SEALV
+      data_type: string
+    - name: FSH_SEAIM
+      data_type: string
+    - name: FSH_SC_MID
+      data_type: string
+    - name: ANP
+      data_type: string
+    - name: PSM_CODE
+      data_type: string
+    - name: /BEV1/LULEINH
+      data_type: string
+    - name: /BEV1/LULDEGRP
+      data_type: string
+    - name: /BEV1/NESTRUCCAT
+      data_type: string
+    - name: /DSD/SL_TOLTYP
+      data_type: string
+    - name: /DSD/SV_CNT_GRP
+      data_type: string
+    - name: /DSD/VC_GROUP
+      data_type: string
+    - name: /VSO/R_TILT_IND
+      data_type: string
+    - name: /VSO/R_STACK_IND
+      data_type: string
+    - name: /VSO/R_BOT_IND
+      data_type: string
+    - name: /VSO/R_TOP_IND
+      data_type: string
+    - name: /VSO/R_STACK_NO
+      data_type: string
+    - name: /VSO/R_PAL_IND
+      data_type: string
+    - name: /VSO/R_PAL_OVR_D
+      data_type: string
+    - name: /VSO/R_PAL_OVR_W
+      data_type: string
+    - name: /VSO/R_PAL_B_HT
+      data_type: string
+    - name: /VSO/R_PAL_MIN_H
+      data_type: string
+    - name: /VSO/R_TOL_B_HT
+      data_type: string
+    - name: /VSO/R_NO_P_GVH
+      data_type: string
+    - name: /VSO/R_QUAN_UNIT
+      data_type: string
+    - name: /VSO/R_KZGVH_IND
+      data_type: string
+    - name: PACKCODE
+      data_type: string
+    - name: DG_PACK_STATUS
+      data_type: string
+    - name: MCOND
+      data_type: string
+    - name: RETDELC
+      data_type: string
+    - name: LOGLEV_RETO
+      data_type: string
+    - name: NSNID
+      data_type: string
+    - name: ADSPC_SPC
+      data_type: string
+    - name: IMATN
+      data_type: string
+    - name: PICNUM
+      data_type: string
+    - name: WRFBSTAT
+      data_type: string
+    - name: COLOR_ATINN
+      data_type: string
+    - name: SIZE1_ATINN
+      data_type: string
+    - name: SIZE2_ATINN
+      data_type: string
+    - name: COLOR
+      data_type: string
+    - name: SIZE1
+      data_type: string
+    - name: SIZE2
+      data_type: string
+    - name: FREE_CHAR
+      data_type: string
+    - name: CARE_CODE
+      data_type: string
+    - name: BRAND_ID
+      data_type: string
+    - name: FIBER_CODE1
+      data_type: string
+    - name: FIBER_PART1
+      data_type: string
+    - name: FIBER_CODE2
+      data_type: string
+    - name: FIBER_PART2
+      data_type: string
+    - name: FIBER_CODE3
+      data_type: string
+    - name: FIBER_PART3
+      data_type: string
+    - name: FIBER_CODE4
+      data_type: string
+    - name: FIBER_PART4
+      data_type: string
+    - name: FIBER_CODE5
+      data_type: string
+    - name: FIBER_PART5
+      data_type: string
+    - name: FASHGRD
+      data_type: string
+    - name: /GPA/CLASS
+      data_type: string
+    - name: ZZ_COLOUR
+      data_type: string
+    - name: ZZ_SIZE
+      data_type: string
+    - name: ZZ_HAZMAT
+      data_type: string
+    - name: ZZ_HANDLING
+      data_type: string
+    - name: ZZ_DISPOSAL
+      data_type: string
+    - name: ZZ_TIMBER
+      data_type: string
+    - name: ZZ_VOC_LEVEL
+      data_type: string
+    - name: ZZ_COSHH_IND
+      data_type: string
+    - name: ZZ_CHIPS_IND
+      data_type: string
+    - name: ZZ_EMARK
+      data_type: string
+    - name: ZZ_INSTALL_CERT
+      data_type: string
+    - name: ZZ_FRAGILE_IND
+      data_type: string
+    - name: ZZ_DESCRIPT_CHECK
+      data_type: string
+    - name: ZZ_BARCODE_CHECK
+      data_type: string
+    - name: ZZ_REINSTATE
+      data_type: string
+    - name: ZZ_HANDLING_CAT
+      data_type: string
+    - name: ZZ_CUSTODY_CHAIN
+      data_type: string
+    - name: ZZ_CUSTODY_CERT
+      data_type: string
+    - name: ZZ_DEAL_TYPE
+      data_type: string
+    - name: ZZ_CHN_VALID_FRM
+      data_type: date
+    - name: ZZ_CHN_VALID_TO
+      data_type: date
+    - name: ZZ_CHECKOUT
+      data_type: string
+    - name: ZZ_QASTATUS
+      data_type: string
+    - name: ZZ_KFGTR
+      data_type: string
+    - name: ZZ_BATCHFLG
+      data_type: string
+    - name: ZZ_UNCLASS
+      data_type: string
+    - name: ZZ_PLM_REF
+      data_type: string
+    - name: ZZ_FNR_WEIGHT
+      data_type: string
+    - name: ZZ_FNR_WEIGHT_U
+      data_type: string
+  - name: marc
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: MMSTA
+      data_type: string
+    - name: MMSTD
+      data_type: string
+    - name: MAABC
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: AUSME
+      data_type: string
+    - name: DISMM
+      data_type: string
+    - name: DISPO
+      data_type: string
+    - name: PLIFZ
+      data_type: string
+    - name: WEBAZ
+      data_type: string
+    - name: MINBE
+      data_type: string
+    - name: EISBE
+      data_type: string
+    - name: GI_PR_TIME
+      data_type: string
+    - name: BSTMI
+      data_type: string
+    - name: MABST
+      data_type: string
+    - name: LADGR
+      data_type: string
+    - name: BWSCL
+      data_type: string
+    - name: KORDB
+      data_type: string
+    - name: STAWN
+      data_type: string
+    - name: HERKL
+      data_type: string
+    - name: TRAME
+      data_type: string
+    - name: MRPPP
+      data_type: string
+    - name: LFRHY
+      data_type: string
+    - name: RDPRF
+      data_type: string
+    - name: VRBMT
+      data_type: string
+    - name: VRBWK
+      data_type: string
+    - name: VRBDT
+      data_type: string
+    - name: VRBFK
+      data_type: string
+    - name: LGFSB
+      data_type: string
+    - name: MEGRU
+      data_type: string
+    - name: MFRGR
+      data_type: string
+    - name: LOGGR
+      data_type: string
+    - name: FPRFM
+      data_type: string
+    - name: EISLO
+      data_type: string
+    - name: MIN_TROC
+      data_type: string
+    - name: MAX_TROC
+      data_type: string
+    - name: TARGET_STOCK
+      data_type: string
+    - name: ZZ_ROUTE_PROFILE
+      data_type: string
+  - name: mard_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: LFMON
+      data_type: string
+    - name: LABST
+      data_type: string
+    - name: UMLME
+      data_type: string
+    - name: INSME
+      data_type: string
+    - name: EINME
+      data_type: string
+    - name: SPEME
+      data_type: string
+    - name: RETME
+      data_type: string
+    - name: FSH_SALLOC_QTY_S
+      data_type: decimal
+  - name: marm_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: MEINH
+      data_type: string
+    - name: UMREZ
+      data_type: string
+    - name: UMREN
+      data_type: string
+    - name: EANNR
+      data_type: string
+    - name: EAN11
+      data_type: string
+    - name: NUMTP
+      data_type: string
+    - name: LAENG
+      data_type: string
+    - name: BREIT
+      data_type: string
+    - name: HOEHE
+      data_type: string
+    - name: MEABM
+      data_type: string
+    - name: VOLUM
+      data_type: string
+    - name: VOLEH
+      data_type: string
+    - name: BRGEW
+      data_type: string
+    - name: GEWEI
+      data_type: string
+    - name: MESUB
+      data_type: string
+    - name: ATINN
+      data_type: string
+    - name: MESRT
+      data_type: string
+    - name: XFHDW
+      data_type: string
+    - name: XBEWW
+      data_type: string
+    - name: KZWSO
+      data_type: string
+    - name: MSEHI
+      data_type: string
+    - name: BFLME_MARM
+      data_type: string
+    - name: GTIN_VARIANT
+      data_type: string
+    - name: NEST_FTR
+      data_type: string
+    - name: MAX_STACK
+      data_type: string
+    - name: CAPAUSE
+      data_type: string
+    - name: TY2TQ
+      data_type: string
+  - name: mast
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: STLAN
+      data_type: string
+    - name: STLNR
+      data_type: string
+    - name: STLAL
+      data_type: string
+    - name: LOSVN
+      data_type: string
+    - name: LOSBS
+      data_type: string
+    - name: ANDAT
+      data_type: string
+    - name: ANNAM
+      data_type: string
+    - name: AEDAT
+      data_type: string
+    - name: AENAM
+      data_type: string
+    - name: CSLTY
+      data_type: string
+  - name: maw1_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: BBTYP
+      data_type: string
+    - name: SERVV
+      data_type: string
+    - name: WMAAB
+      data_type: string
+    - name: WEKGR
+      data_type: string
+    - name: WVRKM
+      data_type: string
+    - name: WAUSM
+      data_type: string
+    - name: WHERL
+      data_type: string
+    - name: WHERR
+      data_type: string
+    - name: WLADG
+      data_type: string
+    - name: SSTUF
+      data_type: string
+    - name: PFLKS
+      data_type: string
+    - name: LSTFL
+      data_type: string
+    - name: LSTVZ
+      data_type: string
+    - name: LSTAK
+      data_type: string
+    - name: LDVFL
+      data_type: date
+    - name: LDBFL
+      data_type: date
+    - name: LDVZL
+      data_type: date
+    - name: LDBZL
+      data_type: date
+    - name: VDVFL
+      data_type: date
+    - name: VDBFL
+      data_type: date
+    - name: VDVZL
+      data_type: date
+    - name: VDBZL
+      data_type: date
+    - name: WBKLA
+      data_type: string
+    - name: WSTAW
+      data_type: string
+    - name: WPSTA
+      data_type: string
+    - name: WBWSP
+      data_type: string
+    - name: WEXPM
+      data_type: string
+    - name: KWDHT
+      data_type: string
+    - name: PRERF
+      data_type: string
+    - name: RBZUL
+      data_type: string
+    - name: SCAGR
+      data_type: string
+    - name: CNPRO
+      data_type: string
+  - name: mbew
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KALNR
+      data_type: string
+    - name: LFGJA
+      data_type: string
+    - name: PDATL
+      data_type: string
+    - name: LFMON
+      data_type: string
+    - name: VPRSV
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: VERPR
+      data_type: string
+    - name: PEINH
+      data_type: string
+    - name: KALN1
+      data_type: string
+    - name: BWKEY
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: STPRS
+      data_type: string
+    - name: TIMESTAMP
+      data_type: string
+    - name: LBKUM
+      data_type: string
+    - name: SALK3
+      data_type: string
+    - name: BKLAS
+      data_type: string
+    - name: BWTAR
+      data_type: string
+  - name: mean_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: MEINH
+      data_type: string
+    - name: LFNUM
+      data_type: string
+    - name: EAN11
+      data_type: string
+    - name: EANTP
+      data_type: string
+    - name: HPEAN
+      data_type: string
+    - name: SGT_CATV
+      data_type: string
+  - name: mseg
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MBLNR
+      data_type: string
+    - name: MJAHR
+      data_type: string
+    - name: ZEILE
+      data_type: string
+    - name: BWART
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: SOBKZ
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: KDAUF
+      data_type: string
+    - name: KDPOS
+      data_type: string
+    - name: SHKZG
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: DMBTR
+      data_type: string
+    - name: MENGE
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: UMMAT
+      data_type: string
+    - name: UMWRK
+      data_type: string
+    - name: KZBEW
+      data_type: string
+    - name: LGTYP
+      data_type: string
+    - name: LGPLA
+      data_type: string
+    - name: BWLVS
+      data_type: string
+    - name: GRUND
+      data_type: string
+    - name: EXBWR
+      data_type: string
+    - name: BUSTW
+      data_type: string
+    - name: LBKUM
+      data_type: string
+    - name: SALK3
+      data_type: string
+    - name: MAT_KDAUF
+      data_type: string
+    - name: MAT_KDPOS
+      data_type: string
+    - name: VGART_MKPF
+      data_type: string
+    - name: BUDAT_MKPF
+      data_type: string
+  - name: mseg_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MBLNR
+      data_type: string
+    - name: MJAHR
+      data_type: string
+    - name: ZEILE
+      data_type: string
+    - name: LINE_ID
+      data_type: string
+    - name: PARENT_ID
+      data_type: string
+    - name: LINE_DEPTH
+      data_type: string
+    - name: MAA_URZEI
+      data_type: string
+    - name: BWART
+      data_type: string
+    - name: XAUTO
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: CHARG
+      data_type: string
+    - name: INSMK
+      data_type: string
+    - name: ZUSCH
+      data_type: string
+    - name: ZUSTD
+      data_type: string
+    - name: SOBKZ
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: KDAUF
+      data_type: string
+    - name: KDPOS
+      data_type: string
+    - name: KDEIN
+      data_type: string
+    - name: PLPLA
+      data_type: string
+    - name: SHKZG
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: DMBTR
+      data_type: string
+    - name: BNBTR
+      data_type: string
+    - name: BUALT
+      data_type: string
+    - name: SHKUM
+      data_type: string
+    - name: DMBUM
+      data_type: string
+    - name: BWTAR
+      data_type: string
+    - name: MENGE
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: ERFMG
+      data_type: string
+    - name: ERFME
+      data_type: string
+    - name: BPMNG
+      data_type: string
+    - name: BPRME
+      data_type: string
+    - name: EBELN
+      data_type: string
+    - name: EBELP
+      data_type: string
+    - name: LFBJA
+      data_type: string
+    - name: LFBNR
+      data_type: string
+    - name: LFPOS
+      data_type: string
+    - name: SJAHR
+      data_type: string
+    - name: SMBLN
+      data_type: string
+    - name: SMBLP
+      data_type: string
+    - name: ELIKZ
+      data_type: string
+    - name: SGTXT
+      data_type: string
+    - name: EQUNR
+      data_type: string
+    - name: WEMPF
+      data_type: string
+    - name: ABLAD
+      data_type: string
+    - name: GSBER
+      data_type: string
+    - name: KOKRS
+      data_type: string
+    - name: PARGB
+      data_type: string
+    - name: PARBU
+      data_type: string
+    - name: KOSTL
+      data_type: string
+    - name: PROJN
+      data_type: string
+    - name: AUFNR
+      data_type: string
+    - name: ANLN1
+      data_type: string
+    - name: ANLN2
+      data_type: string
+    - name: XSKST
+      data_type: string
+    - name: XSAUF
+      data_type: string
+    - name: XSPRO
+      data_type: string
+    - name: XSERG
+      data_type: string
+    - name: GJAHR
+      data_type: string
+    - name: XRUEM
+      data_type: string
+    - name: XRUEJ
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: BELNR
+      data_type: string
+    - name: BUZEI
+      data_type: string
+    - name: BELUM
+      data_type: string
+    - name: BUZUM
+      data_type: string
+    - name: RSNUM
+      data_type: string
+    - name: RSPOS
+      data_type: string
+    - name: KZEAR
+      data_type: string
+    - name: PBAMG
+      data_type: string
+    - name: KZSTR
+      data_type: string
+    - name: UMMAT
+      data_type: string
+    - name: UMWRK
+      data_type: string
+    - name: UMLGO
+      data_type: string
+    - name: UMCHA
+      data_type: string
+    - name: UMZST
+      data_type: string
+    - name: UMZUS
+      data_type: string
+    - name: UMBAR
+      data_type: string
+    - name: UMSOK
+      data_type: string
+    - name: KZBEW
+      data_type: string
+    - name: KZVBR
+      data_type: string
+    - name: KZZUG
+      data_type: string
+    - name: WEUNB
+      data_type: string
+    - name: PALAN
+      data_type: string
+    - name: LGNUM
+      data_type: string
+    - name: LGTYP
+      data_type: string
+    - name: LGPLA
+      data_type: string
+    - name: BESTQ
+      data_type: string
+    - name: BWLVS
+      data_type: string
+    - name: TBNUM
+      data_type: string
+    - name: TBPOS
+      data_type: string
+    - name: XBLVS
+      data_type: string
+    - name: VSCHN
+      data_type: string
+    - name: NSCHN
+      data_type: string
+    - name: DYPLA
+      data_type: string
+    - name: UBNUM
+      data_type: string
+    - name: TBPRI
+      data_type: string
+    - name: TANUM
+      data_type: string
+    - name: WEANZ
+      data_type: string
+    - name: GRUND
+      data_type: string
+    - name: EVERS
+      data_type: string
+    - name: EVERE
+      data_type: string
+    - name: IMKEY
+      data_type: string
+    - name: KSTRG
+      data_type: string
+    - name: PAOBJNR
+      data_type: string
+    - name: PRCTR
+      data_type: string
+    - name: PS_PSP_PNR
+      data_type: string
+    - name: NPLNR
+      data_type: string
+    - name: AUFPL
+      data_type: string
+    - name: APLZL
+      data_type: string
+    - name: AUFPS
+      data_type: string
+    - name: VPTNR
+      data_type: string
+    - name: FIPOS
+      data_type: string
+    - name: SAKTO
+      data_type: string
+    - name: BSTMG
+      data_type: string
+    - name: BSTME
+      data_type: string
+    - name: XWSBR
+      data_type: string
+    - name: EMLIF
+      data_type: string
+    - name: EXBWR
+      data_type: string
+    - name: VKWRT
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: ZEKKN
+      data_type: string
+    - name: VFDAT
+      data_type: string
+    - name: CUOBJ_CH
+      data_type: string
+    - name: EXVKW
+      data_type: string
+    - name: PPRCTR
+      data_type: string
+    - name: RSART
+      data_type: string
+    - name: GEBER
+      data_type: string
+    - name: FISTL
+      data_type: string
+    - name: MATBF
+      data_type: string
+    - name: UMMAB
+      data_type: string
+    - name: BUSTM
+      data_type: string
+    - name: BUSTW
+      data_type: string
+    - name: MENGU
+      data_type: string
+    - name: WERTU
+      data_type: string
+    - name: LBKUM
+      data_type: string
+    - name: SALK3
+      data_type: string
+    - name: VPRSV
+      data_type: string
+    - name: FKBER
+      data_type: string
+    - name: DABRBZ
+      data_type: string
+    - name: VKWRA
+      data_type: string
+    - name: DABRZ
+      data_type: string
+    - name: XBEAU
+      data_type: string
+    - name: LSMNG
+      data_type: string
+    - name: LSMEH
+      data_type: string
+    - name: KZBWS
+      data_type: string
+    - name: QINSPST
+      data_type: string
+    - name: URZEI
+      data_type: string
+    - name: J_1BEXBASE
+      data_type: string
+    - name: MWSKZ
+      data_type: string
+    - name: TXJCD
+      data_type: string
+    - name: EMATN
+      data_type: string
+    - name: J_1AGIRUPD
+      data_type: string
+    - name: VKMWS
+      data_type: string
+    - name: HSDAT
+      data_type: string
+    - name: BERKZ
+      data_type: string
+    - name: MAT_KDAUF
+      data_type: string
+    - name: MAT_KDPOS
+      data_type: string
+    - name: MAT_PSPNR
+      data_type: string
+    - name: XWOFF
+      data_type: string
+    - name: BEMOT
+      data_type: string
+    - name: PRZNR
+      data_type: string
+    - name: LLIEF
+      data_type: string
+    - name: LSTAR
+      data_type: string
+    - name: XOBEW
+      data_type: string
+    - name: GRANT_NBR
+      data_type: string
+    - name: ZUSTD_T156M
+      data_type: string
+    - name: SPE_GTS_STOCK_TY
+      data_type: string
+    - name: KBLNR
+      data_type: string
+    - name: KBLPOS
+      data_type: string
+    - name: XMACC
+      data_type: string
+    - name: VGART_MKPF
+      data_type: string
+    - name: BUDAT_MKPF
+      data_type: string
+    - name: CPUDT_MKPF
+      data_type: string
+    - name: CPUTM_MKPF
+      data_type: string
+    - name: USNAM_MKPF
+      data_type: string
+    - name: XBLNR_MKPF
+      data_type: string
+    - name: TCODE2_MKPF
+      data_type: string
+    - name: VBELN_IM
+      data_type: string
+    - name: VBELP_IM
+      data_type: string
+    - name: SGT_SCAT
+      data_type: string
+    - name: SGT_UMSCAT
+      data_type: string
+    - name: SGT_RCAT
+      data_type: string
+    - name: DISUB_OWNER
+      data_type: string
+    - name: FSH_SEASON_YEAR
+      data_type: string
+    - name: FSH_SEASON
+      data_type: string
+    - name: FSH_COLLECTION
+      data_type: string
+    - name: FSH_THEME
+      data_type: string
+    - name: FSH_UMSEA_YR
+      data_type: string
+    - name: FSH_UMSEA
+      data_type: string
+    - name: FSH_UMCOLL
+      data_type: string
+    - name: FSH_UMTHEME
+      data_type: string
+    - name: SGT_CHINT
+      data_type: string
+    - name: FSH_DEALLOC_QTY
+      data_type: string
+    - name: OINAVNW
+      data_type: string
+    - name: OICONDCOD
+      data_type: string
+    - name: CONDI
+      data_type: string
+    - name: WRF_CHARSTC1
+      data_type: string
+    - name: WRF_CHARSTC2
+      data_type: string
+    - name: WRF_CHARSTC3
+      data_type: string
+  - name: mska
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: CHARG
+      data_type: string
+    - name: SOBKZ
+      data_type: string
+    - name: VBELN
+      data_type: string
+    - name: POSNR
+      data_type: int
+    - name: LFGJA
+      data_type: int
+    - name: LFMON
+      data_type: int
+    - name: KASPR
+      data_type: string
+    - name: KALAB
+      data_type: decimal
+    - name: KAINS
+      data_type: decimal
+    - name: KASPE
+      data_type: decimal
+    - name: KAVLA
+      data_type: decimal
+    - name: KAVIN
+      data_type: decimal
+    - name: KAVSP
+      data_type: decimal
+    - name: KAILL
+      data_type: string
+    - name: KAILQ
+      data_type: string
+    - name: KAILS
+      data_type: string
+    - name: KAVLL
+      data_type: string
+    - name: KAVLQ
+      data_type: string
+    - name: KAVLS
+      data_type: string
+    - name: KAFLL
+      data_type: string
+    - name: KAFLQ
+      data_type: string
+    - name: KAFLS
+      data_type: string
+    - name: KADLL
+      data_type: date
+    - name: KAEIN
+      data_type: decimal
+    - name: KAVEI
+      data_type: decimal
+    - name: ERSDA
+      data_type: date
+    - name: KAJIN
+      data_type: int
+    - name: KARUE
+      data_type: string
+    - name: SGT_SCAT
+      data_type: string
+    - name: FSH_SEASON_YEAR
+      data_type: string
+    - name: FSH_SEASON
+      data_type: string
+    - name: FSH_COLLECTION
+      data_type: string
+    - name: FSH_THEME
+      data_type: string
+    - name: FSH_SALLOC_QTY
+      data_type: decimal
+  - name: mssa
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: SOBKZ
+      data_type: string
+    - name: VBELN
+      data_type: string
+    - name: POSNR
+      data_type: int
+    - name: LFGJA
+      data_type: int
+    - name: LFMON
+      data_type: int
+    - name: SALAB
+      data_type: decimal
+    - name: SAINS
+      data_type: decimal
+    - name: SASPE
+      data_type: decimal
+    - name: SAEIN
+      data_type: decimal
+    - name: ERSDA
+      data_type: string
+    - name: KZBWS
+      data_type: string
+    - name: SATRA
+      data_type: decimal
+    - name: SARUE
+      data_type: string
+    - name: SABWE
+      data_type: decimal
+  - name: mvke_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: VERSG
+      data_type: string
+    - name: BONUS
+      data_type: string
+    - name: PROVG
+      data_type: string
+    - name: SKTOF
+      data_type: string
+    - name: VMSTA
+      data_type: string
+    - name: VMSTD
+      data_type: date
+    - name: AUMNG
+      data_type: string
+    - name: LFMNG
+      data_type: string
+    - name: EFMNG
+      data_type: string
+    - name: SCMNG
+      data_type: string
+    - name: SCHME
+      data_type: string
+    - name: VRKME
+      data_type: string
+    - name: MTPOS
+      data_type: string
+    - name: DWERK
+      data_type: string
+    - name: PRODH
+      data_type: string
+    - name: PMATN
+      data_type: string
+    - name: KONDM
+      data_type: string
+    - name: KTGRM
+      data_type: string
+    - name: MVGR1
+      data_type: string
+    - name: MVGR2
+      data_type: string
+    - name: MVGR3
+      data_type: string
+    - name: MVGR4
+      data_type: string
+    - name: MVGR5
+      data_type: string
+    - name: SSTUF
+      data_type: string
+    - name: PFLKS
+      data_type: string
+    - name: LSTFL
+      data_type: string
+    - name: LSTVZ
+      data_type: string
+    - name: LSTAK
+      data_type: string
+    - name: LDVFL
+      data_type: date
+    - name: LDBFL
+      data_type: date
+    - name: LDVZL
+      data_type: date
+    - name: LDBZL
+      data_type: date
+    - name: VDVFL
+      data_type: date
+    - name: VDBFL
+      data_type: date
+    - name: VDVZL
+      data_type: date
+    - name: VDBZL
+      data_type: date
+    - name: PRAT1
+      data_type: string
+    - name: PRAT2
+      data_type: string
+    - name: PRAT3
+      data_type: string
+    - name: PRAT4
+      data_type: string
+    - name: PRAT5
+      data_type: string
+    - name: PRAT6
+      data_type: string
+    - name: PRAT7
+      data_type: string
+    - name: PRAT8
+      data_type: string
+    - name: PRAT9
+      data_type: string
+    - name: PRATA
+      data_type: string
+    - name: RDPRF
+      data_type: string
+    - name: MEGRU
+      data_type: string
+    - name: LFMAX
+      data_type: string
+    - name: RJART
+      data_type: string
+    - name: PBIND
+      data_type: string
+    - name: VAVME
+      data_type: string
+    - name: MATKC
+      data_type: string
+    - name: PVMSO
+      data_type: string
+    - name: /BEV1/EMLGRP
+      data_type: string
+    - name: /BEV1/EMDRCKSPL
+      data_type: string
+    - name: /BEV1/RPBEZME
+      data_type: string
+    - name: /BEV1/RPSNS
+      data_type: string
+    - name: /BEV1/RPSFA
+      data_type: string
+    - name: /BEV1/RPSKI
+      data_type: string
+    - name: /BEV1/RPSCO
+      data_type: string
+    - name: /BEV1/RPSSO
+      data_type: string
+    - name: PLGTP
+      data_type: string
+    - name: ZZ_PRICE_INCREASE
+      data_type: string
+    - name: ZZ_PRICE_DECREASE
+      data_type: string
+    - name: ZZ_WEEE_CATEGORY
+      data_type: string
+    - name: ZZ_WEEE_SUB_CAT
+      data_type: string
+    - name: ZZ_CAD_INDICATOR
+      data_type: string
+    - name: ZZ_SPARE_PARTS
+      data_type: string
+    - name: ZZ_CUSTODY_CHAIN
+      data_type: string
+    - name: ZZ_CUSTODY_CERT
+      data_type: string
+    - name: ZZ_CHN_VALID_FRM
+      data_type: date
+    - name: ZZ_CHN_VALID_TO
+      data_type: date
+    - name: ZZ_CHN_TYPE_CERT
+      data_type: string
+    - name: ZZ_QASTATUS
+      data_type: string
+    - name: ZZ_HAZMAT
+      data_type: string
+    - name: ZZ_WEEE_SUB_D3E
+      data_type: string
+    - name: ZZ_GIFTCARD_TYPE
+      data_type: string
+    - name: ZZ_COMMON_CODE
+      data_type: string
+    - name: ZZ_SKIP_ID
+      data_type: string
+    - name: ZZ_VOLUM
+      data_type: string
+    - name: ZZ_VOLEH
+      data_type: string
+    - name: ZZ_FIRST_PRICE
+      data_type: string
+    - name: ZZ_WAR_LIST
+      data_type: string
+    - name: ZZ_PV_ELEMENT
+      data_type: string
+    - name: ZZ_UNIT
+      data_type: string
+    - name: ZZ_FRAGILE
+      data_type: string
+    - name: ZZ_LIQUID
+      data_type: string
+    - name: ZZ_PALLET
+      data_type: string
+    - name: ZZ_MPICK
+      data_type: string
+    - name: ZZ_PLASTIC
+      data_type: string
+    - name: ZZ_PLASTIC_UNIT
+      data_type: string
+    - name: ZZ_NON_RECYCLED
+      data_type: string
+    - name: ZZ_NON_REC_UNIT
+      data_type: string
+    - name: ZZ_CONTAINER_TYP
+      data_type: string
+    - name: ZZ_CONTAINER_QTY
+      data_type: string
+    - name: ZZ_REDUCED_VAT_ELIGIBLE
+      data_type: string
+    - name: ZZ_UPDATED_ON_DATE
+      data_type: date
+  - name: makt_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: MAKTX
+      data_type: string
+    - name: MAKTG
+      data_type: string
+  - name: rdmt_cust_type_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: Customer_type
+      data_type: string
+  - name: rdmt_cust_typet_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: CUSTOMER_TYPE
+      data_type: string
+    - name: CUSTOMER_TYPET
+      data_type: string
+  - name: rdmt_med_type_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MEDIA_TYPE
+      data_type: string
+  - name: rdmt_med_typet_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: MEDIA_TYPE
+      data_type: string
+    - name: MEDIA_TYPET
+      data_type: string
+  - name: retail_price_static
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DEPOT
+      data_type: int
+    - name: ARTICLE
+      data_type: string
+    - name: EAN11
+      data_type: string
+    - name: DATE_DE_DEBUT
+      data_type: string
+    - name: DATE_DE_FIN
+      data_type: string
+    - name: PRIX_UV_TTC
+      data_type: string
+    - name: UV
+      data_type: string
+    - name: KNUM_AG
+      data_type: string
+    - name: NOENRGCOND
+      data_type: string
+  - name: stpo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: STLTY
+      data_type: string
+    - name: STLNR
+      data_type: string
+    - name: STLKN
+      data_type: int
+    - name: STPOZ
+      data_type: int
+    - name: DATUV
+      data_type: string
+    - name: TECHV
+      data_type: string
+    - name: AENNR
+      data_type: string
+    - name: LKENZ
+      data_type: string
+    - name: VGKNT
+      data_type: int
+    - name: VGPZL
+      data_type: int
+    - name: ANDAT
+      data_type: string
+    - name: ANNAM
+      data_type: string
+    - name: AEDAT
+      data_type: string
+    - name: AENAM
+      data_type: string
+    - name: IDNRK
+      data_type: string
+    - name: PSWRK
+      data_type: string
+    - name: POSTP
+      data_type: string
+    - name: POSNR
+      data_type: string
+    - name: SORTF
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: MENGE
+      data_type: string
+    - name: FMENG
+      data_type: string
+    - name: AUSCH
+      data_type: string
+    - name: AVOAU
+      data_type: string
+    - name: NETAU
+      data_type: string
+    - name: SCHGT
+      data_type: string
+    - name: BEIKZ
+      data_type: string
+    - name: ERSKZ
+      data_type: string
+    - name: RVREL
+      data_type: string
+    - name: SANFE
+      data_type: string
+    - name: SANIN
+      data_type: string
+    - name: SANKA
+      data_type: string
+    - name: SANKO
+      data_type: string
+    - name: SANVS
+      data_type: string
+    - name: STKKZ
+      data_type: string
+    - name: REKRI
+      data_type: string
+    - name: REKRS
+      data_type: string
+    - name: CADPO
+      data_type: string
+    - name: NFMAT
+      data_type: string
+    - name: NLFZT
+      data_type: int
+    - name: VERTI
+      data_type: string
+    - name: ALPOS
+      data_type: string
+    - name: EWAHR
+      data_type: int
+    - name: EKGRP
+      data_type: string
+    - name: LIFZT
+      data_type: int
+    - name: LIFNR
+      data_type: string
+    - name: PREIS
+      data_type: string
+    - name: PEINH
+      data_type: int
+    - name: WAERS
+      data_type: string
+    - name: SAKTO
+      data_type: string
+    - name: ROANZ
+      data_type: string
+    - name: ROMS1
+      data_type: string
+    - name: ROMS2
+      data_type: string
+    - name: ROMS3
+      data_type: string
+    - name: ROMEI
+      data_type: string
+    - name: ROMEN
+      data_type: string
+    - name: RFORM
+      data_type: string
+    - name: UPSKZ
+      data_type: string
+    - name: VALKZ
+      data_type: string
+    - name: LTXSP
+      data_type: string
+    - name: POTX1
+      data_type: string
+    - name: POTX2
+      data_type: string
+    - name: OBJTY
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: WEBAZ
+      data_type: string
+    - name: DOKAR
+      data_type: string
+    - name: DOKNR
+      data_type: string
+    - name: DOKVR
+      data_type: string
+    - name: DOKTL
+      data_type: string
+    - name: CSSTR
+      data_type: string
+    - name: CLASS
+      data_type: string
+    - name: KLART
+      data_type: string
+    - name: POTPR
+      data_type: string
+    - name: AWAKZ
+      data_type: string
+    - name: INSKZ
+      data_type: string
+    - name: VCEKZ
+      data_type: string
+    - name: VSTKZ
+      data_type: string
+    - name: VACKZ
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: CLOBK
+      data_type: string
+    - name: CLMUL
+      data_type: string
+    - name: CLALT
+      data_type: string
+    - name: CVIEW
+      data_type: string
+    - name: KNOBJ
+      data_type: int
+    - name: LGORT
+      data_type: string
+    - name: KZKUP
+      data_type: string
+    - name: INTRM
+      data_type: string
+    - name: TPEKZ
+      data_type: string
+    - name: STVKN
+      data_type: int
+    - name: DVDAT
+      data_type: string
+    - name: DVNAM
+      data_type: string
+    - name: DSPST
+      data_type: string
+    - name: ALPST
+      data_type: string
+    - name: ALPRF
+      data_type: int
+    - name: ALPGR
+      data_type: string
+    - name: KZNFP
+      data_type: string
+    - name: NFGRP
+      data_type: string
+    - name: NFEAG
+      data_type: string
+    - name: KNDVB
+      data_type: string
+    - name: KNDBZ
+      data_type: string
+    - name: KSTTY
+      data_type: string
+    - name: KSTNR
+      data_type: string
+    - name: KSTKN
+      data_type: int
+    - name: KSTPZ
+      data_type: int
+    - name: CLSZU
+      data_type: int
+    - name: KZCLB
+      data_type: string
+    - name: AEHLP
+      data_type: int
+    - name: PRVBE
+      data_type: string
+    - name: NLFZV
+      data_type: int
+    - name: NLFMV
+      data_type: int
+    - name: IDPOS
+      data_type: string
+    - name: IDHIS
+      data_type: int
+    - name: IDVAR
+      data_type: string
+    - name: ALEKZ
+      data_type: string
+    - name: ITMID
+      data_type: string
+    - name: GUID
+      data_type: string
+    - name: ITSOB
+      data_type: string
+    - name: RFPNT
+      data_type: string
+    - name: GUIDX
+      data_type: string
+    - name: SGT_CMKZ
+      data_type: string
+    - name: SGT_CATV
+      data_type: string
+    - name: VALID_TO
+      data_type: string
+    - name: VALID_TO_RKEY
+      data_type: string
+    - name: ECN_TO
+      data_type: string
+    - name: ECN_TO_RKEY
+      data_type: string
+    - name: ABLAD
+      data_type: string
+    - name: WEMPF
+      data_type: string
+    - name: CUFACTOR
+      data_type: int
+    - name: FSH_VMKZ
+      data_type: string
+    - name: FSH_PGQR
+      data_type: string
+    - name: FSH_PGQRRF
+      data_type: string
+    - name: FSH_CRITICAL_COMP
+      data_type: string
+    - name: FSH_CRITICAL_LEVEL
+      data_type: int
+    - name: FUNCID
+      data_type: string
+  - name: swor
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: CLINT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: KLPOS
+      data_type: string
+    - name: KSCHL
+      data_type: string
+    - name: KSCHG
+      data_type: string
+  - name: klah_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: CLINT
+      data_type: int
+    - name: KLART
+      data_type: string
+    - name: CLASS
+      data_type: string
+    - name: STATU
+      data_type: string
+    - name: KLAGR
+      data_type: string
+    - name: BGRSE
+      data_type: string
+    - name: BGRKL
+      data_type: string
+    - name: BGRKP
+      data_type: string
+    - name: ANAME
+      data_type: string
+    - name: ADATU
+      data_type: string
+    - name: VNAME
+      data_type: string
+    - name: VDATU
+      data_type: string
+    - name: VONDT
+      data_type: string
+    - name: BISDT
+      data_type: string
+    - name: ANZUO
+      data_type: string
+    - name: PRAUS
+      data_type: string
+    - name: SICHT
+      data_type: string
+    - name: DOKNR
+      data_type: string
+    - name: DOKAR
+      data_type: string
+    - name: DOKTL
+      data_type: string
+    - name: DOKVR
+      data_type: string
+    - name: DINKZ
+      data_type: string
+    - name: NNORM
+      data_type: string
+    - name: NORMN
+      data_type: string
+    - name: NORMB
+      data_type: string
+    - name: NRMT1
+      data_type: string
+    - name: NRMT2
+      data_type: string
+    - name: AUSGD
+      data_type: string
+    - name: VERSD
+      data_type: string
+    - name: VERSI
+      data_type: string
+    - name: LEIST
+      data_type: string
+    - name: VERWE
+      data_type: string
+    - name: SPART
+      data_type: string
+    - name: LREF3
+      data_type: string
+    - name: WWSKZ
+      data_type: string
+    - name: WWSSI
+      data_type: string
+    - name: POTPR
+      data_type: string
+    - name: CLOBK
+      data_type: string
+    - name: CLMUL
+      data_type: string
+    - name: CVIEW
+      data_type: string
+    - name: DISST
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: CLMOD
+      data_type: string
+    - name: VWSTL
+      data_type: string
+    - name: VWPLA
+      data_type: string
+    - name: CLALT
+      data_type: string
+    - name: LBREI
+      data_type: string
+    - name: BNAME
+      data_type: string
+    - name: MAXBL
+      data_type: string
+    - name: KNOBJ
+      data_type: string
+    - name: LOCLA
+      data_type: string
+    - name: KATALOG
+      data_type: string
+    - name: KDOKAZ
+      data_type: string
+    - name: GENRKZ
+      data_type: string
+  - name: kssk_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: OBJEK
+      data_type: string
+    - name: MAFID
+      data_type: string
+    - name: KLART
+      data_type: string
+    - name: CLINT
+      data_type: string
+    - name: ADZHL
+      data_type: string
+    - name: ZAEHL
+      data_type: smallint
+    - name: STATU
+      data_type: string
+    - name: STDCL
+      data_type: string
+    - name: REKRI
+      data_type: string
+    - name: AENNR
+      data_type: string
+    - name: DATUV
+      data_type: string
+    - name: LKENZ
+      data_type: string
+    - name: DATUB
+      data_type: string
+  - name: t001w_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: NAME1
+      data_type: string
+    - name: BWKEY
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: FABKL
+      data_type: string
+    - name: NAME2
+      data_type: string
+    - name: STRAS
+      data_type: string
+    - name: PFACH
+      data_type: string
+    - name: PSTLZ
+      data_type: string
+    - name: ORT01
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: CHAZV
+      data_type: string
+    - name: KKOWK
+      data_type: string
+    - name: KORDB
+      data_type: string
+    - name: BEDPL
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: REGIO
+      data_type: string
+    - name: COUNC
+      data_type: string
+    - name: CITYC
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: IWERK
+      data_type: string
+    - name: TXJCD
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: SPART
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: WKSOP
+      data_type: string
+    - name: AWSLS
+      data_type: string
+    - name: CHAZV_OLD
+      data_type: string
+    - name: VLFKZ
+      data_type: string
+    - name: BZIRK
+      data_type: string
+    - name: ZONE1
+      data_type: string
+    - name: TAXIW
+      data_type: string
+    - name: BZQHL
+      data_type: string
+    - name: LET01
+      data_type: double
+    - name: LET02
+      data_type: double
+    - name: LET03
+      data_type: double
+    - name: TXNAM_MA1
+      data_type: string
+    - name: TXNAM_MA2
+      data_type: string
+    - name: TXNAM_MA3
+      data_type: string
+    - name: BETOL
+      data_type: string
+    - name: J_1BBRANCH
+      data_type: string
+    - name: VTBFI
+      data_type: string
+    - name: FPRFW
+      data_type: string
+    - name: ACHVM
+      data_type: string
+    - name: DVSART
+      data_type: string
+    - name: NODETYPE
+      data_type: string
+    - name: NSCHEMA
+      data_type: string
+    - name: PKOSA
+      data_type: string
+    - name: MISCH
+      data_type: string
+    - name: MGVUPD
+      data_type: string
+    - name: VSTEL
+      data_type: string
+    - name: MGVLAUPD
+      data_type: string
+    - name: MGVLAREVAL
+      data_type: string
+    - name: SOURCING
+      data_type: string
+    - name: SGT_STAT
+      data_type: string
+    - name: FSH_MG_ARUN_REQ
+      data_type: string
+    - name: FSH_SEAIM
+      data_type: string
+    - name: FSH_BOM_MAINTENANCE
+      data_type: string
+    - name: OILIVAL
+      data_type: string
+    - name: OIHVTYPE
+      data_type: string
+    - name: OIHCREDIPI
+      data_type: string
+    - name: STORETYPE
+      data_type: string
+    - name: DEP_STORE
+      data_type: string
+  - name: t001w_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: NAME1
+      data_type: string
+    - name: BWKEY
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: FABKL
+      data_type: string
+    - name: NAME2
+      data_type: string
+    - name: STRAS
+      data_type: string
+    - name: PFACH
+      data_type: string
+    - name: PSTLZ
+      data_type: string
+    - name: ORT01
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: CHAZV
+      data_type: string
+    - name: KKOWK
+      data_type: string
+    - name: KORDB
+      data_type: string
+    - name: BEDPL
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: REGIO
+      data_type: string
+    - name: COUNC
+      data_type: string
+    - name: CITYC
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: IWERK
+      data_type: string
+    - name: TXJCD
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: SPART
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: WKSOP
+      data_type: string
+    - name: AWSLS
+      data_type: string
+    - name: CHAZV_OLD
+      data_type: string
+    - name: VLFKZ
+      data_type: string
+    - name: BZIRK
+      data_type: string
+    - name: ZONE1
+      data_type: string
+    - name: TAXIW
+      data_type: string
+    - name: BZQHL
+      data_type: string
+    - name: LET01
+      data_type: double
+    - name: LET02
+      data_type: double
+    - name: LET03
+      data_type: double
+    - name: TXNAM_MA1
+      data_type: string
+    - name: TXNAM_MA2
+      data_type: string
+    - name: TXNAM_MA3
+      data_type: string
+    - name: BETOL
+      data_type: string
+    - name: J_1BBRANCH
+      data_type: string
+    - name: VTBFI
+      data_type: string
+    - name: FPRFW
+      data_type: string
+    - name: ACHVM
+      data_type: string
+    - name: DVSART
+      data_type: string
+    - name: NODETYPE
+      data_type: string
+    - name: NSCHEMA
+      data_type: string
+    - name: PKOSA
+      data_type: string
+    - name: MISCH
+      data_type: string
+    - name: MGVUPD
+      data_type: string
+    - name: VSTEL
+      data_type: string
+    - name: MGVLAUPD
+      data_type: string
+    - name: MGVLAREVAL
+      data_type: string
+    - name: SOURCING
+      data_type: string
+    - name: SGT_STAT
+      data_type: string
+    - name: FSH_MG_ARUN_REQ
+      data_type: string
+    - name: FSH_SEAIM
+      data_type: string
+    - name: FSH_BOM_MAINTENANCE
+      data_type: string
+    - name: OILIVAL
+      data_type: string
+    - name: OIHVTYPE
+      data_type: string
+    - name: OIHCREDIPI
+      data_type: string
+    - name: STORETYPE
+      data_type: string
+    - name: DEP_STORE
+      data_type: string
+  - name: t001_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: BUTXT
+      data_type: string
+    - name: ORT01
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: KTOPL
+      data_type: string
+    - name: WAABW
+      data_type: string
+    - name: PERIV
+      data_type: string
+    - name: KOKFI
+      data_type: string
+    - name: RCOMP
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: STCEG
+      data_type: string
+    - name: FIKRS
+      data_type: string
+    - name: XFMCO
+      data_type: string
+    - name: XFMCB
+      data_type: string
+    - name: XFMCA
+      data_type: string
+    - name: TXJCD
+      data_type: string
+    - name: FMHRDATE
+      data_type: string
+    - name: BUVAR
+      data_type: string
+    - name: FDBUK
+      data_type: string
+    - name: XFDIS
+      data_type: string
+    - name: XVALV
+      data_type: string
+    - name: XSKFN
+      data_type: string
+    - name: KKBER
+      data_type: string
+    - name: XMWSN
+      data_type: string
+    - name: MREGL
+      data_type: string
+    - name: XGSBE
+      data_type: string
+    - name: XGJRV
+      data_type: string
+    - name: XKDFT
+      data_type: string
+    - name: XPROD
+      data_type: string
+    - name: XEINK
+      data_type: string
+    - name: XJVAA
+      data_type: string
+    - name: XVVWA
+      data_type: string
+    - name: XSLTA
+      data_type: string
+    - name: XFDMM
+      data_type: string
+    - name: XFDSD
+      data_type: string
+    - name: XEXTB
+      data_type: string
+    - name: EBUKR
+      data_type: string
+    - name: KTOP2
+      data_type: string
+    - name: UMKRS
+      data_type: string
+    - name: BUKRS_GLOB
+      data_type: string
+    - name: FSTVA
+      data_type: string
+    - name: OPVAR
+      data_type: string
+    - name: XCOVR
+      data_type: string
+    - name: TXKRS
+      data_type: string
+    - name: WFVAR
+      data_type: string
+    - name: XBBBF
+      data_type: string
+    - name: XBBBE
+      data_type: string
+    - name: XBBBA
+      data_type: string
+    - name: XBBKO
+      data_type: string
+    - name: XSTDT
+      data_type: string
+    - name: MWSKV
+      data_type: string
+    - name: MWSKA
+      data_type: string
+    - name: IMPDA
+      data_type: string
+    - name: XNEGP
+      data_type: string
+    - name: XKKBI
+      data_type: string
+    - name: WT_NEWWT
+      data_type: string
+    - name: PP_PDATE
+      data_type: string
+    - name: INFMT
+      data_type: string
+    - name: FSTVARE
+      data_type: string
+    - name: KOPIM
+      data_type: string
+    - name: DKWEG
+      data_type: string
+    - name: OFFSACCT
+      data_type: string
+    - name: BAPOVAR
+      data_type: string
+    - name: XCOS
+      data_type: string
+    - name: XCESSION
+      data_type: string
+    - name: XSPLT
+      data_type: string
+    - name: SURCCM
+      data_type: string
+    - name: DTPROV
+      data_type: string
+    - name: DTAMTC
+      data_type: string
+    - name: DTTAXC
+      data_type: string
+    - name: DTTDSP
+      data_type: string
+    - name: DTAXR
+      data_type: string
+    - name: XVATDATE
+      data_type: string
+    - name: PST_PER_VAR
+      data_type: string
+    - name: XBBSC
+      data_type: string
+    - name: F_OBSOLETE
+      data_type: string
+    - name: FM_DERIVE_ACC
+      data_type: string
+  - name: t001_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: BUTXT
+      data_type: string
+    - name: ORT01
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: KTOPL
+      data_type: string
+    - name: WAABW
+      data_type: string
+    - name: PERIV
+      data_type: string
+    - name: KOKFI
+      data_type: string
+    - name: RCOMP
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: STCEG
+      data_type: string
+    - name: FIKRS
+      data_type: string
+    - name: XFMCO
+      data_type: string
+    - name: XFMCB
+      data_type: string
+    - name: XFMCA
+      data_type: string
+    - name: TXJCD
+      data_type: string
+    - name: FMHRDATE
+      data_type: string
+    - name: BUVAR
+      data_type: string
+    - name: FDBUK
+      data_type: string
+    - name: XFDIS
+      data_type: string
+    - name: XVALV
+      data_type: string
+    - name: XSKFN
+      data_type: string
+    - name: KKBER
+      data_type: string
+    - name: XMWSN
+      data_type: string
+    - name: MREGL
+      data_type: string
+    - name: XGSBE
+      data_type: string
+    - name: XGJRV
+      data_type: string
+    - name: XKDFT
+      data_type: string
+    - name: XPROD
+      data_type: string
+    - name: XEINK
+      data_type: string
+    - name: XJVAA
+      data_type: string
+    - name: XVVWA
+      data_type: string
+    - name: XSLTA
+      data_type: string
+    - name: XFDMM
+      data_type: string
+    - name: XFDSD
+      data_type: string
+    - name: XEXTB
+      data_type: string
+    - name: EBUKR
+      data_type: string
+    - name: KTOP2
+      data_type: string
+    - name: UMKRS
+      data_type: string
+    - name: BUKRS_GLOB
+      data_type: string
+    - name: FSTVA
+      data_type: string
+    - name: OPVAR
+      data_type: string
+    - name: XCOVR
+      data_type: string
+    - name: TXKRS
+      data_type: string
+    - name: WFVAR
+      data_type: string
+    - name: XBBBF
+      data_type: string
+    - name: XBBBE
+      data_type: string
+    - name: XBBBA
+      data_type: string
+    - name: XBBKO
+      data_type: string
+    - name: XSTDT
+      data_type: string
+    - name: MWSKV
+      data_type: string
+    - name: MWSKA
+      data_type: string
+    - name: IMPDA
+      data_type: string
+    - name: XNEGP
+      data_type: string
+    - name: XKKBI
+      data_type: string
+    - name: WT_NEWWT
+      data_type: string
+    - name: PP_PDATE
+      data_type: string
+    - name: INFMT
+      data_type: string
+    - name: FSTVARE
+      data_type: string
+    - name: KOPIM
+      data_type: string
+    - name: DKWEG
+      data_type: string
+    - name: OFFSACCT
+      data_type: string
+    - name: BAPOVAR
+      data_type: string
+    - name: XCOS
+      data_type: string
+    - name: XCESSION
+      data_type: string
+    - name: XSPLT
+      data_type: string
+    - name: SURCCM
+      data_type: string
+    - name: DTPROV
+      data_type: string
+    - name: DTAMTC
+      data_type: string
+    - name: DTTAXC
+      data_type: string
+    - name: DTTDSP
+      data_type: string
+    - name: DTAXR
+      data_type: string
+    - name: XVATDATE
+      data_type: string
+    - name: PST_PER_VAR
+      data_type: string
+    - name: XBBSC
+      data_type: string
+    - name: F_OBSOLETE
+      data_type: string
+    - name: FM_DERIVE_ACC
+      data_type: string
+  - name: t005t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: LANDX
+      data_type: string
+    - name: NATIO
+      data_type: string
+    - name: LANDX50
+      data_type: string
+    - name: NATIO50
+      data_type: string
+  - name: t005t_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: LAND1
+      data_type: string
+    - name: LANDX
+      data_type: string
+    - name: NATIO
+      data_type: string
+    - name: LANDX50
+      data_type: string
+    - name: NATIO50
+      data_type: string
+  - name: t024e_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: EKOTX
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: TXADR
+      data_type: string
+    - name: TXKOP
+      data_type: string
+    - name: TXFUS
+      data_type: string
+    - name: TXGRU
+      data_type: string
+    - name: KALSE
+      data_type: string
+    - name: MKALS
+      data_type: string
+    - name: BPEFF
+      data_type: string
+    - name: BUKRS_NTR
+      data_type: string
+  - name: tvkot_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTEXT
+      data_type: string
+  - name: wrf1_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LOCNR
+      data_type: string
+    - name: EROED
+      data_type: string
+    - name: SCHLD
+      data_type: string
+    - name: SPDAB
+      data_type: string
+    - name: SPDBI
+      data_type: string
+    - name: AUTOB
+      data_type: string
+    - name: KOPRO
+      data_type: string
+    - name: LAYVR
+      data_type: string
+    - name: FLVAR
+      data_type: string
+    - name: STFAK
+      data_type: string
+    - name: WANID
+      data_type: string
+    - name: MOAB1
+      data_type: string
+    - name: MOBI1
+      data_type: string
+    - name: MOAB2
+      data_type: string
+    - name: MOBI2
+      data_type: string
+    - name: DIAB1
+      data_type: string
+    - name: DIBI1
+      data_type: string
+    - name: DIAB2
+      data_type: string
+    - name: DIBI2
+      data_type: string
+    - name: MIAB1
+      data_type: string
+    - name: MIBI1
+      data_type: string
+    - name: MIAB2
+      data_type: string
+    - name: MIBI2
+      data_type: string
+    - name: DOAB1
+      data_type: string
+    - name: DOBI1
+      data_type: string
+    - name: DOAB2
+      data_type: string
+    - name: DOBI2
+      data_type: string
+    - name: FRAB1
+      data_type: string
+    - name: FRBI1
+      data_type: string
+    - name: FRAB2
+      data_type: string
+    - name: FRBI2
+      data_type: string
+    - name: SAAB1
+      data_type: string
+    - name: SABI1
+      data_type: string
+    - name: SAAB2
+      data_type: string
+    - name: SABI2
+      data_type: string
+    - name: SOAB1
+      data_type: string
+    - name: SOBI1
+      data_type: string
+    - name: SOAB2
+      data_type: string
+    - name: SOBI2
+      data_type: string
+    - name: VERFL
+      data_type: float
+    - name: VERFE
+      data_type: string
+    - name: SPGR1
+      data_type: string
+    - name: INPRO
+      data_type: string
+    - name: EKOAR
+      data_type: string
+    - name: KZLIK
+      data_type: string
+    - name: BETRP
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: NLMATFB
+      data_type: string
+    - name: BWWRK
+      data_type: string
+    - name: BWVKO
+      data_type: string
+    - name: BWVTW
+      data_type: string
+    - name: BBPRO
+      data_type: string
+    - name: VKBUR_WRK
+      data_type: string
+    - name: VLFKZ
+      data_type: string
+    - name: LSTFL
+      data_type: string
+    - name: LIGRD
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: DESROI
+      data_type: double
+    - name: TIMINC
+      data_type: double
+    - name: POSWS
+      data_type: string
+    - name: SSOPT_PRO
+      data_type: string
+    - name: WBPRO
+      data_type: string
+    - name: ORGPRICE
+      data_type: string
+    - name: PRCTR
+      data_type: string
+    - name: RMA_PROF
+      data_type: string
+    - name: RMA_VKORG
+      data_type: string
+    - name: RMA_VTWEG
+      data_type: string
+  - name: t002
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SPRAS
+      data_type: string
+    - name: LASPEZ
+      data_type: string
+    - name: LAHQ
+      data_type: string
+    - name: LAISO
+      data_type: string
+  - name: t134t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: MTART
+      data_type: string
+    - name: MTBEZ
+      data_type: string
+  - name: t141t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: MMSTA
+      data_type: string
+    - name: MTSTB
+      data_type: string
+  - name: t189_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PLTYP
+      data_type: string
+  - name: t189t_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: PLTYP
+      data_type: string
+    - name: PTEXT
+      data_type: string
+  - name: t438t
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: DISMM
+      data_type: string
+    - name: DIBEZ
+      data_type: string
+  - name: t439h
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: MRPPP
+      data_type: string
+    - name: PPTXT
+      data_type: string
+  - name: t439j
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: MRPPP
+      data_type: string
+    - name: DUPRE
+      data_type: int
+    - name: WKNUM
+      data_type: int
+    - name: WKDAY
+      data_type: int
+    - name: FDINT
+      data_type: int
+    - name: PPDAT
+      data_type: string
+  - name: t626_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: AAVIT
+      data_type: string
+    - name: KNARIFI
+      data_type: string
+    - name: AMITB
+      data_type: string
+    - name: ARMEL
+      data_type: string
+    - name: BM_MIT_WM
+      data_type: string
+    - name: BM_FUELLEN_AUTO
+      data_type: string
+    - name: AMITV
+      data_type: string
+    - name: AANZM
+      data_type: int
+    - name: BANZM
+      data_type: int
+    - name: DATKT
+      data_type: string
+    - name: DATPT
+      data_type: string
+    - name: DATLW
+      data_type: string
+    - name: DATWM
+      data_type: string
+    - name: DATEK
+      data_type: string
+    - name: DATVK
+      data_type: string
+    - name: DATNP
+      data_type: string
+    - name: AAMEB
+      data_type: string
+    - name: AAMEV
+      data_type: string
+  - name: t626t_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: AAVIT
+      data_type: string
+    - name: AATXT
+      data_type: string
+  - name: tmbwt
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: BWSCL
+      data_type: string
+    - name: BWSCB
+      data_type: string
+  - name: tvko_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: VKOAU
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: VKOKL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: BSART
+      data_type: string
+    - name: BWART
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: MWSKZ
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: BSTYP
+      data_type: string
+    - name: XSTCEG
+      data_type: string
+    - name: J_1ANUTIME
+      data_type: string
+    - name: PLAUEZ
+      data_type: string
+    - name: PLAUFZ
+      data_type: string
+    - name: BOAVO
+      data_type: string
+    - name: MAXBI
+      data_type: string
+    - name: HIDE
+      data_type: string
+    - name: TXNAM_SDB
+      data_type: string
+    - name: TXNAM_ADR
+      data_type: string
+    - name: TXNAM_KOP
+      data_type: string
+    - name: TXNAM_FUS
+      data_type: string
+    - name: TXNAM_GRU
+      data_type: string
+  - name: tvko_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: ADRNR
+      data_type: string
+    - name: VKOAU
+      data_type: string
+    - name: KUNNR
+      data_type: string
+    - name: VKOKL
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: BSART
+      data_type: string
+    - name: BWART
+      data_type: string
+    - name: LGORT
+      data_type: string
+    - name: MWSKZ
+      data_type: string
+    - name: BUKRS
+      data_type: string
+    - name: WAERS
+      data_type: string
+    - name: BSTYP
+      data_type: string
+    - name: XSTCEG
+      data_type: string
+    - name: J_1ANUTIME
+      data_type: string
+    - name: PLAUEZ
+      data_type: string
+    - name: PLAUFZ
+      data_type: string
+    - name: BOAVO
+      data_type: string
+    - name: MAXBI
+      data_type: string
+    - name: HIDE
+      data_type: string
+    - name: TXNAM_SDB
+      data_type: string
+    - name: TXNAM_ADR
+      data_type: string
+    - name: TXNAM_KOP
+      data_type: string
+    - name: TXNAM_FUS
+      data_type: string
+    - name: TXNAM_GRU
+      data_type: string
+  - name: tvkot_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTEXT
+      data_type: string
+  - name: tvmst_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: VMSTA
+      data_type: string
+    - name: VMSTB
+      data_type: string
+  - name: tvtw_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: VTEXT
+      data_type: string
+  - name: twev_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: EKERV
+      data_type: string
+  - name: twevt_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: KAPPL
+      data_type: string
+    - name: EKERV
+      data_type: string
+    - name: EKETX
+      data_type: string
+  - name: twty_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: AKTYP
+      data_type: string
+  - name: twtyt_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: AKTYP
+      data_type: string
+    - name: ATYTX
+      data_type: string
+  - name: wakh_promotions_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AKTNR
+      data_type: string
+    - name: AKART
+      data_type: string
+    - name: AKTYP
+      data_type: string
+    - name: AUFAR
+      data_type: string
+    - name: BEKTY
+      data_type: string
+    - name: BPROF
+      data_type: string
+    - name: CGPL_GUID
+      data_type: string
+    - name: CUSTOMER_TYPE
+      data_type: string
+    - name: EKERV
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: KOBOG
+      data_type: string
+    - name: KSBEK
+      data_type: string
+    - name: KSCHL_PERC
+      data_type: string
+    - name: KSCHL_VAL
+      data_type: string
+    - name: LISRE
+      data_type: string
+    - name: MEDIA_TYPE
+      data_type: string
+    - name: MELAK
+      data_type: string
+    - name: MELRA
+      data_type: string
+    - name: PLTYP
+      data_type: string
+    - name: REF_PROMO
+      data_type: string
+    - name: VGLAK
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: WAELA
+      data_type: string
+    - name: WAERA
+      data_type: string
+    - name: /GPA/ACT_HH
+      data_type: string
+    - name: /GPA/TIME_FROM
+      data_type: timestamp
+    - name: /GPA/TIME_TO
+      data_type: timestamp
+    - name: ADDIBELNR
+      data_type: string
+    - name: AEDAT
+      data_type: date
+    - name: AENAM
+      data_type: string
+    - name: AKAST
+      data_type: string
+    - name: AKBST
+      data_type: string
+    - name: AKNBF
+      data_type: int
+    - name: AKNBS
+      data_type: int
+    - name: AKNFG
+      data_type: int
+    - name: AKNPO
+      data_type: int
+    - name: AKNTH
+      data_type: int
+    - name: AKNTX
+      data_type: int
+    - name: AKNWM
+      data_type: int
+    - name: AKVST
+      data_type: string
+    - name: ALIBI
+      data_type: date
+    - name: ALIVO
+      data_type: date
+    - name: ALLOW_DISP_MAT
+      data_type: string
+    - name: ALLOW_PMAT_IGNO
+      data_type: string
+    - name: ATNPO
+      data_type: int
+    - name: BEKST
+      data_type: string
+    - name: BEKST2
+      data_type: string
+    - name: EKDAB
+      data_type: date
+    - name: EKDBI
+      data_type: date
+    - name: EKGST
+      data_type: string
+    - name: EKKON
+      data_type: string
+    - name: ERAPPL
+      data_type: string
+    - name: ERDAT
+      data_type: date
+    - name: ERDOCN
+      data_type: string
+    - name: EXTERNAL_ID
+      data_type: string
+    - name: FADAT
+      data_type: date
+    - name: FLDAT
+      data_type: date
+    - name: INIT_SLS_PRICE
+      data_type: string
+    - name: IS_REF_PROMO
+      data_type: string
+    - name: ITEMS_4_BBY
+      data_type: string
+    - name: KALKE
+      data_type: string
+    - name: KOBVK
+      data_type: string
+    - name: MANDT
+      data_type: string
+    - name: NARTS
+      data_type: int
+    - name: NEKKO
+      data_type: int
+    - name: NO_KALK
+      data_type: string
+    - name: NVKKO
+      data_type: int
+    - name: PDANZ
+      data_type: string
+    - name: PDMGE
+      data_type: double
+    - name: PDUEN
+      data_type: double
+    - name: PDUEP
+      data_type: double
+    - name: PDUVP
+      data_type: double
+    - name: PLANZ
+      data_type: string
+    - name: PLMGE
+      data_type: double
+    - name: PLUEN
+      data_type: double
+    - name: PLUEP
+      data_type: double
+    - name: PLULO
+      data_type: double
+    - name: PLUNP
+      data_type: double
+    - name: PLURE
+      data_type: double
+    - name: PLUVP
+      data_type: double
+    - name: RFCDEST
+      data_type: string
+    - name: RFIND
+      data_type: string
+    - name: SADAT
+      data_type: date
+    - name: SLDAT
+      data_type: date
+    - name: SPDAB
+      data_type: date
+    - name: SPGRU
+      data_type: string
+    - name: VAANZ
+      data_type: string
+    - name: VAMGE
+      data_type: double
+    - name: VAUEN
+      data_type: double
+    - name: VAUEP
+      data_type: double
+    - name: VAUVP
+      data_type: double
+    - name: VKDAB
+      data_type: date
+    - name: VKDBI
+      data_type: date
+    - name: VKGST
+      data_type: string
+    - name: VKKON
+      data_type: string
+    - name: VTART
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: VZKON
+      data_type: string
+    - name: ZZALL_EMP_SALE
+      data_type: string
+    - name: ZZALLOW_OFR
+      data_type: string
+    - name: ZZDISTR_STYP
+      data_type: string
+    - name: ZZEXL_NON_ITM
+      data_type: string
+    - name: ZZITEM_DISCOUNT
+      data_type: string
+    - name: ZZMAX_TRIGGER
+      data_type: string
+    - name: ZZPRIORITY
+      data_type: string
+    - name: ZZROLLING
+      data_type: string
+    - name: ZZSAME_PRODUCT
+      data_type: string
+  - name: wakh_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: AKTYP
+      data_type: string
+    - name: AKART
+      data_type: string
+    - name: WAELA
+      data_type: string
+    - name: WAERA
+      data_type: string
+    - name: VGLAK
+      data_type: string
+    - name: LISRE
+      data_type: string
+    - name: AUFAR
+      data_type: string
+    - name: BEKTY
+      data_type: string
+    - name: KSBEK
+      data_type: string
+    - name: AKVST
+      data_type: string
+    - name: AKAST
+      data_type: string
+    - name: AKBST
+      data_type: string
+    - name: VKGST
+      data_type: string
+    - name: EKGST
+      data_type: string
+    - name: BEKST
+      data_type: string
+    - name: AKNBS
+      data_type: string
+    - name: AKNFG
+      data_type: string
+    - name: AKNBF
+      data_type: string
+    - name: AKNTH
+      data_type: string
+    - name: AKNPO
+      data_type: string
+    - name: AKNWM
+      data_type: string
+    - name: AKNTX
+      data_type: string
+    - name: NEKKO
+      data_type: string
+    - name: NVKKO
+      data_type: string
+    - name: NARTS
+      data_type: string
+    - name: ATNPO
+      data_type: string
+    - name: VTART
+      data_type: string
+    - name: EKDAB
+      data_type: string
+    - name: EKDBI
+      data_type: string
+    - name: VKDAB
+      data_type: string
+    - name: VKDBI
+      data_type: string
+    - name: ALIVO
+      data_type: string
+    - name: ALIBI
+      data_type: string
+    - name: SPDAB
+      data_type: string
+    - name: SPGRU
+      data_type: string
+    - name: EKKON
+      data_type: string
+    - name: VKKON
+      data_type: string
+    - name: KOBOG
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: PLUEP
+      data_type: string
+    - name: PLUEN
+      data_type: string
+    - name: PLUVP
+      data_type: string
+    - name: PLMGE
+      data_type: string
+    - name: PLANZ
+      data_type: string
+    - name: MELAK
+      data_type: string
+    - name: MELRA
+      data_type: string
+    - name: PDUEP
+      data_type: string
+    - name: PDUEN
+      data_type: string
+    - name: PDUVP
+      data_type: string
+    - name: PDMGE
+      data_type: string
+    - name: PDANZ
+      data_type: string
+    - name: VAUEP
+      data_type: string
+    - name: VAUEN
+      data_type: string
+    - name: VAUVP
+      data_type: string
+    - name: VAMGE
+      data_type: string
+    - name: RFIND
+      data_type: string
+    - name: VAANZ
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: AENAM
+      data_type: string
+    - name: AEDAT
+      data_type: string
+    - name: KOBVK
+      data_type: string
+    - name: FADAT
+      data_type: string
+    - name: SADAT
+      data_type: string
+    - name: FLDAT
+      data_type: string
+    - name: SLDAT
+      data_type: string
+    - name: ADDIBELNR
+      data_type: string
+    - name: VZKON
+      data_type: string
+    - name: KALKE
+      data_type: string
+    - name: PLTYP
+      data_type: string
+    - name: NO_KALK
+      data_type: string
+    - name: EKERV
+      data_type: string
+    - name: RFCDEST
+      data_type: string
+    - name: ERAPPL
+      data_type: string
+    - name: KSCHL_PERC
+      data_type: string
+    - name: KSCHL_VAL
+      data_type: string
+    - name: PLUNP
+      data_type: string
+    - name: PLURE
+      data_type: string
+    - name: PLULO
+      data_type: string
+    - name: MEDIA_TYPE
+      data_type: string
+    - name: CUSTOMER_TYPE
+      data_type: string
+    - name: ALLOW_PMAT_IGNO
+      data_type: string
+    - name: ITEMS_4_BBY
+      data_type: string
+    - name: ALLOW_DISP_MAT
+      data_type: string
+    - name: INIT_SLS_PRICE
+      data_type: string
+    - name: /GPA/ACT_HH
+      data_type: string
+    - name: /GPA/TIME_FROM
+      data_type: string
+    - name: /GPA/TIME_TO
+      data_type: string
+    - name: REF_PROMO
+      data_type: string
+    - name: CGPL_GUID
+      data_type: string
+    - name: EXTERNAL_ID
+      data_type: string
+    - name: IS_REF_PROMO
+      data_type: string
+    - name: BEKST2
+      data_type: string
+    - name: ERDOCN
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: BPROF
+      data_type: string
+    - name: ZZALLOW_OFR
+      data_type: string
+    - name: ZZPRIORITY
+      data_type: string
+    - name: ZZITEM_DISCOUNT
+      data_type: string
+    - name: ZZEXL_NON_ITM
+      data_type: string
+    - name: ZZDISTR_STYP
+      data_type: string
+    - name: ZZMAX_TRIGGER
+      data_type: string
+    - name: ZZALL_EMP_SALE
+      data_type: string
+    - name: ZZROLLING
+      data_type: string
+    - name: ZZSAME_PRODUCT
+      data_type: string
+  - name: wakp_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: ARTNR
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: MEBME
+      data_type: string
+    - name: ABELN
+      data_type: string
+    - name: MEAUF
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: WAELA
+      data_type: string
+    - name: ETIAG
+      data_type: string
+    - name: APSTP
+      data_type: string
+    - name: ABELP
+      data_type: string
+    - name: MELOG
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: MEBPR
+      data_type: string
+    - name: EPRGR
+      data_type: string
+    - name: OFFER_ID
+      data_type: string
+    - name: BEKTY
+      data_type: string
+    - name: EKERV
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: VREGE
+      data_type: string
+    - name: ASTRA
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: BATNR
+      data_type: string
+    - name: ASTRA_VAR
+      data_type: string
+    - name: PLEKN
+      data_type: double
+    - name: AEDAT
+      data_type: date
+    - name: VKKPS
+      data_type: string
+    - name: VZKON
+      data_type: string
+    - name: EKKON
+      data_type: string
+    - name: VKKON
+      data_type: string
+    - name: SATNR
+      data_type: string
+    - name: WAEEK
+      data_type: string
+    - name: SPDAT
+      data_type: date
+    - name: ERDAT
+      data_type: date
+    - name: REB_STATUS
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: FLDAT
+      data_type: date
+    - name: FBDAT
+      data_type: date
+    - name: ECKPKZ
+      data_type: string
+    - name: AKBSP
+      data_type: string
+    - name: SLDAT
+      data_type: date
+    - name: SBDAT
+      data_type: date
+    - name: RESKZ
+      data_type: string
+    - name: VZKPS
+      data_type: string
+    - name: EKKPS
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: MIAMG
+      data_type: double
+    - name: AENAM
+      data_type: string
+    - name: NBPOS
+      data_type: int
+    - name: ACTIV
+      data_type: int
+    - name: OFFER_ID_DSC
+      data_type: string
+    - name: OFFER_TYPE_DSC
+      data_type: string
+    - name: OFFER_TYPE
+      data_type: string
+    - name: BEDAT
+      data_type: date
+    - name: REB_PERC
+      data_type: float
+    - name: AKLIZ
+      data_type: float
+    - name: PABBM_OFFER_PRC
+      data_type: double
+    - name: PABBM_OFFER_DSC
+      data_type: double
+    - name: PABLM
+      data_type: double
+    - name: PABBM
+      data_type: double
+    - name: NO_KALK
+      data_type: string
+    - name: EPEIN
+      data_type: float
+    - name: OFFER_PRDGRP
+      data_type: string
+    - name: OFFER_PRDGRP_DSC
+      data_type: string
+    - name: ITEM_CREAT_INDIC
+      data_type: string
+    - name: AKPOS
+      data_type: string
+    - name: AUFME
+      data_type: double
+    - name: PUMEP
+      data_type: double
+    - name: PUMVP
+      data_type: double
+    - name: PUMEN
+      data_type: double
+    - name: AKTHE
+      data_type: string
+    - name: PLEKP
+      data_type: double
+    - name: SPGRU
+      data_type: string
+    - name: NDISP
+      data_type: string
+    - name: RGART
+      data_type: string
+    - name: VK_AKTIV_AB
+      data_type: date
+    - name: VK_AKTIV_BI
+      data_type: date
+    - name: PLVKP
+      data_type: double
+    - name: VPEIN
+      data_type: float
+    - name: NVKP
+      data_type: double
+    - name: BZQFI
+      data_type: string
+    - name: REB_VALUE
+      data_type: double
+  - name: wakp_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: ARTNR
+      data_type: string
+    - name: MEBME
+      data_type: string
+    - name: AKPOS
+      data_type: string
+    - name: SATNR
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: AKTHE
+      data_type: string
+    - name: BZQFI
+      data_type: string
+    - name: AKBSP
+      data_type: string
+    - name: NBPOS
+      data_type: string
+    - name: RESKZ
+      data_type: string
+    - name: BEKTY
+      data_type: string
+    - name: SPDAT
+      data_type: string
+    - name: SPGRU
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: AKLIZ
+      data_type: string
+    - name: PUMVP
+      data_type: string
+    - name: PUMEP
+      data_type: string
+    - name: PUMEN
+      data_type: string
+    - name: PABBM
+      data_type: string
+    - name: PABLM
+      data_type: string
+    - name: AUFME
+      data_type: string
+    - name: PLVKP
+      data_type: string
+    - name: VPEIN
+      data_type: string
+    - name: PLEKP
+      data_type: string
+    - name: PLEKN
+      data_type: string
+    - name: EPEIN
+      data_type: string
+    - name: WAEEK
+      data_type: string
+    - name: WAELA
+      data_type: string
+    - name: MEINS
+      data_type: string
+    - name: MELOG
+      data_type: string
+    - name: MEBPR
+      data_type: string
+    - name: MEAUF
+      data_type: string
+    - name: RGART
+      data_type: string
+    - name: MIAMG
+      data_type: string
+    - name: NDISP
+      data_type: string
+    - name: FBDAT
+      data_type: string
+    - name: SBDAT
+      data_type: string
+    - name: FLDAT
+      data_type: string
+    - name: SLDAT
+      data_type: string
+    - name: APSTP
+      data_type: string
+    - name: BEDAT
+      data_type: string
+    - name: VREGE
+      data_type: string
+    - name: ABELN
+      data_type: string
+    - name: ABELP
+      data_type: string
+    - name: ETIAG
+      data_type: string
+    - name: EKKPS
+      data_type: string
+    - name: VKKPS
+      data_type: string
+    - name: EKKON
+      data_type: string
+    - name: VKKON
+      data_type: string
+    - name: ACTIV
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: AENAM
+      data_type: string
+    - name: AEDAT
+      data_type: string
+    - name: ECKPKZ
+      data_type: string
+    - name: VZKON
+      data_type: string
+    - name: VZKPS
+      data_type: string
+    - name: EPRGR
+      data_type: string
+    - name: NVKP
+      data_type: string
+    - name: VK_AKTIV_AB
+      data_type: string
+    - name: VK_AKTIV_BI
+      data_type: string
+    - name: BATNR
+      data_type: string
+    - name: EKERV
+      data_type: string
+    - name: REB_VALUE
+      data_type: string
+    - name: REB_PERC
+      data_type: string
+    - name: REB_STATUS
+      data_type: string
+    - name: NO_KALK
+      data_type: string
+    - name: ASTRA
+      data_type: string
+    - name: OFFER_TYPE
+      data_type: string
+    - name: OFFER_TYPE_DSC
+      data_type: string
+    - name: OFFER_ID
+      data_type: string
+    - name: OFFER_ID_DSC
+      data_type: string
+    - name: OFFER_PRDGRP
+      data_type: string
+    - name: OFFER_PRDGRP_DSC
+      data_type: string
+    - name: ITEM_CREAT_INDIC
+      data_type: string
+    - name: PABBM_OFFER_PRC
+      data_type: string
+    - name: PABBM_OFFER_DSC
+      data_type: string
+    - name: ASTRA_VAR
+      data_type: string
+  - name: wakr_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: POSNR
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: OFFER_ID
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: SAISO
+      data_type: string
+    - name: REB_LEVEL
+      data_type: string
+    - name: WGHIER
+      data_type: string
+    - name: REB_VALUE
+      data_type: double
+    - name: REB_CURR
+      data_type: string
+    - name: REB_PERC
+      data_type: float
+    - name: REB_STATUS
+      data_type: string
+    - name: REB_DATEFR
+      data_type: date
+    - name: REB_DATETO
+      data_type: date
+    - name: REB_UNIT
+      data_type: string
+    - name: OFFER_PRDGRP
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: SAISJ
+      data_type: string
+  - name: wakt_promotions_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: AKTKT
+      data_type: string
+  - name: wakt_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: AKTNR
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: AKTKT
+      data_type: string
+  - name: wlk1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FILIA
+      data_type: string
+    - name: ARTNR
+      data_type: string
+    - name: DATBI
+      data_type: string
+    - name: DATAB
+      data_type: string
+    - name: URSAC
+      data_type: string
+    - name: QUELL
+      data_type: string
+    - name: DATAE
+      data_type: string
+    - name: STRLI
+      data_type: string
+    - name: SSTAT
+      data_type: string
+  - name: wrf_brands_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: BRAND_ID
+      data_type: string
+    - name: BRAND_TYPE
+      data_type: string
+  - name: wrf_brands_t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: BRAND_ID
+      data_type: string
+    - name: LANGUAGE
+      data_type: string
+    - name: BRAND_DESCR
+      data_type: string
+  - name: wrf_folup_typ_a
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: ORIGINAL_ART_NR
+      data_type: string
+    - name: FOLUP_ART_NR
+      data_type: string
+    - name: ASORT
+      data_type: string
+    - name: FOLLOWUP_TYP_NR
+      data_type: string
+    - name: DATE_FROM
+      data_type: string
+    - name: DATE_TO
+      data_type: string
+    - name: PRIORITY_A
+      data_type: string
+    - name: FOLLOWUP_ACTION
+      data_type: string
+    - name: TIMESTAMP
+      data_type: string
+    - name: CREATE_TIMESTAMP
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: AENAM
+      data_type: string
+    - name: ORG_ART_FACTOR
+      data_type: string
+    - name: SUBST_ART_FACTOR
+      data_type: string
+  - name: wrf_matgrp_md1t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: LTEXT
+      data_type: string
+    - name: LTEXTLG
+      data_type: string
+  - name: wrf_matgrp_md2t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: LTEXT
+      data_type: string
+    - name: LTEXTLG
+      data_type: string
+  - name: wrf_matgrp_md3t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: LTEXT
+      data_type: string
+    - name: LTEXTLG
+      data_type: string
+  - name: wrf_matgrp_md4t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: LTEXT
+      data_type: string
+    - name: LTEXTLG
+      data_type: string
+  - name: wrf_matgrp_md5t_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: LTEXT
+      data_type: string
+    - name: LTEXTLG
+      data_type: string
+  - name: wrf_matgrp_prod_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: HIER_ID
+      data_type: string
+    - name: NODE
+      data_type: string
+    - name: DATE_FROM
+      data_type: date
+    - name: DATE_TO
+      data_type: date
+    - name: STRATEGY
+      data_type: string
+    - name: MAINFLG
+      data_type: string
+    - name: HIERNODE1
+      data_type: string
+    - name: HIERNODE2
+      data_type: string
+    - name: HIERNODE3
+      data_type: string
+    - name: HIERNODE4
+      data_type: string
+    - name: HIERNODE5
+      data_type: string
+    - name: HIERNODE6
+      data_type: string
+    - name: HIERNODE7
+      data_type: string
+    - name: HIERNODE8
+      data_type: string
+    - name: HIERNODE9
+      data_type: string
+    - name: HIERNODE10
+      data_type: string
+    - name: VKORG
+      data_type: string
+    - name: VTWEG
+      data_type: string
+    - name: SHLFSPC
+      data_type: string
+    - name: LINSPC
+      data_type: string
+    - name: SPACEUNIT
+      data_type: string
+    - name: LINUNIT
+      data_type: string
+    - name: CHKDATE
+      data_type: date
+    - name: TIMESTAMP
+      data_type: string
+    - name: DELETEFLAG
+      data_type: string
+  - name: wrf_pscd_tchainh
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: TC_ID
+      data_type: string
+    - name: TC_MODE
+      data_type: string
+    - name: TC_NAME
+      data_type: string
+    - name: TC_TYPE
+      data_type: string
+    - name: TOLERANCE
+      data_type: int
+    - name: TIMESTAMP
+      data_type: string
+    - name: UNAME
+      data_type: string
+    - name: PROGRAMM
+      data_type: string
+  - name: wrf_pscd_tchainr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: TC_ID
+      data_type: string
+    - name: TC_MODE
+      data_type: int
+    - name: ROUTE_ID
+      data_type: int
+    - name: DEPT_COUNTRY
+      data_type: string
+    - name: DEPT_CITY
+      data_type: string
+    - name: ARV_COUNTRY
+      data_type: string
+    - name: ARV_CITY
+      data_type: string
+    - name: TRANSP_MODE
+      data_type: string
+    - name: MOVE_TIME
+      data_type: int
+    - name: DATE_PRE_TIME
+      data_type: int
+    - name: DATE_POST_TIME
+      data_type: int
+    - name: ROUTE_CALENDAR
+      data_type: string
+    - name: ARRIVAL_CALENDAR
+      data_type: string
+    - name: DATE_ID
+      data_type: string
+    - name: DTYPE
+      data_type: string
+    - name: MONITOR_DATE
+      data_type: string
+    - name: PRE_DATE_ID
+      data_type: string
+    - name: TIMESTAMP
+      data_type: string
+    - name: UNAME
+      data_type: string
+    - name: PROGRAMM
+      data_type: string
+  - name: wsoh_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SKOPF
+      data_type: string
+    - name: LAYGR
+      data_type: string
+    - name: LAYMOD_VER
+      data_type: string
+    - name: STYPB
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: PFLKN
+      data_type: string
+    - name: STAT1
+      data_type: string
+    - name: STAT2
+      data_type: string
+    - name: STAT3
+      data_type: string
+    - name: AENAM
+      data_type: string
+    - name: AKTIO
+      data_type: string
+    - name: THEMA
+      data_type: string
+    - name: FILIA
+      data_type: string
+    - name: WAGRP
+      data_type: string
+    - name: LOKAL
+      data_type: string
+    - name: TYPIN
+      data_type: string
+    - name: WKLOK
+      data_type: string
+    - name: WKWAG
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: RJPRO
+      data_type: string
+    - name: DATAB
+      data_type: string
+    - name: DATUB
+      data_type: string
+    - name: ERSDA
+      data_type: string
+    - name: DATAE
+      data_type: string
+  - name: wyt1t
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: LTSNR
+      data_type: string
+    - name: LTSBZ
+      data_type: string
+  - name: wyt3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LTSNR
+      data_type: string
+    - name: WERKS
+      data_type: string
+    - name: PARVW
+      data_type: string
+    - name: PARZA
+      data_type: string
+    - name: ERNAM
+      data_type: string
+    - name: ERDAT
+      data_type: string
+    - name: LIFN2
+      data_type: string
+  - name: zco_face
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: LOCNR
+      data_type: string
+    - name: LAYGR
+      data_type: string
+    - name: LMVER
+      data_type: string
+    - name: SHELF
+      data_type: string
+    - name: SORF1
+      data_type: string
+    - name: MEINH
+      data_type: string
+    - name: FACIN
+      data_type: string
+    - name: MINSTOCK
+      data_type: string
+    - name: MAXSTOCK
+      data_type: string
+    - name: TARGETSTOCK
+      data_type: string
+    - name: CREATED_BY
+      data_type: string
+    - name: CREATED_ON
+      data_type: string
+    - name: CHANGED_BY
+      data_type: string
+    - name: CHANGED_ON
+      data_type: string
+  - name: zco_plano_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LAYGR
+      data_type: string
+    - name: LAYMOD_VER
+      data_type: string
+    - name: LOCNR
+      data_type: string
+    - name: DATE_LO
+      data_type: string
+    - name: DATE_HI
+      data_type: string
+    - name: SITE_DATE_FROM
+      data_type: string
+    - name: SITE_DATE_TO
+      data_type: string
+    - name: REL_STATUS
+      data_type: string
+    - name: CREATED_BY
+      data_type: string
+    - name: CREATED_ON
+      data_type: string
+    - name: CHANGED_BY
+      data_type: string
+    - name: CHANGED_ON
+      data_type: string
+  - name: zfnr_ven_subrng
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LIFNR
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: LTSNR
+      data_type: string
+    - name: SITE_TYPE
+      data_type: string
+  - name: zrmd_rtprof_cft_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: ROUTE_PROFILE
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string

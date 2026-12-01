@@ -1,0 +1,372 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: legacybiwarehouse
+  database: native_gcp
+  meta:
+    source_system: LegacyBIWarehouse
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: detail_reglement_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ANNEE_MOIS_JOUR
+      data_type: date
+    - name: CODE_ETAB
+      data_type: int
+    - name: DATE_DEBUT_DW_ETAB
+      data_type: date
+    - name: MODE_REGLEMENT
+      data_type: int
+    - name: MONTANT_REGLEMENT
+      data_type: decimal
+    - name: NUMERO_CHEQUE_FIDELITE
+      data_type: int
+    - name: NUMERO_CLIENT
+      data_type: int
+    - name: NUMERO_DOSSIER
+      data_type: int
+    - name: NUMERO_REGLEMENT
+      data_type: int
+    - name: NUMERO_TICKET
+      data_type: int
+    - name: OPTION_PAIEMENT
+      data_type: int
+    - name: TYPE_DOSSIER
+      data_type: int
+  - name: ligne_ticket_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ANNEE_MOIS_JOUR
+      data_type: date
+    - name: ANNEE_MOIS_JOUR_HEURE
+      data_type: date
+    - name: ARTICLE_EN_PROMO
+      data_type: string
+    - name: CA_HT_REAL
+      data_type: double
+    - name: CA_HT_REAL_HORS_RI
+      data_type: double
+    - name: CA_REMISE_TTC_ACCORDEE
+      data_type: double
+    - name: CA_TTC_REAL
+      data_type: double
+    - name: CA_TTC_REAL_HORS_RI
+      data_type: double
+    - name: CODE_ARTICLE
+      data_type: int
+    - name: CODE_CAISSE
+      data_type: int
+    - name: CODE_DOC
+      data_type: int
+    - name: CODE_ETAB
+      data_type: int
+    - name: CODE_ETAB_CREATEUR_PP_RI
+      data_type: int
+    - name: CODE_HOTESSE
+      data_type: int
+    - name: CODE_RETOUR
+      data_type: int
+    - name: CODE_SYSTEM_CREATEUR_BDTC
+      data_type: int
+    - name: CODE_TVA_VENTE
+      data_type: int
+    - name: DATE_CREATION_ARTICLE
+      data_type: date
+    - name: DATE_DEBUT_DW_ARTICLE
+      data_type: date
+    - name: DATE_DEBUT_DW_ETAB
+      data_type: date
+    - name: DATE_DEBUT_DW_PP_RI
+      data_type: date
+    - name: ETAB_CREATEUR_ARTICLE
+      data_type: int
+    - name: IND_PRIX_FORCE
+      data_type: int
+    - name: LIBELLE_RETOUR
+      data_type: string
+    - name: MATRICULE_SALARIE
+      data_type: int
+    - name: MG_REAL
+      data_type: double
+    - name: MONTANT_PRMP_FICHIER
+      data_type: double
+    - name: MONTANT_REMISE_PP_RI
+      data_type: double
+    - name: NOM_SALARIE
+      data_type: string
+    - name: NUMERO_CARTE_GARANTIE_BDTC
+      data_type: string
+    - name: NUMERO_CLIENT
+      data_type: int
+    - name: NUMERO_CLIENT_BDTC
+      data_type: int
+    - name: NUMERO_DOC
+      data_type: int
+    - name: NUMERO_ORDRE
+      data_type: int
+    - name: NUMERO_PROMOPACK_RI
+      data_type: int
+    - name: NUMERO_TICKET
+      data_type: int
+    - name: PRENOM_SALARIE
+      data_type: string
+    - name: PRIX_VENTE_APPLIQUE
+      data_type: double
+    - name: PRIX_VENTE_BRUT
+      data_type: double
+    - name: PRIX_VENTE_NET
+      data_type: double
+    - name: PRIX_VENTE_THEORIQUE
+      data_type: double
+    - name: QTE_CAISSE
+      data_type: double
+    - name: RAISON_MODIF_PRIX_VENTE
+      data_type: string
+    - name: TAUX_TVA
+      data_type: double
+    - name: TAUX_TVA_POURCENT
+      data_type: double
+    - name: TYPE_LIGNE
+      data_type: string
+    - name: TYPE_REMISE
+      data_type: string
+  - name: ticket_client_jour_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ANNEE_MOIS_JOUR
+      data_type: date
+    - name: CA_CDE_CLIENT_HT_REAL
+      data_type: double
+    - name: CA_CDE_CLIENT_PROMO_HT_REAL
+      data_type: double
+    - name: CA_CDE_CLIENT_PROMO_TTC_REAL
+      data_type: double
+    - name: CA_CDE_CLIENT_TTC_REAL
+      data_type: double
+    - name: CA_CIAL_HT_REAL
+      data_type: double
+    - name: CA_CIAL_PROMO_HT_REAL
+      data_type: double
+    - name: CA_CIAL_PROMO_TTC_REAL
+      data_type: double
+    - name: CA_CIAL_TTC_REAL
+      data_type: double
+    - name: CODE_COMMUNE
+      data_type: string
+    - name: CODE_ETAB
+      data_type: int
+    - name: CODE_PAYS
+      data_type: int
+    - name: CODE_POSTAL
+      data_type: int
+    - name: DATE_DEBUT_DW_ETAB
+      data_type: date
+    - name: MG_BRUT_CDE_CLIENT_PROMO_REAL
+      data_type: double
+    - name: MG_BRUT_CDE_CLIENT_REAL
+      data_type: double
+    - name: MG_BRUT_CIALE_PROMO_REAL
+      data_type: double
+    - name: MG_BRUT_CIALE_REAL
+      data_type: double
+    - name: MONTANT_RABAIS
+      data_type: double
+    - name: NBRE_ARTICLES
+      data_type: int
+    - name: NBRE_ARTICLES_CDE_CLIENT
+      data_type: int
+    - name: NBRE_ARTICLES_CDE_CLIENT_PROMO
+      data_type: int
+    - name: NBRE_ARTICLES_PROMO
+      data_type: int
+    - name: NUMERO_CLIENT
+      data_type: int
+    - name: NUMERO_TICKET
+      data_type: int
+    - name: QTE_CAISSE
+      data_type: double
+    - name: QTE_CAISSE_CDE_CLIENT
+      data_type: double
+    - name: QTE_CAISSE_CDE_CLIENT_PROMO
+      data_type: double
+    - name: QTE_CAISSE_PROMO
+      data_type: double
+  - name: t_detail_reglement_ods_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCAISSIERE
+      data_type: int
+    - name: CCARTE
+      data_type: string
+    - name: CCARTE_CHIFFRE
+      data_type: string
+    - name: CDECOMPOSITION_FINANCE
+      data_type: int
+    - name: CDETAIL
+      data_type: int
+    - name: CDOSSIER
+      data_type: int
+    - name: CENTCIAL
+      data_type: int
+    - name: COPTION_PAIEMENT
+      data_type: int
+    - name: CTICKET
+      data_type: int
+    - name: CTPV
+      data_type: int
+    - name: CTYPEDOSSIER
+      data_type: int
+    - name: DCREADW
+      data_type: date
+    - name: DCREAODS
+      data_type: date
+    - name: DJDVENTE
+      data_type: date
+    - name: M_MODREGT
+      data_type: double
+    - name: NTICKET
+      data_type: int
+  - name: t_entete_ticket_ods_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCAISSIERE
+      data_type: int
+    - name: CCARTE_CHIFFRE
+      data_type: string
+    - name: CCLIENT_BDTC
+      data_type: int
+    - name: CCOMMUNE
+      data_type: string
+    - name: CENTCIAL
+      data_type: int
+    - name: CNUM_CLIENT
+      data_type: string
+    - name: COPTION_PAIEMENT_ATOUT
+      data_type: string
+    - name: CPAYS_CLIENT
+      data_type: int
+    - name: CPOSTAL
+      data_type: int
+    - name: CSYSTEM_CREA_BDTC
+      data_type: int
+    - name: CTICKET
+      data_type: int
+    - name: CTPV
+      data_type: int
+    - name: DCREADW
+      data_type: date
+    - name: DCREAODS
+      data_type: date
+    - name: DJDVENTE
+      data_type: date
+    - name: DTICKET
+      data_type: date
+    - name: LOPTION_PAIEMENT_ATOUT
+      data_type: string
+    - name: M_RABAIS
+      data_type: double
+    - name: MATRICULE_SALARIE
+      data_type: int
+    - name: NOM_SALARIE
+      data_type: string
+    - name: NTICKET
+      data_type: int
+    - name: NUM_CARTE_GARANTIE_BDTC
+      data_type: bigint
+    - name: PRENOM_SALARIE
+      data_type: string
+    - name: TNUM_CLIENT
+      data_type: string
+  - name: t_ligne_ticket_ods_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCAISSIERE
+      data_type: int
+    - name: CDOCUMENT
+      data_type: int
+    - name: CENTCIAL
+      data_type: int
+    - name: CESCLAVE
+      data_type: int
+    - name: CETABCREA
+      data_type: int
+    - name: CRETOUR
+      data_type: int
+    - name: CTICKET
+      data_type: int
+    - name: CTPV
+      data_type: int
+    - name: CTVA
+      data_type: string
+    - name: CTVA_VENTE
+      data_type: int
+    - name: CTYPE_REMISE
+      data_type: int
+    - name: DCREADW
+      data_type: date
+    - name: DCREAODS
+      data_type: date
+    - name: DCREATION_CESCLAVE
+      data_type: date
+    - name: DJDVENTE
+      data_type: date
+    - name: ETABCREA_PP
+      data_type: int
+    - name: FPRIX_FORCE
+      data_type: int
+    - name: FPROMOTION
+      data_type: int
+    - name: FTRT_PROMO
+      data_type: int
+    - name: LRETOUR
+      data_type: string
+    - name: M_CAHT_HORS_RI
+      data_type: double
+    - name: M_CATTC_HORS_RI
+      data_type: double
+    - name: M_MONTANT_REMIZ_IM
+      data_type: double
+    - name: M_PV_BRUT
+      data_type: double
+    - name: M_PV_NET
+      data_type: double
+    - name: MCAHT
+      data_type: double
+    - name: MCATTC
+      data_type: double
+    - name: MMARGE_PRMP
+      data_type: double
+    - name: MONTANT_REMISE_TTC
+      data_type: double
+    - name: MPRMPF
+      data_type: double
+    - name: MPVF
+      data_type: double
+    - name: NDOCUMENT
+      data_type: int
+    - name: NORDRE
+      data_type: int
+    - name: NTICKET
+      data_type: int
+    - name: NUM_PP
+      data_type: int
+    - name: PTVA_VENTE
+      data_type: double
+    - name: PV_NORMAL
+      data_type: double
+    - name: QSAISIE
+      data_type: double
+    - name: TLIGNE
+      data_type: int
+    - name: TMOTIF
+      data_type: string

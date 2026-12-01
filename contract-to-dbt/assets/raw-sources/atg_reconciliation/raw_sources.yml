@@ -1,0 +1,494 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bquk_atg_reconciliation
+  database: native_gcp
+  meta:
+    source_system: ATG_RECONCILIATION
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: crs_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: csr_exch_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcs_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_amount_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_order_price
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_shipitem_rel
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_contact_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_user_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_csr_exch
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dcspp_shipitem_rel
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dps_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_sku
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_crs_store_location
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_canceled_price_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_cancelled_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_item_price
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+- name: cafr_atg_reconciliation
+  database: native_gcp
+  meta:
+    source_system: ATG_RECONCILIATION
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: crs_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: csr_exch_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcs_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_amount_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_order_price
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_shipitem_rel
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_contact_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_user_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_csr_exch
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dcspp_shipitem_rel
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dps_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_sku
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_canceled_price_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_cancelled_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_item_price
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+- name: capl_atg_reconciliation
+  database: native_gcp
+  meta:
+    source_system: ATG_RECONCILIATION
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: crs_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: csr_exch_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcs_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_amount_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_order_price
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dcspp_shipitem_rel
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_contact_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: dps_user_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_csr_exch
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dcspp_shipitem_rel
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: extn_kf_dps_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_crs_store_location
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_canceled_price_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_cancelled_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string
+  - name: kf_dcspp_item_price
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MEASUREMENT_NAME
+      data_type: string
+    - name: MEASUREMENT_VALUE
+      data_type: string

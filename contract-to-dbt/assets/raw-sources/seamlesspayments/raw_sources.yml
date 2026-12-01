@@ -1,0 +1,22 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: seamlesspayments
+  database: native_gcp
+  meta:
+    source_system: SeamlessPayments
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: poslog_v1
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: poslog_backfill
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []

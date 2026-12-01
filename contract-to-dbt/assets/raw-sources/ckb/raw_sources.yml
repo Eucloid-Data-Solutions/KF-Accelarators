@@ -1,0 +1,52 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: ckb
+  database: native_gcp
+  meta:
+    source_system: CKB
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: ix_flr_floorplan
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_flr_performance
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_flr_section
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_spc_planogram
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_spc_planogram_key
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_spc_position
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_spc_product
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: ix_sys_status
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []

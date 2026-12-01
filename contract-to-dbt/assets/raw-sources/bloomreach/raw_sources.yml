@@ -1,0 +1,29 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bloomreach
+  database: native_gcp
+  meta:
+    source_system: BloomReach
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: sellinghierarchy_bloomreach
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: sellinghierarchy_bloomreach_category
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

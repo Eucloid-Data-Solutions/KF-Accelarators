@@ -1,0 +1,5 @@
+{
+  "lane": "done",
+  "tags": ["fix", "workflow", "dbt"],
+  "note": "Consume detector-corrected specifications and update or create the target dbt project."
+}

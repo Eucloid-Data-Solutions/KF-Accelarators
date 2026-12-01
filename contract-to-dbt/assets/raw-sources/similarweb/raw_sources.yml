@@ -1,0 +1,203 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: similarweb
+  database: native_gcp
+  meta:
+    source_system: SimilarWeb
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: monthly_clicks_beta
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Country
+      data_type: string
+    - name: domain
+      data_type: string
+    - name: Leading_Category
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Sub_Category
+      data_type: string
+    - name: year_month
+      data_type: string
+    - name: estimated_visits
+      data_type: string
+    - name: traffic_type
+      data_type: string
+    - name: leading_category_rank
+      data_type: int
+    - name: category_rank
+      data_type: int
+    - name: sub_category_rank
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: monthly_desktop
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Country
+      data_type: string
+    - name: domain
+      data_type: string
+    - name: Leading_Category
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Sub_Category
+      data_type: string
+    - name: year_month
+      data_type: string
+    - name: estimated_visits
+      data_type: string
+    - name: traffic_type
+      data_type: string
+    - name: leading_category_rank
+      data_type: int
+    - name: category_rank
+      data_type: int
+    - name: sub_category_rank
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: weekly_clicks_beta
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Country
+      data_type: string
+    - name: domain
+      data_type: string
+    - name: Leading_Category
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Sub_Category
+      data_type: string
+    - name: year
+      data_type: string
+    - name: week_number
+      data_type: string
+    - name: week_start_date_Saturday
+      data_type: date
+    - name: traffic_type
+      data_type: string
+    - name: leading_category_rank
+      data_type: int
+    - name: category_rank
+      data_type: int
+    - name: sub_category_rank
+      data_type: int
+    - name: estimated_visits
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: weekly_desktop
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Country
+      data_type: string
+    - name: domain
+      data_type: string
+    - name: Leading_Category
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Sub_Category
+      data_type: string
+    - name: year
+      data_type: string
+    - name: week_number
+      data_type: string
+    - name: week_start_date_Saturday
+      data_type: date
+    - name: estimated_visits
+      data_type: string
+    - name: traffic_type
+      data_type: string
+    - name: leading_category_rank
+      data_type: int
+    - name: category_rank
+      data_type: int
+    - name: sub_category_rank
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: monthly_mobile
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Country
+      data_type: string
+    - name: domain
+      data_type: string
+    - name: Leading_Category
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Sub_Category
+      data_type: string
+    - name: year_month
+      data_type: string
+    - name: estimated_clicks
+      data_type: string
+    - name: traffic_type
+      data_type: string
+    - name: leading_category_rank
+      data_type: int
+    - name: category_rank
+      data_type: int
+    - name: sub_category_rank
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: weekly_mobile
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Country
+      data_type: string
+    - name: domain
+      data_type: string
+    - name: Leading_Category
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Sub_Category
+      data_type: string
+    - name: year
+      data_type: string
+    - name: week_number
+      data_type: string
+    - name: week_start_date_Saturday
+      data_type: date
+    - name: estimated_clicks
+      data_type: string
+    - name: traffic_type
+      data_type: string
+    - name: leading_category_rank
+      data_type: int
+    - name: category_rank
+      data_type: int
+    - name: sub_category_rank
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

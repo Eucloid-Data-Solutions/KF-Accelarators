@@ -1,0 +1,118 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: dam
+  database: native_gcp
+  meta:
+    source_system: DAM
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: dam_assets
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: dam_reports
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AssetId
+      data_type: string
+    - name: Filename
+      data_type: string
+    - name: Import Date
+      data_type: string
+    - name: Import User Id
+      data_type: string
+    - name: Import User Login
+      data_type: string
+    - name: Import User Group
+      data_type: string
+    - name: Content type
+      data_type: string
+    - name: Engagement/Trading
+      data_type: string
+    - name: Range
+      data_type: string
+    - name: Brands
+      data_type: string
+    - name: Monitoring
+      data_type: string
+    - name: O&S
+      data_type: string
+    - name: B&Q UK
+      data_type: string
+    - name: Brico Depot France
+      data_type: string
+    - name: Brico Depot Iberia
+      data_type: string
+    - name: Brico Depot Romania
+      data_type: string
+    - name: Castorama France
+      data_type: string
+    - name: Castorama Poland
+      data_type: string
+    - name: Castorama Russia
+      data_type: string
+    - name: Screwfix
+      data_type: string
+    - name: Tradepoint
+      data_type: string
+    - name: Kingfisher Digital
+      data_type: string
+    - name: O&S Agencies
+      data_type: string
+    - name: KF Digital Agencies
+      data_type: string
+    - name: OpCo Agencies
+      data_type: string
+    - name: Brand and Packaging Agencies
+      data_type: string
+    - name: In House Studio Agencies
+      data_type: string
+    - name: Learning and Development
+      data_type: string
+    - name: L&D Agencies
+      data_type: string
+    - name: Corporate Branding
+      data_type: string
+    - name: Retail Partners
+      data_type: string
+    - name: Screwfix Germany
+      data_type: string
+    - name: Group Support Divisions
+      data_type: string
+    - name: Corporate Branding Agencies
+      data_type: string
+    - name: B&Q Ireland
+      data_type: string
+    - name: Franchise
+      data_type: string
+    - name: Castorama Poland Marketing
+      data_type: string
+    - name: Ecstasy of Gold Agencies
+      data_type: string
+    - name: Ride Shotgun Agencies
+      data_type: string
+    - name: Oakhurst Agencies
+      data_type: string
+    - name: The Canopy Agencies
+      data_type: string
+    - name: Creative Content Works (CCW) A
+      data_type: string
+    - name: BECG Agencies
+      data_type: string
+    - name: O&S Project Agencies
+      data_type: string
+    - name: Total number of exports
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

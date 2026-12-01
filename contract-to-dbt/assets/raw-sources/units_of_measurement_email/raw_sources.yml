@@ -1,0 +1,55 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdib_units_of_measurement_email
+  database: native_gcp
+  meta:
+    source_system: units_of_measurement_email
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: uom_bdib
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+- name: bdro_units_of_measurement_email
+  database: native_gcp
+  meta:
+    source_system: units_of_measurement_email
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: uom_bdro
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+- name: capl_units_of_measurement_email
+  database: native_gcp
+  meta:
+    source_system: units_of_measurement_email
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: uom_capl
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+- name: units_of_measurement_email
+  database: native_gcp
+  meta:
+    source_system: units_of_measurement_email
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: uom_cafrbdfr
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []

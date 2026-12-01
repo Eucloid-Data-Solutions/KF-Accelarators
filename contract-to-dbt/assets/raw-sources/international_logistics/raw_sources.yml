@@ -1,0 +1,51 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: international_logistics
+  database: native_gcp
+  meta:
+    source_system: International_Logistics
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: freight_rate_card
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: 3PL
+      data_type: string
+    - name: BANNER
+      data_type: string
+    - name: CARRIER
+      data_type: string
+    - name: CONTRACT NUMBER
+      data_type: string
+    - name: ORIGIN REGIONS
+      data_type: string
+    - name: PORT OF LOADING
+      data_type: string
+    - name: PORT OF DELIVERY
+      data_type: string
+    - name: DESTINATION
+      data_type: string
+    - name: Text Before Delimiter
+      data_type: string
+    - name: Valid From
+      data_type: string
+    - name: Valid To
+      data_type: string
+    - name: Currency
+      data_type: string
+    - name: Freight Rate20'
+      data_type: string
+    - name: Freight Rate40'
+      data_type: string
+    - name: Freight Rate40HC
+      data_type: string
+    - name: Freight Rate45'
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

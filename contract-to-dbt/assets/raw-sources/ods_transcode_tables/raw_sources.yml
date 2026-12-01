@@ -1,0 +1,108 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: ods_transcode_tables
+  database: native_gcp
+  meta:
+    source_system: ODS_Transcode_Tables
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: ecclegacyarticle_sync_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OPCO_ID
+      data_type: string
+    - name: EAN_CODE
+      data_type: string
+    - name: PMM_ARTICLE_ID
+      data_type: string
+    - name: PMM_UOM_CODE
+      data_type: string
+    - name: PMM_EAN_PRIMARY
+      data_type: string
+    - name: ECC_ARTICLE_ID
+      data_type: string
+    - name: ECC_UOM_CODE
+      data_type: string
+    - name: CREATED_DT
+      data_type: date
+    - name: MODIFIED_DT
+      data_type: date
+    - name: DELETED_FLAG
+      data_type: string
+  - name: eccpmmarticle_sync_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OPCO_ID
+      data_type: string
+    - name: EAN_CODE
+      data_type: string
+    - name: PMM_ARTICLE_ID
+      data_type: string
+    - name: PMM_UOM_CODE
+      data_type: string
+    - name: PMM_EAN_PRIMARY
+      data_type: string
+    - name: ECC_ARTICLE_ID
+      data_type: string
+    - name: ECC_UOM_CODE
+      data_type: string
+    - name: CREATED_DT
+      data_type: date
+    - name: MODIFIED_DT
+      data_type: date
+    - name: DELETED_FLAG
+      data_type: string
+  - name: ecclegacyarticle_sync_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OPCO_ID
+      data_type: string
+    - name: EAN_CODE
+      data_type: string
+    - name: PMM_ARTICLE_ID
+      data_type: string
+    - name: PMM_UOM_CODE
+      data_type: string
+    - name: PMM_EAN_PRIMARY
+      data_type: string
+    - name: ECC_ARTICLE_ID
+      data_type: string
+    - name: ECC_UOM_CODE
+      data_type: string
+    - name: CREATED_DT
+      data_type: date
+    - name: MODIFIED_DT
+      data_type: date
+    - name: DELETED_FLAG
+      data_type: string
+  - name: eccpmmarticle_sync_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OPCO_ID
+      data_type: string
+    - name: EAN_CODE
+      data_type: string
+    - name: PMM_ARTICLE_ID
+      data_type: string
+    - name: PMM_UOM_CODE
+      data_type: string
+    - name: PMM_EAN_PRIMARY
+      data_type: string
+    - name: ECC_ARTICLE_ID
+      data_type: string
+    - name: ECC_UOM_CODE
+      data_type: string
+    - name: CREATED_DT
+      data_type: date
+    - name: MODIFIED_DT
+      data_type: date
+    - name: DELETED_FLAG
+      data_type: string

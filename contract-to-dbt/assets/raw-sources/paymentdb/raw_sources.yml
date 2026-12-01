@@ -1,0 +1,182 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: paymentdb
+  database: native_gcp
+  meta:
+    source_system: PaymentDB
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: audit_log_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: bigint
+    - name: checkout_id
+      data_type: string
+    - name: merchant_id
+      data_type: string
+    - name: type
+      data_type: string
+    - name: amount
+      data_type: decimal
+    - name: result_code
+      data_type: string
+    - name: username
+      data_type: string
+    - name: timestamp
+      data_type: timestamp
+  - name: transaction
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: checkout_id
+      data_type: string
+    - name: entity_id
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: payment_method
+      data_type: string
+    - name: amount
+      data_type: decimal
+    - name: timestamp
+      data_type: timestamp
+    - name: currency
+      data_type: string
+    - name: merchant_id
+      data_type: string
+    - name: result_code
+      data_type: string
+    - name: status
+      data_type: string
+    - name: transaction_id
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: order_id
+      data_type: string
+    - name: auth_timestamp
+      data_type: timestamp
+    - name: address_check
+      data_type: string
+    - name: postcode_check
+      data_type: string
+    - name: cvv_check
+      data_type: string
+    - name: fraud_result_code
+      data_type: string
+    - name: psp_checkout_id
+      data_type: string
+    - name: psp_token
+      data_type: string
+    - name: fraud_code
+      data_type: string
+    - name: auth_status
+      data_type: string
+    - name: fraud_status
+      data_type: string
+    - name: version
+      data_type: int
+    - name: card_type
+      data_type: string
+    - name: masked_card
+      data_type: string
+    - name: expiry_month
+      data_type: int
+    - name: expiry_year
+      data_type: int
+    - name: gift_card_number
+      data_type: string
+    - name: gift_card_number
+      data_type: string
+    - name: legacy_token
+      data_type: string
+    - name: last_updated_timestamp
+      data_type: timestamp
+    - name: payment_captured
+      data_type: boolean
+    - name: refund_amount
+      data_type: decimal
+    - name: gift_card_balance
+      data_type: decimal
+    - name: payment_dispatched
+      data_type: boolean
+    - name: challenge_indicator_sent
+      data_type: string
+    - name: challenge_indicator_received
+      data_type: string
+    - name: billing_address
+      data_type: int
+  - name: transaction_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: checkout_id
+      data_type: string
+    - name: entity_id
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: payment_method
+      data_type: string
+    - name: amount
+      data_type: decimal
+    - name: timestamp
+      data_type: timestamp
+    - name: currency
+      data_type: string
+    - name: merchant_id
+      data_type: string
+    - name: result_code
+      data_type: string
+    - name: status
+      data_type: string
+    - name: transaction_id
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: order_id
+      data_type: string
+    - name: auth_timestamp
+      data_type: timestamp
+    - name: address_check
+      data_type: string
+    - name: postcode_check
+      data_type: string
+    - name: cvv_check
+      data_type: string
+    - name: fraud_result_code
+      data_type: string
+    - name: psp_checkout_id
+      data_type: string
+    - name: psp_token
+      data_type: string
+    - name: fraud_code
+      data_type: string
+    - name: auth_status
+      data_type: string
+    - name: fraud_status
+      data_type: string
+    - name: version
+      data_type: int
+    - name: card_type
+      data_type: string
+    - name: masked_card
+      data_type: string
+    - name: expiry_month
+      data_type: int
+    - name: expiry_year
+      data_type: int
+    - name: gift_card_number
+      data_type: string
+    - name: gift_card_number
+      data_type: string
+    - name: legacy_token
+      data_type: string
+    - name: last_updated_timestamp
+      data_type: timestamp

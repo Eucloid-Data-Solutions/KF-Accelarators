@@ -1,0 +1,889 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: synerise
+  database: native_gcp
+  meta:
+    source_system: Synerise
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: synerise_events
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: eventUUID
+      data_type: string
+    - name: action
+      data_type: string
+    - name: label
+      data_type: string
+    - name: category
+      data_type: string
+    - name: businessProfileId
+      data_type: string
+    - name: clientId
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: params
+      data_type: string
+    - name: metadata
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_automation_client_end_path
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_automation_client_path_aborted
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_automation_client_path_step
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_automation_client_start_path
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_activate_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_add
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_addtag
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_identify
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_merge
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_merge_previousclients
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_client_removetag
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_csc_controlgroup
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_csc_goodwillpoints
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_csc_redeemvoucher
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_customerapi_error
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_login_error
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_marketing_agreement_turn_off
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_marketing_agreement_turn_on
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_message_not_sent
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_message_send
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_newsletter_click
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_newsletter_control_group
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_newsletter_open
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_points_expire
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_points_loyalty
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_points_loyalty_consent
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_points_loyalty_goodwill
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_points_loyalty_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_profile_updated
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_transaction_charge
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_transaction_charge_producteventsuuids
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_transaction_charge_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_transaction_charge_promotions_coupons
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_transaction_pointsconfirmation
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_vouchercode_assigned
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_vouchercode_redeemed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: event_webhook_response
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: clientId
+      data_type: bigint
+    - name: uuid
+      data_type: string
+    - name: action
+      data_type: string
+    - name: eventUUID
+      data_type: string
+    - name: time
+      data_type: bigint
+    - name: anonymousType
+      data_type: string
+    - name: businessProfileId
+      data_type: int
+    - name: params
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,147 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: pii_rtbf
+  database: native_gcp
+  meta:
+    source_system: PII_RTBF
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: pii_rtbf_customer_test
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Banner
+      data_type: string
+    - name: ServiceNowTicketId
+      data_type: string
+    - name: RequestDate
+      data_type: date
+    - name: ProcessedDate
+      data_type: date
+    - name: EmailAddress
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: CIMasterCustomerId
+      data_type: bigint
+    - name: DimCustomerKey
+      data_type: bigint
+    - name: DimCustomerAddressKey
+      data_type: bigint
+    - name: DimCustomerContactKey
+      data_type: bigint
+    - name: DimMembershipCardKey
+      data_type: bigint
+    - name: DimMembershipAddressKey
+      data_type: bigint
+  - name: pii_rtnbp_customer_test
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Banner
+      data_type: string
+    - name: ServiceNowTicketId
+      data_type: string
+    - name: RequestDate
+      data_type: date
+    - name: ProcessedDate
+      data_type: date
+    - name: EmailAddress
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: MasterCustomerId
+      data_type: bigint
+    - name: DimCustomerKey
+      data_type: bigint
+    - name: DimCustomerAddressKey
+      data_type: bigint
+    - name: DimCustomerContactKey
+      data_type: bigint
+    - name: DimMembershipCardKey
+      data_type: bigint
+    - name: DimMembershipAddressKey
+      data_type: bigint
+  - name: pii_rtbf_membershipcard_v1_test
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ParentCardNumber
+      data_type: bigint
+    - name: MembershipCardType
+      data_type: int
+  - name: pii_rtbf_customer
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Banner
+      data_type: string
+    - name: ServiceNowTicketId
+      data_type: string
+    - name: RequestDate
+      data_type: date
+    - name: ProcessedDate
+      data_type: date
+    - name: EmailAddress
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: CIMasterCustomerId
+      data_type: bigint
+    - name: DimCustomerKey
+      data_type: bigint
+    - name: DimCustomerAddressKey
+      data_type: bigint
+    - name: DimCustomerContactKey
+      data_type: bigint
+    - name: DimMembershipCardKey
+      data_type: bigint
+    - name: DimMembershipAddressKey
+      data_type: bigint
+  - name: pii_rtbf_membershipcard_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ParentCardNumber
+      data_type: bigint
+    - name: MembershipCardType
+      data_type: int
+  - name: pii_rtnbp_customer
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Banner
+      data_type: string
+    - name: ServiceNowTicketId
+      data_type: string
+    - name: RequestDate
+      data_type: date
+    - name: ProcessedDate
+      data_type: date
+    - name: EmailAddress
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: MasterCustomerId
+      data_type: bigint
+    - name: DimCustomerKey
+      data_type: bigint
+    - name: DimCustomerAddressKey
+      data_type: bigint
+    - name: DimCustomerContactKey
+      data_type: bigint
+    - name: DimMembershipCardKey
+      data_type: bigint
+    - name: DimMembershipAddressKey
+      data_type: bigint

@@ -1,0 +1,11 @@
+<project_name>:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: <catalog>
+      schema: <schema>
+      host: <host>
+      http_path: <http_path>
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      threads: 1

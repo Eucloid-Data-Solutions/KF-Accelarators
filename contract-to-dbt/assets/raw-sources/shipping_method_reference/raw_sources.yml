@@ -1,0 +1,47 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: shipping_method_reference
+  database: native_gcp
+  meta:
+    source_system: Shipping_Method_Reference
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: shipping_method
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: ShippingMethodIDPrefix
+      data_type: string
+    - name: SuffixNumberRangeStart
+      data_type: int
+    - name: SuffixNumberRangeEnd
+      data_type: int
+    - name: ShippingMethodNameReplacement
+      data_type: string
+    - name: IsHomeDelivery
+      data_type: boolean
+    - name: IsInStore
+      data_type: boolean
+    - name: IsClick+Collect
+      data_type: boolean
+    - name: IsSameDayClick+Collect
+      data_type: boolean
+    - name: IsServiceDelivery
+      data_type: boolean
+    - name: IsKitchenClick+Collect
+      data_type: boolean
+    - name: IsVendorToStore
+      data_type: boolean
+    - name: IsVendorToStoreToHome
+      data_type: boolean
+    - name: IsDistributionCentreToStore
+      data_type: boolean
+    - name: IsDistributionCentreToStoreToHome
+      data_type: boolean
+    - name: IsDotCom+
+      data_type: boolean

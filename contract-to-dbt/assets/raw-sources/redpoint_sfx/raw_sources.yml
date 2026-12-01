@@ -1,0 +1,110 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: redpoint_sfx
+  database: native_gcp
+  meta:
+    source_system: Redpoint_SFX
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: redpoint_sfx_account
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_account_changes
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_bi_data_audit
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_product_attributes
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_product_category_hierarchy
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_sales_order
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_sales_order_complete_dt
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_sales_order_detail
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_sales_order_detail_complete_dt
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_sales_order_payment
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_sfx_sales_order_shipping_group
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,488 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: operational_data_storage
+  database: native_gcp
+  meta:
+    source_system: operational_data_storage
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: article_hierarchy_master_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PARENT_ID
+      data_type: string
+    - name: CATEGORY_ID
+      data_type: string
+    - name: HIERARCHYELEMENT
+      data_type: string
+    - name: HIERARCHY_DESC
+      data_type: string
+    - name: ROWCLASS
+      data_type: string
+    - name: CHANGED_TIMESTAMP
+      data_type: timestamp
+  - name: article_hierarchy_master_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PARENT_ID
+      data_type: string
+    - name: CATEGORY_ID
+      data_type: string
+    - name: HIERARCHYELEMENT
+      data_type: string
+    - name: HIERARCHY_DESC
+      data_type: string
+    - name: ROWCLASS
+      data_type: string
+    - name: CHANGED_TIMESTAMP
+      data_type: timestamp
+  - name: article_master_kfgp_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EAN
+      data_type: string
+    - name: ROWCLASS
+      data_type: string
+    - name: ARTICLENUMBER
+      data_type: string
+    - name: SALES_ORG
+      data_type: string
+    - name: SALES_CHANNEL
+      data_type: string
+    - name: TILLTEXT
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: SIZEDESC
+      data_type: string
+    - name: MANUREFNO
+      data_type: string
+    - name: HIERCODE
+      data_type: string
+    - name: SAP_CHANGE_DATE
+      data_type: date
+    - name: EXTRACT_DATE
+      data_type: date
+    - name: FULLDESC
+      data_type: string
+    - name: SUPPORT_USE
+      data_type: string
+    - name: CREATED_DATE
+      data_type: date
+    - name: UOM
+      data_type: string
+    - name: CAD_INDICATOR
+      data_type: string
+    - name: ARTICLE_STATUS
+      data_type: string
+    - name: MC_STATUS
+      data_type: string
+    - name: MSGFN
+      data_type: string
+    - name: IDOCNUMBER
+      data_type: string
+    - name: WMFLAG
+      data_type: string
+    - name: PRICEPROMPT
+      data_type: string
+    - name: DELETEIND
+      data_type: string
+    - name: DISCOUNTIND
+      data_type: boolean
+    - name: AGERESTRICTION
+      data_type: string
+    - name: COCSCHEMEID
+      data_type: string
+    - name: COCNUMBER
+      data_type: string
+    - name: SVCCARDTYPE
+      data_type: string
+    - name: ARTICLETYPE
+      data_type: string
+    - name: SALEFLAG
+      data_type: string
+    - name: DEPT
+      data_type: string
+    - name: SUBDEPT
+      data_type: string
+    - name: HAZARDOUSTYPECODE
+      data_type: string
+    - name: CURRENTCOSTPRICE
+      data_type: string
+    - name: ALPHABETICDEPTCODE
+      data_type: string
+    - name: REGULARVENDORNUMBER
+      data_type: string
+    - name: REGULARVENDORARTREF
+      data_type: string
+    - name: NR_FLAG
+      data_type: string
+    - name: UNIT_PRICE_FLAG
+      data_type: string
+    - name: NET_CONTENT
+      data_type: float
+    - name: CONTENT_UNIT
+      data_type: string
+    - name: NUM_CONV_BASE_UNIT
+      data_type: string
+    - name: COMPARISON_PRICE_UNIT
+      data_type: string
+    - name: BUYERNUMBER
+      data_type: string
+    - name: MERCHCATEGORYDESCRIPTION
+      data_type: string
+    - name: BATCHFLAG
+      data_type: string
+    - name: HEMANLAW
+      data_type: string
+    - name: BASICARTICLE
+      data_type: string
+    - name: BUYINGGROUPDESCRIPTION
+      data_type: string
+    - name: VATCAT
+      data_type: string
+    - name: CATEGORY
+      data_type: string
+    - name: SUB_CATEGORY
+      data_type: string
+    - name: CATEGORY_TYPE
+      data_type: string
+    - name: MODIFY_IDOC
+      data_type: string
+    - name: MODIFY_DATE
+      data_type: date
+    - name: ARTICLEUOMCHANGETYPE
+      data_type: string
+    - name: DELIVERYISSUEUOMIND
+      data_type: string
+    - name: BASEUOMIND
+      data_type: string
+    - name: ORDERINGUOMIND
+      data_type: string
+    - name: SELLINGUOMIND
+      data_type: string
+    - name: PACKSIZE
+      data_type: string
+    - name: LENGTH
+      data_type: string
+    - name: WIDTH
+      data_type: string
+    - name: HEIGHT
+      data_type: string
+    - name: DIMENSIONUNIT
+      data_type: string
+    - name: WEIGHT
+      data_type: string
+    - name: WEIGHTUNIT
+      data_type: string
+    - name: VOLUME
+      data_type: string
+    - name: VOLUMEUNIT
+      data_type: string
+    - name: CONV_NUM_BASE
+      data_type: string
+    - name: CONV_DENO_BASE
+      data_type: string
+    - name: CONV_NUM_PACK
+      data_type: string
+    - name: CONV_DENO_PACK
+      data_type: string
+    - name: CONV_PACK_UOM
+      data_type: string
+    - name: ARTMASTER_LOAD_DATE
+      data_type: date
+    - name: DESCRIPTION_CHECK
+      data_type: string
+    - name: BARCODE_CHECK
+      data_type: string
+    - name: INSTALLATION_CERTIFICATE
+      data_type: string
+    - name: UN_CLASS
+      data_type: string
+    - name: GROUPTYPE
+      data_type: string
+    - name: INSERT_DATE
+      data_type: date
+    - name: BRAND_DESCRIPTION
+      data_type: string
+    - name: GIFTCARDCODE
+      data_type: string
+    - name: QUANTITY_PROMPT
+      data_type: string
+    - name: SELLABLE_FLAG
+      data_type: boolean
+    - name: PREV_ARTICLE_STATUS
+      data_type: string
+    - name: PREV_ARTICLE_STATUS_CHNG_DATE
+      data_type: date
+    - name: PREV_SELLABLE_FLAG
+      data_type: string
+    - name: PREV_SELLABLE_FLAG_CHNG_DATE
+      data_type: date
+    - name: INCOTERMS
+      data_type: string
+    - name: PURCHASE_ORG
+      data_type: string
+    - name: CONTAINSWOOD
+      data_type: string
+    - name: EFFECTIVEDATETIME
+      data_type: date
+    - name: ARTICLE_CREATION_DATE
+      data_type: date
+    - name: SEASON_CATEGORY
+      data_type: string
+    - name: SEASON_YEAR
+      data_type: string
+    - name: BRAND_ID
+      data_type: string
+    - name: BRAND_TYPE
+      data_type: string
+    - name: MATERIAL_CAT
+      data_type: string
+    - name: ITEMCATEGORY
+      data_type: string
+    - name: COUNTRYOFORIGIN
+      data_type: string
+    - name: TYPOLOGY_CODE
+      data_type: string
+    - name: SENSIBILITY_CODE
+      data_type: string
+    - name: COMP_CHAR_CODE
+      data_type: string
+    - name: FIXED_PRICE
+      data_type: string
+    - name: GAMMELEVELCODE
+      data_type: string
+    - name: UNIFIEDOFFERCODE
+      data_type: string
+    - name: ARTICLE_PROFILE
+      data_type: string
+  - name: article_master_kfgp_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EAN
+      data_type: string
+    - name: ROWCLASS
+      data_type: string
+    - name: ARTICLENUMBER
+      data_type: string
+    - name: SALES_ORG
+      data_type: string
+    - name: SALES_CHANNEL
+      data_type: string
+    - name: TILLTEXT
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: SIZEDESC
+      data_type: string
+    - name: MANUREFNO
+      data_type: string
+    - name: HIERCODE
+      data_type: string
+    - name: SAP_CHANGE_DATE
+      data_type: date
+    - name: EXTRACT_DATE
+      data_type: date
+    - name: FULLDESC
+      data_type: string
+    - name: SUPPORT_USE
+      data_type: string
+    - name: CREATED_DATE
+      data_type: date
+    - name: UOM
+      data_type: string
+    - name: CAD_INDICATOR
+      data_type: string
+    - name: ARTICLE_STATUS
+      data_type: string
+    - name: MC_STATUS
+      data_type: string
+    - name: MSGFN
+      data_type: string
+    - name: IDOCNUMBER
+      data_type: string
+    - name: WMFLAG
+      data_type: string
+    - name: PRICEPROMPT
+      data_type: string
+    - name: DELETEIND
+      data_type: string
+    - name: DISCOUNTIND
+      data_type: boolean
+    - name: AGERESTRICTION
+      data_type: string
+    - name: COCSCHEMEID
+      data_type: string
+    - name: COCNUMBER
+      data_type: string
+    - name: SVCCARDTYPE
+      data_type: string
+    - name: ARTICLETYPE
+      data_type: string
+    - name: SALEFLAG
+      data_type: string
+    - name: DEPT
+      data_type: string
+    - name: SUBDEPT
+      data_type: string
+    - name: HAZARDOUSTYPECODE
+      data_type: string
+    - name: CURRENTCOSTPRICE
+      data_type: string
+    - name: ALPHABETICDEPTCODE
+      data_type: string
+    - name: REGULARVENDORNUMBER
+      data_type: string
+    - name: REGULARVENDORARTREF
+      data_type: string
+    - name: NR_FLAG
+      data_type: string
+    - name: UNIT_PRICE_FLAG
+      data_type: string
+    - name: NET_CONTENT
+      data_type: float
+    - name: CONTENT_UNIT
+      data_type: string
+    - name: NUM_CONV_BASE_UNIT
+      data_type: string
+    - name: COMPARISON_PRICE_UNIT
+      data_type: string
+    - name: BUYERNUMBER
+      data_type: string
+    - name: MERCHCATEGORYDESCRIPTION
+      data_type: string
+    - name: BATCHFLAG
+      data_type: string
+    - name: HEMANLAW
+      data_type: string
+    - name: BASICARTICLE
+      data_type: string
+    - name: BUYINGGROUPDESCRIPTION
+      data_type: string
+    - name: VATCAT
+      data_type: string
+    - name: CATEGORY
+      data_type: string
+    - name: SUB_CATEGORY
+      data_type: string
+    - name: CATEGORY_TYPE
+      data_type: string
+    - name: MODIFY_IDOC
+      data_type: string
+    - name: MODIFY_DATE
+      data_type: date
+    - name: ARTICLEUOMCHANGETYPE
+      data_type: string
+    - name: DELIVERYISSUEUOMIND
+      data_type: string
+    - name: BASEUOMIND
+      data_type: string
+    - name: ORDERINGUOMIND
+      data_type: string
+    - name: SELLINGUOMIND
+      data_type: string
+    - name: PACKSIZE
+      data_type: string
+    - name: LENGTH
+      data_type: string
+    - name: WIDTH
+      data_type: string
+    - name: HEIGHT
+      data_type: string
+    - name: DIMENSIONUNIT
+      data_type: string
+    - name: WEIGHT
+      data_type: string
+    - name: WEIGHTUNIT
+      data_type: string
+    - name: VOLUME
+      data_type: string
+    - name: VOLUMEUNIT
+      data_type: string
+    - name: CONV_NUM_BASE
+      data_type: string
+    - name: CONV_DENO_BASE
+      data_type: string
+    - name: CONV_NUM_PACK
+      data_type: string
+    - name: CONV_DENO_PACK
+      data_type: string
+    - name: CONV_PACK_UOM
+      data_type: string
+    - name: ARTMASTER_LOAD_DATE
+      data_type: date
+    - name: DESCRIPTION_CHECK
+      data_type: string
+    - name: BARCODE_CHECK
+      data_type: string
+    - name: INSTALLATION_CERTIFICATE
+      data_type: string
+    - name: UN_CLASS
+      data_type: string
+    - name: GROUPTYPE
+      data_type: string
+    - name: INSERT_DATE
+      data_type: date
+    - name: BRAND_DESCRIPTION
+      data_type: string
+    - name: GIFTCARDCODE
+      data_type: string
+    - name: QUANTITY_PROMPT
+      data_type: string
+    - name: SELLABLE_FLAG
+      data_type: boolean
+    - name: PREV_ARTICLE_STATUS
+      data_type: string
+    - name: PREV_ARTICLE_STATUS_CHNG_DATE
+      data_type: date
+    - name: PREV_SELLABLE_FLAG
+      data_type: string
+    - name: PREV_SELLABLE_FLAG_CHNG_DATE
+      data_type: date
+    - name: INCOTERMS
+      data_type: string
+    - name: PURCHASE_ORG
+      data_type: string
+    - name: CONTAINSWOOD
+      data_type: string
+    - name: EFFECTIVEDATETIME
+      data_type: date
+    - name: ARTICLE_CREATION_DATE
+      data_type: date
+    - name: SEASON_CATEGORY
+      data_type: string
+    - name: SEASON_YEAR
+      data_type: string
+    - name: BRAND_ID
+      data_type: string
+    - name: BRAND_TYPE
+      data_type: string
+    - name: MATERIAL_CAT
+      data_type: string
+    - name: ITEMCATEGORY
+      data_type: string
+    - name: COUNTRYOFORIGIN
+      data_type: string
+    - name: TYPOLOGY_CODE
+      data_type: string
+    - name: SENSIBILITY_CODE
+      data_type: string
+    - name: COMP_CHAR_CODE
+      data_type: string
+    - name: FIXED_PRICE
+      data_type: string
+    - name: GAMMELEVELCODE
+      data_type: string
+    - name: UNIFIEDOFFERCODE
+      data_type: string
+    - name: ARTICLE_PROFILE
+      data_type: string

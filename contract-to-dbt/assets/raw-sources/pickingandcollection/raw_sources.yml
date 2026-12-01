@@ -1,0 +1,29 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bquk_pickingandcollection
+  database: native_gcp
+  meta:
+    source_system: PickingAndCollection
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: pickingandcollection_bquk_isf
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pickingandcollection_bquk_om
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,239 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: backfills
+  database: native_gcp
+  meta:
+    source_system: backfills
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: b1hasd_d3100_cleansed_backfill
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BILL_NUM
+      data_type: string
+    - name: BILL_ITEM
+      data_type: string
+    - name: CALDAY
+      data_type: date
+    - name: comp_code
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: STAT_CURR
+      data_type: string
+    - name: DOC_CURRCY
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: CALWEEK
+      data_type: string
+    - name: CALMONTH
+      data_type: string
+    - name: CALQUARTER
+      data_type: string
+    - name: CALYEAR
+      data_type: string
+    - name: FISCVARNT
+      data_type: string
+    - name: FISCPER
+      data_type: string
+    - name: FISCYEAR
+      data_type: string
+    - name: BILLTOPRTY
+      data_type: string
+    - name: DISTR_CHAN
+      data_type: string
+    - name: DOC_CATEG
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: SALESORG
+      data_type: string
+    - name: SALES_GRP
+      data_type: string
+    - name: SALES_OFF
+      data_type: string
+    - name: SHIP_TO
+      data_type: string
+    - name: SOLD_TO
+      data_type: string
+    - name: DIVISION
+      data_type: string
+    - name: SHIP_POINT
+      data_type: string
+    - name: PAYER
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: MATL_GROUP
+      data_type: string
+    - name: DOC_CLASS
+      data_type: string
+    - name: DEB_CRED
+      data_type: string
+    - name: SALESEMPLY
+      data_type: string
+    - name: CRM_PROD
+      data_type: string
+    - name: CP_CATEG
+      data_type: string
+    - name: BP_GRP
+      data_type: string
+    - name: PROD_CATEG
+      data_type: string
+    - name: GN_CAT_SAL
+      data_type: string
+    - name: REFER_ITM
+      data_type: string
+    - name: REFER_DOC
+      data_type: string
+    - name: GN_CUSTOM
+      data_type: string
+    - name: PRODUCT
+      data_type: string
+    - name: UPD_DATE
+      data_type: date
+    - name: GN_R3_SSY
+      data_type: string
+    - name: BIL_I_CNT
+      data_type: string
+    - name: COST_VAL_S
+      data_type: string
+    - name: NET_VAL_S
+      data_type: string
+    - name: GR_WT_KG
+      data_type: string
+    - name: NT_WT_KG
+      data_type: string
+    - name: QUANT_B
+      data_type: string
+    - name: VOLUME_CDM
+      data_type: string
+    - name: SUBTOT_1S
+      data_type: string
+    - name: SUBTOT_2S
+      data_type: string
+    - name: SUBTOT_3S
+      data_type: string
+    - name: SUBTOT_4S
+      data_type: string
+    - name: SUBTOT_5S
+      data_type: string
+    - name: SUBTOT_6S
+      data_type: string
+    - name: COST
+      data_type: string
+    - name: NETVAL_INV
+      data_type: string
+    - name: CM_HIEID
+      data_type: string
+    - name: TAX_AMOUNT
+      data_type: string
+    - name: BILL_CAT
+      data_type: string
+    - name: DOC_NUMBER
+      data_type: string
+    - name: DOC_ITEM
+      data_type: string
+    - name: INV_QTY
+      data_type: string
+    - name: CH_ON
+      data_type: date
+    - name: SALES_UNIT
+      data_type: string
+    - name: SUBTOTAL_1
+      data_type: string
+    - name: SUBTOTAL_3
+      data_type: string
+    - name: EANUPC
+      data_type: string
+    - name: SUBTOTAL_6
+      data_type: string
+    - name: ITEM_CATEG
+      data_type: string
+    - name: BILL_DATE
+      data_type: string
+    - name: CO_AREA
+      data_type: string
+    - name: PROFIT_CTR
+      data_type: string
+    - name: RT_LOCATIO
+      data_type: string
+    - name: CUST_GROUP
+      data_type: string
+    - name: BILL_TYPE
+      data_type: string
+    - name: RT_PROMO
+      data_type: string
+    - name: /BIC/ZZPROMCD
+      data_type: string
+    - name: MAT_UNIT
+      data_type: string
+    - name: /BIC/ZIKFGTR
+      data_type: string
+    - name: /BIC/ZCUNIGTR
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: /BIC/ZKCSTPRC
+      data_type: string
+    - name: PRICE_MAT
+      data_type: string
+    - name: /BIC/ZMMSTA
+      data_type: string
+    - name: /BIC/ZVMSTA_10
+      data_type: string
+    - name: /BIC/ZVMSTA_20
+      data_type: string
+    - name: /BIC/ZVMSTA_40
+      data_type: string
+    - name: /BIC/ZCASSGR10
+      data_type: string
+    - name: /BIC/ZCASSGR20
+      data_type: string
+    - name: /BIC/ZCASSGR40
+      data_type: string
+    - name: /BIC/ZMDPRCD10
+      data_type: string
+    - name: /BIC/ZMDPRCD20
+      data_type: string
+    - name: /BIC/ZMDPRCD40
+      data_type: string
+    - name: /BIC/ZPRPRCD10
+      data_type: string
+    - name: /BIC/ZPRPRCD20
+      data_type: string
+    - name: /BIC/ZPRPRCD40
+      data_type: string
+    - name: /BIC/ZRTPRCD10
+      data_type: string
+    - name: /BIC/ZRTPRCD20
+      data_type: string
+    - name: /BIC/ZRTPRCD40
+      data_type: string
+    - name: /BIC/ZLISTSTA
+      data_type: string
+    - name: /BIC/ZRANGSTA
+      data_type: string
+    - name: /BIC/ZCOSTCURR
+      data_type: string
+    - name: /BIC/ZRATCPSC
+      data_type: string
+    - name: /BIC/ZRATDCSC
+      data_type: string
+    - name: VENDOR
+      data_type: string
+    - name: /BIC/ZTERM
+      data_type: string
+    - name: /BIC/ZCRUNDATE
+      data_type: date
+    - name: date
+      data_type: int
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int

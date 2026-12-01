@@ -1,0 +1,447 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: customerinsights
+  database: native_gcp
+  meta:
+    source_system: CustomerInsights
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: rfmsegment_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CustomerId
+      data_type: string
+    - name: 1TOPS
+      data_type: int
+    - name: 2BONS
+      data_type: int
+    - name: 3NOUVEAUX0a3MOIS
+      data_type: int
+    - name: 4NOUVEAUX3a6MOIS
+      data_type: int
+    - name: 5DERNIERSENTRANTS
+      data_type: int
+    - name: 6APOTENTIEL
+      data_type: int
+    - name: 7FAIBLES
+      data_type: int
+    - name: 8TRESFAIBLES
+      data_type: int
+    - name: 9INACTIFS
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: unifiedprofile_v1_dimcustomerkey
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: Title
+      data_type: string
+    - name: FirstName
+      data_type: string
+    - name: LastName
+      data_type: string
+    - name: FullName
+      data_type: string
+    - name: Age
+      data_type: bigint
+    - name: CustomerType
+      data_type: string
+    - name: Ouvertureducompte
+      data_type: string
+    - name: Email
+      data_type: string
+    - name: LandlinePhoneNumber
+      data_type: string
+    - name: MobilePhoneNumber
+      data_type: string
+    - name: CardNumber
+      data_type: string
+    - name: MembershipEndDate
+      data_type: string
+    - name: OptInEmail
+      data_type: boolean
+    - name: OptInEmailUpdateDate
+      data_type: string
+    - name: OptInSMS
+      data_type: boolean
+    - name: OptInSMSUpdateDate
+      data_type: string
+    - name: FullAddress
+      data_type: string
+    - name: Address1
+      data_type: string
+    - name: Address2
+      data_type: string
+    - name: Address3
+      data_type: string
+    - name: Address4
+      data_type: string
+    - name: Address5
+      data_type: string
+    - name: Address6
+      data_type: string
+    - name: PostalCode
+      data_type: string
+    - name: IrisCode
+      data_type: string
+    - name: CountryIsoCode
+      data_type: string
+    - name: DateOfBirth
+      data_type: string
+    - name: ProfileLastUpdateDateInSourceSystem
+      data_type: string
+    - name: SirenNumber
+      data_type: string
+    - name: Latitude
+      data_type: string
+    - name: Longitude
+      data_type: string
+    - name: DimCustomerKey
+      data_type: string
+    - name: DimCustomerKey_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCheetah
+      data_type: string
+    - name: DimMembershipCardKeyCheetah_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCEV
+      data_type: string
+    - name: DimMembershipCardKeyCEV_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_Email
+      data_type: string
+    - name: DimCustomerContactKey_Email_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_SMS
+      data_type: string
+    - name: DimCustomerContactKey_SMS_Alternate
+      data_type: string
+    - name: Customer_ModifiedOn
+      data_type: string
+    - name: Foyer
+      data_type: string
+    - name: FoyerScore
+      data_type: double
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: unifiedprofile_v1_dimmembershipcardkeycev
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: Title
+      data_type: string
+    - name: FirstName
+      data_type: string
+    - name: LastName
+      data_type: string
+    - name: FullName
+      data_type: string
+    - name: Age
+      data_type: bigint
+    - name: CustomerType
+      data_type: string
+    - name: Ouvertureducompte
+      data_type: string
+    - name: Email
+      data_type: string
+    - name: LandlinePhoneNumber
+      data_type: string
+    - name: MobilePhoneNumber
+      data_type: string
+    - name: CardNumber
+      data_type: string
+    - name: MembershipEndDate
+      data_type: string
+    - name: OptInEmail
+      data_type: boolean
+    - name: OptInEmailUpdateDate
+      data_type: string
+    - name: OptInSMS
+      data_type: boolean
+    - name: OptInSMSUpdateDate
+      data_type: string
+    - name: FullAddress
+      data_type: string
+    - name: Address1
+      data_type: string
+    - name: Address2
+      data_type: string
+    - name: Address3
+      data_type: string
+    - name: Address4
+      data_type: string
+    - name: Address5
+      data_type: string
+    - name: Address6
+      data_type: string
+    - name: PostalCode
+      data_type: string
+    - name: IrisCode
+      data_type: string
+    - name: CountryIsoCode
+      data_type: string
+    - name: DateOfBirth
+      data_type: string
+    - name: ProfileLastUpdateDateInSourceSystem
+      data_type: string
+    - name: SirenNumber
+      data_type: string
+    - name: Latitude
+      data_type: string
+    - name: Longitude
+      data_type: string
+    - name: DimCustomerKey
+      data_type: string
+    - name: DimCustomerKey_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCheetah
+      data_type: string
+    - name: DimMembershipCardKeyCheetah_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCEV
+      data_type: string
+    - name: DimMembershipCardKeyCEV_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_Email
+      data_type: string
+    - name: DimCustomerContactKey_Email_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_SMS
+      data_type: string
+    - name: DimCustomerContactKey_SMS_Alternate
+      data_type: string
+    - name: Customer_ModifiedOn
+      data_type: string
+    - name: Foyer
+      data_type: string
+    - name: FoyerScore
+      data_type: double
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: unifiedprofile_v1_dimmembershipcardkeycheetah
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: Title
+      data_type: string
+    - name: FirstName
+      data_type: string
+    - name: LastName
+      data_type: string
+    - name: FullName
+      data_type: string
+    - name: Age
+      data_type: bigint
+    - name: CustomerType
+      data_type: string
+    - name: Ouvertureducompte
+      data_type: string
+    - name: Email
+      data_type: string
+    - name: LandlinePhoneNumber
+      data_type: string
+    - name: MobilePhoneNumber
+      data_type: string
+    - name: CardNumber
+      data_type: string
+    - name: MembershipEndDate
+      data_type: string
+    - name: OptInEmail
+      data_type: boolean
+    - name: OptInEmailUpdateDate
+      data_type: string
+    - name: OptInSMS
+      data_type: boolean
+    - name: OptInSMSUpdateDate
+      data_type: string
+    - name: FullAddress
+      data_type: string
+    - name: Address1
+      data_type: string
+    - name: Address2
+      data_type: string
+    - name: Address3
+      data_type: string
+    - name: Address4
+      data_type: string
+    - name: Address5
+      data_type: string
+    - name: Address6
+      data_type: string
+    - name: PostalCode
+      data_type: string
+    - name: IrisCode
+      data_type: string
+    - name: CountryIsoCode
+      data_type: string
+    - name: DateOfBirth
+      data_type: string
+    - name: ProfileLastUpdateDateInSourceSystem
+      data_type: string
+    - name: SirenNumber
+      data_type: string
+    - name: Latitude
+      data_type: string
+    - name: Longitude
+      data_type: string
+    - name: DimCustomerKey
+      data_type: string
+    - name: DimCustomerKey_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCheetah
+      data_type: string
+    - name: DimMembershipCardKeyCheetah_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCEV
+      data_type: string
+    - name: DimMembershipCardKeyCEV_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_Email
+      data_type: string
+    - name: DimCustomerContactKey_Email_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_SMS
+      data_type: string
+    - name: DimCustomerContactKey_SMS_Alternate
+      data_type: string
+    - name: Customer_ModifiedOn
+      data_type: string
+    - name: Foyer
+      data_type: string
+    - name: FoyerScore
+      data_type: double
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: unifiedprofile_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CustomerId
+      data_type: string
+    - name: AtgCustomerId
+      data_type: string
+    - name: SapCustomerId
+      data_type: string
+    - name: Title
+      data_type: string
+    - name: FirstName
+      data_type: string
+    - name: LastName
+      data_type: string
+    - name: FullName
+      data_type: string
+    - name: Age
+      data_type: bigint
+    - name: CustomerType
+      data_type: string
+    - name: Ouvertureducompte
+      data_type: string
+    - name: Email
+      data_type: string
+    - name: LandlinePhoneNumber
+      data_type: string
+    - name: MobilePhoneNumber
+      data_type: string
+    - name: CardNumber
+      data_type: string
+    - name: MembershipEndDate
+      data_type: string
+    - name: OptInEmail
+      data_type: boolean
+    - name: OptInEmailUpdateDate
+      data_type: string
+    - name: OptInSMS
+      data_type: boolean
+    - name: OptInSMSUpdateDate
+      data_type: string
+    - name: FullAddress
+      data_type: string
+    - name: Address1
+      data_type: string
+    - name: Address2
+      data_type: string
+    - name: Address3
+      data_type: string
+    - name: Address4
+      data_type: string
+    - name: Address5
+      data_type: string
+    - name: Address6
+      data_type: string
+    - name: PostalCode
+      data_type: string
+    - name: IrisCode
+      data_type: string
+    - name: CountryIsoCode
+      data_type: string
+    - name: DateOfBirth
+      data_type: string
+    - name: ProfileLastUpdateDateInSourceSystem
+      data_type: string
+    - name: SirenNumber
+      data_type: string
+    - name: Latitude
+      data_type: string
+    - name: Longitude
+      data_type: string
+    - name: DimCustomerKey
+      data_type: string
+    - name: DimCustomerKey_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCheetah
+      data_type: string
+    - name: DimMembershipCardKeyCheetah_Alternate
+      data_type: string
+    - name: DimMembershipCardKeyCEV
+      data_type: string
+    - name: DimMembershipCardKeyCEV_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_Email
+      data_type: string
+    - name: DimCustomerContactKey_Email_Alternate
+      data_type: string
+    - name: DimCustomerContactKey_SMS
+      data_type: string
+    - name: DimCustomerContactKey_SMS_Alternate
+      data_type: string
+    - name: Customer_ModifiedOn
+      data_type: string
+    - name: Foyer
+      data_type: string
+    - name: FoyerScore
+      data_type: double
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

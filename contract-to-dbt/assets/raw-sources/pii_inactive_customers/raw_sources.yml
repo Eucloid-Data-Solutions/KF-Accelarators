@@ -1,0 +1,38 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: pii_inactive_customers
+  database: native_gcp
+  meta:
+    source_system: PII_Inactive_Customers
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: source_file_name
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: pii_inactive_customers
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: pii_inactive_customers_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DimCustomerKey
+      data_type: string
+  - name: pii_inactive_membershipcards
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: pii_inactive_membershipcards_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DimMembershipCardKey
+      data_type: string

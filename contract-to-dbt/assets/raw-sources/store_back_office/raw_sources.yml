@@ -1,0 +1,546 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: store_back_office
+  database: native_gcp
+  meta:
+    source_system: store_back_office
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: art_info_gene_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DTEST
+      data_type: date
+    - name: CFOURMAG
+      data_type: smallint
+    - name: CORDRECAMAG
+      data_type: tinyint
+    - name: FNATCAMAG
+      data_type: string
+    - name: CRAYON
+      data_type: tinyint
+    - name: CFAMILLE
+      data_type: tinyint
+    - name: CMODULE
+      data_type: tinyint
+    - name: CCLASSEMENT
+      data_type: smallint
+    - name: CARTICLE
+      data_type: int
+    - name: CTVA
+      data_type: smallint
+    - name: CUP
+      data_type: string
+    - name: CFRE
+      data_type: string
+    - name: FMC
+      data_type: boolean
+    - name: FNATIONAL
+      data_type: string
+    - name: TGAMME
+      data_type: string
+    - name: FCONTRE
+      data_type: string
+    - name: CMARQUE
+      data_type: smallint
+    - name: CLDP
+      data_type: tinyint
+    - name: CREFMARQ
+      data_type: string
+    - name: TARTICLE
+      data_type: string
+    - name: NMOISDEB
+      data_type: tinyint
+    - name: NMOISFIN
+      data_type: tinyint
+    - name: FCPVLOC
+      data_type: string
+    - name: FCFOULOC
+      data_type: string
+    - name: FCCALOC
+      data_type: string
+    - name: CARTICLENVEAU
+      data_type: int
+    - name: CFOURNAT
+      data_type: smallint
+    - name: CORDRECANAT
+      data_type: tinyint
+    - name: CFOURLOC
+      data_type: smallint
+    - name: CORDRECALOC
+      data_type: tinyint
+    - name: FNATCALOC
+      data_type: string
+    - name: DCREATION
+      data_type: timestamp
+    - name: DMODIF
+      data_type: timestamp
+    - name: DSUPP
+      data_type: timestamp
+    - name: NDELAI
+      data_type: tinyint
+    - name: CNMODULE
+      data_type: smallint
+    - name: CNCLASSEMENT
+      data_type: smallint
+    - name: DDISPONIBILITE_DEMANDE
+      data_type: timestamp
+    - name: CRGPT_TARIF
+      data_type: smallint
+    - name: ORIGINE_RGPT_TARIF
+      data_type: tinyint
+  - name: art_tarif_applique_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CESCLAVE
+      data_type: string
+    - name: DDEB_APPLIQUE
+      data_type: timestamp
+    - name: DDEB
+      data_type: timestamp
+    - name: FNATIONAL
+      data_type: string
+    - name: CORDRE
+      data_type: int
+    - name: M_MPV
+      data_type: float
+    - name: MTM
+      data_type: float
+    - name: M_MPVPUB
+      data_type: float
+    - name: MTMPUB
+      data_type: float
+    - name: DMODIF
+      data_type: timestamp
+    - name: TMODIF
+      data_type: string
+    - name: FRELEVE_PRIX_CONCURRENT
+      data_type: string
+  - name: client_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CADRESSE
+      data_type: int
+    - name: CCLIENT
+      data_type: bigint
+    - name: CCLIENT_SYSTEME_CREATEUR
+      data_type: bigint
+    - name: CCONTRAT_SOFINCO
+      data_type: string
+    - name: CHOTESSE_TPV
+      data_type: smallint
+    - name: CIDTVA
+      data_type: string
+    - name: CMODE_CONTACT_C112
+      data_type: tinyint
+    - name: CODE_ETABLISSEMENT
+      data_type: string
+    - name: CODE_GUICHET
+      data_type: string
+    - name: CODE_INTERVENANT
+      data_type: string
+    - name: CODE_NAF
+      data_type: string
+    - name: CSYSTEME_CREATEUR_C116
+      data_type: tinyint
+    - name: CSYSTEME_MODIFICATEUR_C116
+      data_type: tinyint
+    - name: CTPV_TPV
+      data_type: smallint
+    - name: CUTILISATEUR
+      data_type: string
+    - name: DCREATION
+      data_type: timestamp
+    - name: DDERNIER_CONTACT
+      data_type: timestamp
+    - name: DFIN_CLIENT
+      data_type: timestamp
+    - name: DMAJ
+      data_type: timestamp
+    - name: DPREMIER_CONTACT
+      data_type: timestamp
+    - name: DTRANSFERT
+      data_type: timestamp
+    - name: FCARTE
+      data_type: tinyint
+    - name: FCLIENT_EN_COMPTE
+      data_type: tinyint
+    - name: FCONFIDENTIALITE
+      data_type: tinyint
+    - name: FCONTACT_CLIENT
+      data_type: tinyint
+    - name: INTITULE_COMPTE
+      data_type: string
+    - name: LADRESSE_INTERNET
+      data_type: string
+    - name: MODE_DE_PAIEMENT
+      data_type: string
+    - name: NUMCARD
+      data_type: bigint
+    - name: NUMERO_COMPTE
+      data_type: string
+    - name: NUMERO_SIRET
+      data_type: string
+    - name: TCLIENT_C003
+      data_type: tinyint
+    - name: VENDEUR_CLIENT
+      data_type: string
+  - name: client_adresse_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCLIENT
+      data_type: bigint
+    - name: CADRESSE
+      data_type: int
+    - name: CCOM
+      data_type: string
+    - name: CCOMPL_NUMERO_C113
+      data_type: tinyint
+    - name: CNUMERO
+      data_type: smallint
+    - name: CODE_HABITAT
+      data_type: string
+    - name: CPAYS
+      data_type: tinyint
+    - name: CPOSTAL
+      data_type: string
+    - name: CTYPE_COMPL_ADRESSE_C115
+      data_type: tinyint
+    - name: CTYPE_VOIE_C114
+      data_type: tinyint
+    - name: DATE_MAJ_ADR
+      data_type: timestamp
+    - name: DMAJ
+      data_type: timestamp
+    - name: DTRANSFERT
+      data_type: timestamp
+    - name: LADRESSE_1
+      data_type: string
+    - name: LADRESSE_2
+      data_type: string
+    - name: LADRESSE_3
+      data_type: string
+    - name: LADRESSE_4
+      data_type: string
+    - name: LADRESSE_COMP
+      data_type: string
+    - name: LPROVINCE
+      data_type: string
+    - name: LVOIE
+      data_type: string
+    - name: TADRESSE_C001
+      data_type: tinyint
+    - name: THABITATION_C005
+      data_type: tinyint
+    - name: TOP_JARDIN
+      data_type: string
+    - name: TVALIDITE_C011
+      data_type: tinyint
+  - name: client_carte_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCARTE
+      data_type: bigint
+    - name: CCARTE_SOFINCO
+      data_type: string
+    - name: CCLIENT
+      data_type: bigint
+    - name: CINDIVIDU
+      data_type: int
+    - name: CUTILISATEUR
+      data_type: string
+    - name: DMAJ
+      data_type: timestamp
+    - name: DOUVERTURE
+      data_type: timestamp
+    - name: DTRANSFERT
+      data_type: timestamp
+    - name: FLITIGE
+      data_type: tinyint
+    - name: TCARTE_C002
+      data_type: tinyint
+  - name: client_individu_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCLIENT
+      data_type: bigint
+    - name: CCLIENT_SOFINCO
+      data_type: string
+    - name: CCLIENT_SOFINCO_NOUVEAU
+      data_type: string
+    - name: CCLIENT_WEB
+      data_type: string
+    - name: CINDIVIDU
+      data_type: int
+    - name: CODE_CSP
+      data_type: string
+    - name: DATE_NAISSANCE
+      data_type: date
+    - name: DMAJ
+      data_type: timestamp
+    - name: DTRANSFERT
+      data_type: timestamp
+    - name: LINDIVIDU_COMP
+      data_type: string
+    - name: NOM
+      data_type: string
+    - name: NOM_JEUNE_FILLE
+      data_type: string
+    - name: PRENOM
+      data_type: string
+    - name: TQUALITE_CIVILE_C008
+      data_type: tinyint
+    - name: TSITUATION_FAMILLE_C014
+      data_type: tinyint
+    - name: TSTATUT_SOFINCO_C009
+      data_type: tinyint
+    - name: TYPOLOGIE_CLIENT
+      data_type: tinyint
+  - name: client_salarie_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DACTIVATION_CARTE
+      data_type: timestamp
+    - name: DDEBUT_CONTRAT
+      data_type: timestamp
+    - name: DEXTRACTION
+      data_type: timestamp
+    - name: DFIN_CONTRAT
+      data_type: timestamp
+    - name: DMODIF
+      data_type: timestamp
+    - name: DPEREMPTION
+      data_type: timestamp
+    - name: LNOM
+      data_type: string
+    - name: LNOM_CONJOINT
+      data_type: string
+    - name: LPRENOM
+      data_type: string
+    - name: LPRENOM_CONJOINT
+      data_type: string
+    - name: NMATRICULE
+      data_type: int
+    - name: TMODIF
+      data_type: string
+  - name: client_telephone_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CCLIENT
+      data_type: bigint
+    - name: CTEL
+      data_type: int
+    - name: DATE_MAJ_TELEPHONE
+      data_type: timestamp
+    - name: DMAJ
+      data_type: timestamp
+    - name: DTRANSFERT
+      data_type: timestamp
+    - name: NTEL
+      data_type: string
+    - name: NTEL_COMP
+      data_type: string
+    - name: TTEL_C010
+      data_type: tinyint
+    - name: TVALIDITE_C011
+      data_type: tinyint
+  - name: dtc_detail_regt_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CETAB
+      data_type: string
+    - name: CCOLLECTE
+      data_type: int
+    - name: CTICKET
+      data_type: int
+    - name: CDETAIL
+      data_type: int
+    - name: CTYPEDOSSIER
+      data_type: tinyint
+    - name: CDOSSIER
+      data_type: int
+    - name: CDECOMPOSITION_FINANCE
+      data_type: int
+    - name: CCARTE
+      data_type: bigint
+    - name: M_MODREGT
+      data_type: double
+    - name: COPTION_PAIEMENT
+      data_type: tinyint
+    - name: COPTION_PAIEMENT_CA
+      data_type: string
+    - name: LOPTION_PAIEMENT_CA
+      data_type: string
+  - name: dtc_financier_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CDECOMPOSITION_FINANCE
+      data_type: int
+    - name: CMNEMO_DECOMPOSITION_FINANCE
+      data_type: string
+    - name: LDECOMPOSITION_FINANCIERE
+      data_type: string
+    - name: FSENS_POSITIF
+      data_type: smallint
+    - name: CTYPEFINANCIER
+      data_type: smallint
+    - name: TCOLLECTE
+      data_type: int
+    - name: FINTER_CPTA_FINANCIER
+      data_type: string
+  - name: dtc_ligne_ticket_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CETAB
+      data_type: smallint
+    - name: CCOLLECTE
+      data_type: int
+    - name: CTICKET
+      data_type: int
+    - name: CLIGNE
+      data_type: smallint
+    - name: CPC
+      data_type: string
+    - name: CTYPEREMISE
+      data_type: smallint
+    - name: MQTE
+      data_type: double
+    - name: CLIGNE_TPV
+      data_type: smallint
+    - name: M_PV_NET
+      data_type: double
+    - name: M_PV_BRUT
+      data_type: double
+    - name: FPRIX_FORCE
+      data_type: boolean
+    - name: CDOCUMENT
+      data_type: smallint
+    - name: NDOCUMENT
+      data_type: int
+    - name: CRETOUR
+      data_type: smallint
+    - name: CTVA_VENTE
+      data_type: smallint
+    - name: M_MONTANT_REMISE_PERSONNEL
+      data_type: double
+    - name: CISOPAYS
+      data_type: string
+    - name: NGTDNB
+      data_type: string
+    - name: M_CAHT_HRI
+      data_type: double
+    - name: M_CATTC_HRI
+      data_type: double
+    - name: CNUM_PROMOPACK
+      data_type: smallint
+    - name: CETABCREA_PP
+      data_type: smallint
+    - name: M_MONTANT_REMIZ_IM
+      data_type: double
+  - name: dtc_total_ticket_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CETAB
+      data_type: string
+    - name: CCOLLECTE
+      data_type: int
+    - name: CTICKET
+      data_type: int
+    - name: DTICKET
+      data_type: timestamp
+    - name: CPOSTAL
+      data_type: string
+    - name: CTPV_TPV
+      data_type: smallint
+    - name: CHOTESSE_TPV
+      data_type: smallint
+    - name: CTICKET_TPV
+      data_type: int
+    - name: M_RABAIS
+      data_type: double
+    - name: M_TOTAL
+      data_type: double
+    - name: M_RENDU
+      data_type: double
+    - name: CCOM_NUM
+      data_type: string
+    - name: CPAYS_CLIENT
+      data_type: string
+    - name: NMATRICULE
+      data_type: int
+    - name: CCLIENT_SYSTEME_CREATEUR
+      data_type: bigint
+    - name: CSYSTEME_CREATEUR
+      data_type: smallint
+    - name: NUMCARD
+      data_type: bigint
+    - name: M_ECART_NON_RENDU
+      data_type: double
+    - name: CDECOMPOSITION_FINANCE
+      data_type: int
+  - name: jdv_code_retour_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CRETOUR
+      data_type: smallint
+    - name: CLANGUE
+      data_type: string
+    - name: LRETOUR
+      data_type: string
+  - name: tauxtva_pays_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CTVA
+      data_type: smallint
+    - name: CPAYS_INTERNE
+      data_type: smallint
+    - name: DDEBUT
+      data_type: date
+    - name: DFIN
+      data_type: date
+    - name: PTVAPOURCENT
+      data_type: float
+    - name: PTVADECIMAL
+      data_type: float
+    - name: CMAJ
+      data_type: string
+    - name: DMAJ
+      data_type: date
+    - name: CRESPONSABLE
+      data_type: string
+  - name: vte_liste_type_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLISTE_TYPE
+      data_type: int
+    - name: CLANGUE_INTERNE
+      data_type: int
+    - name: CVALEUR_DU_TYPE
+      data_type: int
+    - name: LVALEUR_DU_TYPE
+      data_type: string
+    - name: CVALEUR_DU_TYPE_SOFINCO
+      data_type: int
+    - name: DMAJ
+      data_type: timestamp
+    - name: LVALEUR_DU_TYPE_COURT
+      data_type: int

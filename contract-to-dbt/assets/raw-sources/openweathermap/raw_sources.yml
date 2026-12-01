@@ -1,0 +1,47 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: openweathermap
+  database: native_gcp
+  meta:
+    source_system: OpenWeatherMap
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: forecast_weather
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: current_weather
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: daily_weather
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: historical_weather
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

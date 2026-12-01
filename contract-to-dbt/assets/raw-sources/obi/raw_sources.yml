@@ -1,0 +1,684 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: obi
+  database: native_gcp
+  meta:
+    source_system: OBI
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: d_currency
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: boolean
+    - name: DELETED_FLG
+      data_type: boolean
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: CURRENCY_NAME
+      data_type: string
+    - name: EXCHANGE_RATE
+      data_type: double
+  - name: d_hold_state
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: string
+    - name: DELETED_FLG
+      data_type: string
+    - name: CODE
+      data_type: string
+    - name: NAME
+      data_type: string
+  - name: d_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: boolean
+    - name: DELETED_FLG
+      data_type: boolean
+    - name: ORDER_ID
+      data_type: string
+  - name: d_order_type
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: boolean
+    - name: DELETED_FLG
+      data_type: boolean
+    - name: ORDER_TYPE_CODE
+      data_type: string
+    - name: ORDER_TYPE_DESC
+      data_type: string
+  - name: d_return_reason
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: string
+    - name: DELETED_FLG
+      data_type: string
+    - name: RETURN_REASON_CODE
+      data_type: string
+    - name: RETURN_REASON_NAME
+      data_type: string
+  - name: d_ship_method
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: string
+    - name: DELETED_FLG
+      data_type: string
+    - name: SHIP_METHOD_CODE
+      data_type: string
+    - name: SHIP_METHOD_DESC
+      data_type: string
+  - name: d_time
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: boolean
+    - name: DELETED_FLG
+      data_type: boolean
+    - name: ETL_LOOKUP
+      data_type: string
+    - name: HH_MM_SS
+      data_type: string
+    - name: HH_24_NUM
+      data_type: string
+    - name: HH_12_NUM
+      data_type: string
+    - name: MM_NUM
+      data_type: string
+    - name: SS_NUM
+      data_type: string
+    - name: HH_24
+      data_type: string
+    - name: MM_24
+      data_type: string
+    - name: SS_24
+      data_type: string
+    - name: HH_MM_24
+      data_type: string
+    - name: HH_MM_SS_24
+      data_type: string
+    - name: HH_MM_12
+      data_type: string
+    - name: HH_MM_SS_12
+      data_type: string
+    - name: AM_PM
+      data_type: string
+    - name: BAND_MIN_15
+      data_type: string
+    - name: BAND_MIN_30
+      data_type: string
+    - name: BAND_HR_1
+      data_type: string
+    - name: BAND_HR_2
+      data_type: string
+    - name: BAND_HR_3
+      data_type: string
+    - name: BAND_HR_4
+      data_type: string
+    - name: BAND_HR_6
+      data_type: string
+    - name: BAND_HR_8
+      data_type: string
+    - name: BAND_HR_12
+      data_type: string
+    - name: PERIOD
+      data_type: string
+  - name: f_sales_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: string
+    - name: RUD
+      data_type: string
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: boolean
+    - name: DELETED_FLG
+      data_type: boolean
+    - name: D_ORDER_ROW_WID
+      data_type: string
+    - name: D_EMPLOYEE_ROW_WID
+      data_type: string
+    - name: D_LOCATION_ROW_WID
+      data_type: string
+    - name: D_FASCIA_ROW_WID
+      data_type: string
+    - name: D_BRAND_ROW_WID
+      data_type: string
+    - name: D_ACCOUNT_ROW_WID
+      data_type: string
+    - name: D_ORDER_TYPE_ROW_WID
+      data_type: string
+    - name: COMPLETE_DT_WID
+      data_type: string
+    - name: SUBMIT_DT_WID
+      data_type: string
+    - name: CREATE_DT_WID
+      data_type: string
+    - name: COMPLETE_TM_WID
+      data_type: string
+    - name: SUBMIT_TM_WID
+      data_type: string
+    - name: CREATE_TM_WID
+      data_type: string
+    - name: D_CONTACT_METHOD_ROW_WID
+      data_type: string
+    - name: D_ORIG_ORDER_ROW_WID
+      data_type: string
+    - name: D_SHIPPING_COUNTRY_ROW_WID
+      data_type: string
+  - name: f_sales_line
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: boolean
+    - name: DELETED_FLG
+      data_type: boolean
+    - name: D_ORDER_ROW_WID
+      data_type: string
+    - name: D_SHIP_METHOD_ROW_WID
+      data_type: string
+    - name: D_LOCATION_ROW_WID
+      data_type: string
+    - name: D_PRODUCT_ROW_WID
+      data_type: string
+    - name: ACTUAL_SHIP_DT_WID
+      data_type: string
+    - name: ACTUAL_SHIP_TM_WID
+      data_type: string
+    - name: LN_SEQ_NUM
+      data_type: string
+    - name: LN_QUANTITY
+      data_type: string
+    - name: PRICE_POINT_QTY
+      data_type: string
+    - name: VAT_VALUE
+      data_type: string
+    - name: SALES_VALUE_GROSS
+      data_type: string
+    - name: DISC_VALUE_ORDER
+      data_type: string
+    - name: DISC_VALUE_LINE
+      data_type: string
+    - name: DISC_VALUE_GROSS
+      data_type: string
+    - name: SALES_VALUE_NET_INC_VAT
+      data_type: string
+    - name: SALES_VALUE_NET_EX_VAT
+      data_type: string
+    - name: COST_OF_SALES
+      data_type: string
+    - name: MARGIN_VALUE
+      data_type: string
+    - name: SHIPPING_CHARGE_FLG
+      data_type: boolean
+    - name: D_RETURN_REASON_ROW_WID
+      data_type: string
+    - name: D_RETURN_DISPOSITION_ROW_WID
+      data_type: string
+    - name: CURR_COST_PRICE
+      data_type: string
+    - name: D_CURRENCY_ROW_WID
+      data_type: string
+    - name: EXCHANGE_RATE
+      data_type: string
+    - name: SOURCE_LOC_MATURITY
+      data_type: string
+    - name: FULFIL_LOC_MATURITY
+      data_type: string
+  - name: f_stock
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: RID
+      data_type: date
+    - name: RUD
+      data_type: date
+    - name: LOAD_SERIAL_NO
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: CURRENT_FLG
+      data_type: string
+    - name: DELETED_FLG
+      data_type: string
+    - name: D_LOCATION_ROW_WID
+      data_type: string
+    - name: STOCK_CLOSE_DT_WID
+      data_type: string
+    - name: D_HOLD_STATE_ROW_WID
+      data_type: string
+    - name: D_PRODUCT_ROW_WID
+      data_type: string
+    - name: STOCK_QTY
+      data_type: string
+    - name: STOCK_VALUE
+      data_type: string
+    - name: D_CURRENCY_ROW_WID
+      data_type: string
+    - name: EXCHANGE_RATE
+      data_type: string
+    - name: D_TRAILER_ROW_WID
+      data_type: string
+    - name: D_PHYSICAL_LOCATION_ROW_WID
+      data_type: string
+  - name: v_brand_scd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: BRAND_NAME
+      data_type: string
+    - name: BRAND_CODE
+      data_type: string
+    - name: BRAND_CURRENT_FLG
+      data_type: boolean
+    - name: BRAND_DELETED_FLG
+      data_type: boolean
+    - name: TRADING_DIVISION
+      data_type: string
+    - name: TRADING_DIVN_CURRENT_FLG
+      data_type: boolean
+    - name: TRADING_DIVN_DELETED_FLG
+      data_type: boolean
+    - name: COMPANY
+      data_type: string
+    - name: COMPANY_CURRENT_FLG
+      data_type: boolean
+    - name: COMPANY_DELETED_FLG
+      data_type: boolean
+  - name: v_location_scd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ROW_WID
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: NAME
+      data_type: string
+    - name: CLOSE_DT
+      data_type: date
+    - name: REFIT_DT
+      data_type: date
+    - name: OPEN_DT
+      data_type: date
+    - name: CANNIBALISED_FLG
+      data_type: boolean
+    - name: LOC_SIZE
+      data_type: string
+    - name: ADDR_LN1
+      data_type: string
+    - name: ADDR_LN2
+      data_type: string
+    - name: ADDR_LN3
+      data_type: string
+    - name: POSTCODE
+      data_type: string
+    - name: TOWN
+      data_type: string
+    - name: COUNTY
+      data_type: string
+    - name: CODE
+      data_type: string
+    - name: LOCATION_CURRENT_FLG
+      data_type: boolean
+    - name: LOCATION_DELETED_FLG
+      data_type: boolean
+    - name: AREA_CODE
+      data_type: string
+    - name: AREA_MGR
+      data_type: string
+    - name: AREA_CURRENT_FLG
+      data_type: boolean
+    - name: AREA_DELETED_FLG
+      data_type: boolean
+    - name: CHANNEL_NAME
+      data_type: string
+    - name: CHANNEL_CODE
+      data_type: string
+    - name: CHANNEL_CURRENT_FLG
+      data_type: boolean
+    - name: CHANNEL_DELETED_FLG
+      data_type: boolean
+    - name: REGION_NAME
+      data_type: string
+    - name: REGION_CURRENT_FLG
+      data_type: boolean
+    - name: REGION_DELETED_FLG
+      data_type: boolean
+    - name: COUNTRY
+      data_type: string
+    - name: COUNTRY_CURRENT_FLG
+      data_type: boolean
+    - name: COUNTRY_DELETED_FLG
+      data_type: boolean
+    - name: COMPANY
+      data_type: string
+    - name: COMPANY_CURRENT_FLG
+      data_type: boolean
+    - name: COMPANY_DELETED_FLG
+      data_type: boolean
+    - name: LFL_START_DATE
+      data_type: date
+    - name: LFL_END_DATE
+      data_type: date
+    - name: GOV_REGION
+      data_type: string
+    - name: TOOLSTATION_PROXIMITY
+      data_type: string
+    - name: TOOLSTATION_DISTANCE
+      data_type: string
+    - name: TOOLSTATION_DATE_APPLICABLE
+      data_type: date
+    - name: CACI_CLASS
+      data_type: string
+    - name: LONDON_LOCATION
+      data_type: string
+    - name: TRADE_PLUS_COUNTER
+      data_type: string
+    - name: ADDITIONAL_SERVICES
+      data_type: string
+    - name: LFLB_START_DATE
+      data_type: date
+    - name: LFLB_END_DATE
+      data_type: date
+    - name: LFLB_52W_START_DATE
+      data_type: date
+    - name: LFLB_52W_END_DATE
+      data_type: date
+    - name: TC_MATURITY
+      data_type: string
+  - name: v_product_scd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY
+      data_type: string
+    - name: COMPANY_CURRENT_FLG
+      data_type: boolean
+    - name: COMPANY_DELETED_FLG
+      data_type: boolean
+    - name: PROD_DIRECTORATE
+      data_type: string
+    - name: PROD_DIR_CURRENT_FLG
+      data_type: boolean
+    - name: PROD_DIR_DELETED_FLG
+      data_type: boolean
+    - name: PROD_CATEGORY
+      data_type: string
+    - name: PROD_CAT_CURRENT_FLG
+      data_type: boolean
+    - name: PROD_CAT_DELETED_FLG
+      data_type: boolean
+    - name: PROD_GROUP
+      data_type: string
+    - name: PROD_GROUP_CURRENT_FLG
+      data_type: boolean
+    - name: PROD_GROUP_DELETED_FLG
+      data_type: boolean
+    - name: PROD_SUBGROUP
+      data_type: string
+    - name: PROD_SUBGRP_CURRENT_FLG
+      data_type: boolean
+    - name: PROD_SUBGRP_DELETED_FLG
+      data_type: boolean
+    - name: PROD_CODE
+      data_type: string
+    - name: PROD_DESC
+      data_type: string
+    - name: PROD_CREATED_DT
+      data_type: date
+    - name: KAL_IMPORTED_FLG
+      data_type: boolean
+    - name: VAT_RATE
+      data_type: string
+    - name: DROP_SHIP_FLG
+      data_type: boolean
+    - name: AEROSOL_FLG
+      data_type: boolean
+    - name: SKU_TOTAL_WEIGHT_GRAMS
+      data_type: string
+    - name: UN_NUMBER_1
+      data_type: string
+    - name: UN_NUMBER_2
+      data_type: string
+    - name: UN_NUMBER_3
+      data_type: string
+    - name: BARCODE
+      data_type: string
+    - name: CURRENT_COST_PRICE
+      data_type: string
+    - name: DIM_1_MM
+      data_type: string
+    - name: DIM_2_MM
+      data_type: string
+    - name: DIM_3_MM
+      data_type: string
+    - name: LEAD_TIME_DAYS
+      data_type: string
+    - name: SELLING_DESC
+      data_type: string
+    - name: SUPPLIER_PROD_CODE
+      data_type: string
+    - name: ROW_WID
+      data_type: string
+    - name: GROUP_ROW_WID
+      data_type: string
+    - name: PRODUCT_CURRENT_FLG
+      data_type: boolean
+    - name: PRODUCT_DELETED_FLG
+      data_type: boolean
+    - name: ABCPOLICY
+      data_type: string
+    - name: TCONLY
+      data_type: string
+    - name: WEEECLASSIFICATION
+      data_type: string
+    - name: SCREWFIXBATTERYPRODUCER
+      data_type: boolean
+    - name: CONTAINSBATTERY
+      data_type: boolean
+    - name: BATTERYWEIGHT
+      data_type: string
+    - name: BATTERYTYPE
+      data_type: string
+    - name: CONTAINSTIMBER
+      data_type: boolean
+    - name: TIMBERCERTIFICATEPROVIDED
+      data_type: boolean
+    - name: TIMBERTYPE
+      data_type: string
+    - name: TIMBERSOURCE
+      data_type: string
+    - name: TIMBERSCHEME
+      data_type: string
+    - name: TIMBERVOLUME
+      data_type: string
+    - name: ACTIVEPESTICIDEINGREDIENTS
+      data_type: string
+    - name: CHIPHAZARD
+      data_type: string
+    - name: STOCKEDINTC
+      data_type: boolean
+    - name: PACKSIZE
+      data_type: string
+    - name: ISSCREWFIXWEEEPRODUCER
+      data_type: string
+    - name: OPERATINGCOMPANY
+      data_type: string
+    - name: SIMILARPRODUCTNUMBER
+      data_type: string
+    - name: WATERSOLUBLE
+      data_type: string
+    - name: SECONDARYBARCODE
+      data_type: string
+    - name: BRANDNAME
+      data_type: string
+    - name: CARRIER_TYPE
+      data_type: string
+    - name: FULFILLMENT_METHOD
+      data_type: string
+    - name: OP_CO
+      data_type: string
+    - name: BRICK_CODE
+      data_type: string
+    - name: KF_SUBSUB_CATEGORY
+      data_type: string
+    - name: KF_SUB_CATEGORY
+      data_type: string
+    - name: KF_CATEGORY
+      data_type: string
+    - name: BIN1
+      data_type: string
+    - name: BIN2
+      data_type: string
+    - name: BIN3
+      data_type: string
+    - name: BIN4
+      data_type: string
+    - name: KFBIN1
+      data_type: string
+    - name: KFBIN2
+      data_type: string
+    - name: CAT_DIRECTION
+      data_type: string
+    - name: BRICK_NAME
+      data_type: string
+    - name: PROJECT_CODE
+      data_type: string
+    - name: PROJECT_NAME
+      data_type: string
+    - name: LAUNCH_DATE
+      data_type: date
+    - name: ISOEB
+      data_type: string
+    - name: DUTYRATE
+      data_type: string
+    - name: EUCOMMODITYCODE
+      data_type: string
+    - name: UKCOMMODITYCODE
+      data_type: string
+    - name: INTRASTATNUMBER
+      data_type: string
+    - name: KSOIMPORTTYPE
+      data_type: string
+    - name: PORTOFLOADING
+      data_type: string
+    - name: PURCHASECURRENCY
+      data_type: string
+    - name: KALIMPORT
+      data_type: boolean
+    - name: COUNTRYOFORIGIN
+      data_type: string
+    - name: SUPPLIER_CODE
+      data_type: string
+    - name: SUPPLIER_NAME
+      data_type: string

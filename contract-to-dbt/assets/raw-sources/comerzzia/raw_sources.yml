@@ -1,0 +1,416 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: comerzzia
+  database: native_gcp
+  meta:
+    source_system: Comerzzia
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: d_clie_albaranes_cab
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_clie_albaran
+      data_type: bigint
+    - name: codemp
+      data_type: string
+    - name: periodo
+      data_type: int
+    - name: codserie
+      data_type: string
+    - name: numalb
+      data_type: bigint
+    - name: fecha
+      data_type: date
+    - name: hora
+      data_type: string
+    - name: fecha_suministro
+      data_type: date
+    - name: codalm
+      data_type: string
+    - name: codcaja
+      data_type: string
+    - name: uid_diario_caja
+      data_type: string
+    - name: codaplicacion
+      data_type: string
+    - name: codconalm
+      data_type: string
+    - name: codcli
+      data_type: string
+    - name: codtar
+      data_type: string
+    - name: id_tipo_porte
+      data_type: bigint
+    - name: persona_contacto
+      data_type: string
+    - name: referencia_cliente
+      data_type: string
+    - name: id_grupo_impuestos
+      data_type: int
+    - name: id_trat_impuestos
+      data_type: bigint
+    - name: base
+      data_type: double
+    - name: impuestos
+      data_type: double
+    - name: total
+      data_type: double
+    - name: observaciones
+      data_type: string
+    - name: usuario
+      data_type: string
+    - name: id_factura_rep
+      data_type: bigint
+    - name: id_factura_sop
+      data_type: bigint
+    - name: tarjeta_fidelizacion
+      data_type: string
+    - name: tracking_porte
+      data_type: string
+    - name: uid_ticket
+      data_type: string
+    - name: id_tipo_documento
+      data_type: bigint
+    - name: cod_albaran
+      data_type: string
+    - name: cod_albaran_origen
+      data_type: string
+    - name: id_tipo_documento_origen
+      data_type: bigint
+    - name: serie_albaran
+      data_type: string
+    - name: coddivisa
+      data_type: string
+    - name: descli
+      data_type: string
+    - name: domicilio
+      data_type: string
+    - name: poblacion
+      data_type: string
+    - name: provincia
+      data_type: string
+    - name: localidad
+      data_type: string
+    - name: cp
+      data_type: string
+    - name: codpais
+      data_type: string
+    - name: codtipoiden
+      data_type: string
+    - name: cif
+      data_type: string
+    - name: codcli_factura
+      data_type: string
+    - name: deposito
+      data_type: string
+    - name: codtrans
+      data_type: string
+    - name: id_accion_estados_log
+      data_type: bigint
+    - name: id_estado_log
+      data_type: bigint
+    - name: uid_expedicion
+      data_type: string
+    - name: codalm_destino
+      data_type: string
+    - name: precios_con_impuestos
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: d_clie_albaranes_det
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_clie_albaran
+      data_type: bigint
+    - name: linea
+      data_type: int
+    - name: fecha
+      data_type: date
+    - name: codart
+      data_type: string
+    - name: desglose1
+      data_type: string
+    - name: desglose2
+      data_type: string
+    - name: desart
+      data_type: string
+    - name: descripcion_ampliada
+      data_type: string
+    - name: unidad_medida
+      data_type: string
+    - name: cantidad_medida
+      data_type: double
+    - name: cantidad
+      data_type: double
+    - name: precio
+      data_type: double
+    - name: precio_total
+      data_type: double
+    - name: descuento
+      data_type: double
+    - name: importe
+      data_type: double
+    - name: importe_total
+      data_type: double
+    - name: codimp
+      data_type: string
+    - name: precio_costo
+      data_type: double
+    - name: id_clie_pedido
+      data_type: bigint
+    - name: pedido_linea
+      data_type: int
+    - name: tipo_linea
+      data_type: string
+    - name: id_promocion
+      data_type: bigint
+    - name: cajero_auxiliar
+      data_type: string
+    - name: id_clie_albaran_enl
+      data_type: bigint
+    - name: linea_enl
+      data_type: int
+    - name: operacion_almacen
+      data_type: int
+    - name: BannerCode
+      data_type: string
+  - name: d_clie_albaranes_pag
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_clie_albaran
+      data_type: bigint
+    - name: linea
+      data_type: int
+    - name: id_medpag_ven
+      data_type: bigint
+    - name: importe
+      data_type: double
+    - name: numero_operacion
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: d_medios_pago_ven
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_medpag_ven
+      data_type: bigint
+    - name: codmedpag
+      data_type: string
+    - name: desmedpag_ven
+      data_type: string
+    - name: numero_vencimientos
+      data_type: int
+    - name: dias_cadencia
+      data_type: int
+    - name: dias_entre_vencimientos
+      data_type: int
+    - name: dias_naturales
+      data_type: string
+    - name: activo
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: d_promociones_cab
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_promocion
+      data_type: bigint
+    - name: codtar
+      data_type: string
+    - name: descripcion
+      data_type: string
+    - name: fecha_inicio
+      data_type: date
+    - name: fecha_fin
+      data_type: date
+    - name: solo_fidelizacion
+      data_type: string
+    - name: id_tipo_promocion
+      data_type: bigint
+    - name: version_tarifa
+      data_type: bigint
+    - name: tipo_dto
+      data_type: bigint
+    - name: datos_promocion
+      data_type: string
+    - name: cod_colectivo
+      data_type: string
+    - name: exclusiva
+      data_type: string
+    - name: cod_cupon
+      data_type: string
+    - name: aplica_a_tarifas
+      data_type: string
+    - name: codtar_precios
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: d_tickets
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: uid_ticket
+      data_type: string
+    - name: codalm
+      data_type: string
+    - name: id_ticket
+      data_type: bigint
+    - name: fecha
+      data_type: timestamp
+    - name: procesado
+      data_type: string
+    - name: fecha_proceso
+      data_type: timestamp
+    - name: mensaje_proceso
+      data_type: string
+    - name: codcaja
+      data_type: string
+    - name: id_tipo_documento
+      data_type: bigint
+    - name: cod_ticket
+      data_type: string
+    - name: firma
+      data_type: string
+    - name: serie_ticket
+      data_type: string
+    - name: id_accion_estados
+      data_type: bigint
+    - name: id_estado
+      data_type: int
+    - name: locator_id
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: d_tipos_documentos
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_tipo_documento
+      data_type: bigint
+    - name: destipodocumento
+      data_type: string
+    - name: id_contador
+      data_type: string
+    - name: codtipodocumento
+      data_type: string
+    - name: codpais
+      data_type: string
+    - name: clase_procesamiento
+      data_type: string
+    - name: codaplicacion
+      data_type: string
+    - name: codconalm
+      data_type: string
+    - name: ambito_aplicacion
+      data_type: string
+    - name: proceso
+      data_type: string
+    - name: clase_procesamiento_remoto
+      data_type: string
+    - name: id_accion_estados
+      data_type: bigint
+    - name: id_estado_alta
+      data_type: int
+    - name: devolucion
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: x_auditorias
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: UID_INSTANCIA
+      data_type: string
+    - name: UID_ACTIVIDAD
+      data_type: string
+    - name: UID_TICKET_AUDITORIA
+      data_type: string
+    - name: ID_TICKET_AUDITORIA
+      data_type: bigint
+    - name: CODALM
+      data_type: string
+    - name: FECHA
+      data_type: timestamp
+    - name: TIPO_EVENTO
+      data_type: string
+    - name: DESCRIPCION_EVENTO
+      data_type: string
+    - name: ID_USUARIO
+      data_type: bigint
+    - name: DES_USUARIO
+      data_type: string
+    - name: PROCEDE
+      data_type: string
+    - name: ID_USUARIO_SUPERVISOR
+      data_type: bigint
+    - name: DES_USUARIO_SUPERVISOR
+      data_type: string
+    - name: UID_TICKET_VENTA
+      data_type: string
+    - name: ID_TICKET_VENTA
+      data_type: bigint
+    - name: CODART
+      data_type: string
+    - name: DESART
+      data_type: string
+    - name: CANART
+      data_type: double
+    - name: PRECIO_ORIGINAL
+      data_type: double
+    - name: PRECIO_APLICADO
+      data_type: double
+    - name: BannerCode
+      data_type: string
+  - name: x_clie_albaranes_det
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: id_clie_albaran
+      data_type: bigint
+    - name: linea
+      data_type: int
+    - name: codigo
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: x_motivos
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: uid_actividad
+      data_type: string
+    - name: codigo
+      data_type: string
+    - name: codigo_tipo
+      data_type: string
+    - name: descripcion
+      data_type: string
+    - name: comentario
+      data_type: string
+    - name: BannerCode
+      data_type: string

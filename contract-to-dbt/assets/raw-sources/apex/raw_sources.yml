@@ -1,0 +1,1748 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: apex
+  database: native_gcp
+  meta:
+    source_system: APEX
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: t_code_dtl
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: REF_MASTER_CODE
+      data_type: string
+    - name: REF_CODE
+      data_type: string
+    - name: REF_DESC
+      data_type: string
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: timestamp
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: timestamp
+    - name: REF_1
+      data_type: string
+    - name: REF_2
+      data_type: string
+    - name: REF_3
+      data_type: string
+    - name: PSC_CODE
+      data_type: string
+    - name: IS_PROCESSED_BY_QMT
+      data_type: string
+    - name: REF_CODE_ISO
+      data_type: string
+  - name: t_company
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: SHORT_NAME
+      data_type: string
+    - name: LONG_NAME
+      data_type: string
+    - name: REG_OFFICE_NAME
+      data_type: string
+    - name: SAP_COMPANY_CODE
+      data_type: string
+    - name: SAPEDT_DATA_SOURCE
+      data_type: date
+  - name: t_cost_load_port_charges
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: LINE_NO
+      data_type: string
+    - name: LOADING_COUNTRY
+      data_type: string
+    - name: LOADING_PORT
+      data_type: string
+    - name: DISCHARGE_COUNTRY
+      data_type: string
+    - name: DISCHARGE_PORT
+      data_type: string
+    - name: CCY_CODE
+      data_type: string
+    - name: AMT_CBM
+      data_type: string
+    - name: AMT_20D
+      data_type: string
+    - name: AMT_40D
+      data_type: string
+    - name: AMT_40H
+      data_type: string
+    - name: AMT_45H
+      data_type: string
+    - name: AMT_20DPW
+      data_type: string
+    - name: AMT_40DPW
+      data_type: string
+    - name: AMT_40HPW
+      data_type: string
+    - name: AMT_45HPW
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_DATE
+      data_type: date
+    - name: SHIPMENT_PORT
+      data_type: string
+  - name: t_fact_hdr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: FACT_CODE
+      data_type: string
+    - name: FACT_NAME
+      data_type: string
+    - name: FACT_SHORT_NAME
+      data_type: string
+    - name: FACT_TYPE
+      data_type: string
+    - name: INPUT_DATE
+      data_type: date
+    - name: STATUS
+      data_type: string
+    - name: AIM_PURPOSE
+      data_type: string
+    - name: OWNERSHIP
+      data_type: string
+    - name: MANAGEMENT
+      data_type: string
+    - name: SAMPLE_SALE
+      data_type: string
+    - name: ADDRESS_1
+      data_type: string
+    - name: ADDRESS_2
+      data_type: string
+    - name: ADDRESS_3
+      data_type: string
+    - name: COUNTRY
+      data_type: string
+    - name: TEL_NO_1
+      data_type: string
+    - name: TEL_NO_2
+      data_type: string
+    - name: TEL_NO_3
+      data_type: string
+    - name: FAX_NO_1
+      data_type: string
+    - name: FAX_NO_2
+      data_type: string
+    - name: EMAIL
+      data_type: string
+    - name: WEB_SITE
+      data_type: string
+    - name: COMMUNICATION_METHOD
+      data_type: string
+    - name: CONTACT_PROCEDURE
+      data_type: string
+    - name: POSITION
+      data_type: string
+    - name: BACKGROUND
+      data_type: string
+    - name: REMARKS
+      data_type: string
+    - name: ACCOUNT_CODE
+      data_type: string
+    - name: POST_CODE
+      data_type: string
+    - name: ADDRESS_TYPE
+      data_type: string
+    - name: BR_NO
+      data_type: string
+    - name: BASE_CCY
+      data_type: string
+    - name: POL
+      data_type: string
+    - name: TRADE_TERM
+      data_type: string
+    - name: SHIP_BY
+      data_type: string
+    - name: COUNTRY_OF_ORIGIN
+      data_type: string
+    - name: FOB_COUNTRY
+      data_type: string
+    - name: LEAD_TIME
+      data_type: string
+    - name: OTHER_REMARKS
+      data_type: string
+    - name: PAY_TERM
+      data_type: date
+    - name: HKB_FACT_CODE
+      data_type: date
+    - name: SCB_FACT_CODE
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_DATE
+      data_type: date
+    - name: LOCAL_FACT_NAME
+      data_type: string
+    - name: LOCAL_ADDRESS_1
+      data_type: string
+    - name: LOCAL_ADDRESS_2
+      data_type: string
+    - name: LOCAL_ADDRESS_3
+      data_type: string
+    - name: FOB_PORT
+      data_type: string
+    - name: LOCAL_NAME
+      data_type: string
+    - name: CITY
+      data_type: string
+    - name: GRADE
+      data_type: date
+    - name: EXPIRY_DATE
+      data_type: string
+    - name: ENV_GRADE
+      data_type: string
+    - name: QA_GRADE
+      data_type: string
+    - name: QA_AUDITOR
+      data_type: string
+    - name: QA_ASSESSED_DATE
+      data_type: date
+    - name: QA_NEXT_ASSESS_DATE
+      data_type: date
+    - name: CONDITIONAL
+      data_type: string
+    - name: ADDRESS_4
+      data_type: string
+    - name: ASSESS_STATUS
+      data_type: string
+    - name: LST_ORDER_DATE
+      data_type: date
+    - name: REG_OFFICE
+      data_type: string
+    - name: ROHS_GRADE
+      data_type: string
+    - name: NO_OF_WORKERS
+      data_type: string
+    - name: FA_JOB_NO
+      data_type: string
+    - name: OSO_GROUP
+      data_type: string
+    - name: OLD_COMPANY_CODE
+      data_type: string
+    - name: INSP_GRADE
+      data_type: string
+    - name: EXPORT_DATA_FEED
+      data_type: string
+    - name: EXPORT_DATE
+      data_type: date
+    - name: DATA_FEED_BATCH_NO
+      data_type: string
+  - name: t_item_hdr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ITEM_CODE
+      data_type: string
+    - name: REGIONAL_OFFICE
+      data_type: string
+    - name: DIVISION
+      data_type: string
+    - name: ITEM_STATUS
+      data_type: string
+    - name: OPCO_CODE
+      data_type: string
+    - name: BAR_CODE
+      data_type: string
+    - name: SHORT_DESC
+      data_type: string
+    - name: FULL_DESC
+      data_type: string
+    - name: INNER_BAR_CODE
+      data_type: string
+    - name: OUTER_BAR_CODE
+      data_type: string
+    - name: PACKING_METHOD
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: ITEM_CAT
+      data_type: string
+    - name: ITEM_SUB_CAT
+      data_type: string
+    - name: MEASURE_UNIT
+      data_type: string
+    - name: COUNTRY_ORIGIN
+      data_type: string
+    - name: REMARKS
+      data_type: string
+    - name: SAMPLE_INFO
+      data_type: string
+    - name: RECEIVE_DATE
+      data_type: date
+    - name: REVISION_DATE
+      data_type: date
+    - name: REVISED_BY
+      data_type: string
+    - name: WPALLETIZATION_20
+      data_type: string
+    - name: WPALLETIZATION_40
+      data_type: string
+    - name: WPALLETIZATION_40HC
+      data_type: string
+    - name: WPALLETIZATION_45
+      data_type: string
+    - name: NPETIZATION_20
+      data_type: string
+    - name: NPETIZATION_40
+      data_type: string
+    - name: NPETIZATION_40HC
+      data_type: string
+    - name: NPETIZATION_45
+      data_type: string
+    - name: PAPER
+      data_type: string
+    - name: PLASTICE
+      data_type: string
+    - name: GLASS
+      data_type: string
+    - name: ALUMINIUM
+      data_type: string
+    - name: STEEL
+      data_type: string
+    - name: WOOD
+      data_type: string
+    - name: PAPER_PER_ITEM_PKG
+      data_type: string
+    - name: PLASTICE_PER_ITEM_PKG
+      data_type: string
+    - name: GLASS_PER_ITEM_PKG
+      data_type: string
+    - name: ALUMINIUM_PER_ITEM_PKG
+      data_type: string
+    - name: STEEL_PER_ITEM_PKG
+      data_type: string
+    - name: WOOD_PER_ITEM_PKG
+      data_type: string
+    - name: OTHER_MATERIAL
+      data_type: string
+    - name: OTHER_MATERIAL_PRIM_PKG
+      data_type: string
+    - name: OTHER_MATERIAL_PER_ITEM_PKG
+      data_type: string
+    - name: FOC_SPARE_PT
+      data_type: string
+    - name: PPL_DATE
+      data_type: date
+    - name: SM_DATE
+      data_type: date
+    - name: OPCO_ITEM_CODE
+      data_type: string
+    - name: OPCO_ITEM_CAT
+      data_type: string
+    - name: OPCO_CCY_CODE
+      data_type: string
+    - name: OPCO_QA_TECHNOLOGIST
+      data_type: string
+    - name: OPCO_INS_AGENT
+      data_type: string
+    - name: OPCO_REMARKS
+      data_type: string
+    - name: OPCO_ITEM_BARCODE
+      data_type: string
+    - name: OPCO_PACKING_METHOD
+      data_type: string
+    - name: VENDOR_CODE
+      data_type: string
+    - name: FACTORY_CODE
+      data_type: string
+    - name: VENDOR_ITEM_CODE
+      data_type: string
+    - name: VENDOR_CCY_CODE
+      data_type: string
+    - name: VENDOR_UNIT_PRICE
+      data_type: string
+    - name: VENDOR_MOQ
+      data_type: string
+    - name: VENDOR_REMARKS
+      data_type: string
+    - name: INNER_CARTON_BARCODE
+      data_type: string
+    - name: INNER_CARTON_QTY
+      data_type: string
+    - name: INNER_CARTON_QTY_UNIT
+      data_type: string
+    - name: INNER_CARTON_GROSS_WEIGHT
+      data_type: string
+    - name: INNER_CARTON_GROSS_WEIGHT_UNIT
+      data_type: string
+    - name: INNER_CARTON_NET_WEIGHT
+      data_type: string
+    - name: INNER_CARTON_NET_WEIGHT_UNIT
+      data_type: string
+    - name: INNER_CARTON_LENGTH
+      data_type: string
+    - name: INNER_CARTON_WIDTH
+      data_type: string
+    - name: INNER_CARTON_HEIGHT
+      data_type: string
+    - name: INNER_CARTON_UOM
+      data_type: string
+    - name: INNER_CARTON_VOLUME_IN_CBM
+      data_type: string
+    - name: INNER_CARTON_VOLUME_IN_CUFT
+      data_type: string
+    - name: INNER_CARTON_UNIT_PER_CARTON
+      data_type: string
+    - name: OUTER_CARTON_BARCODE
+      data_type: string
+    - name: OUTER_CARTON_QTY
+      data_type: string
+    - name: OUTER_CARTON_QTY_UNIT
+      data_type: string
+    - name: OUTER_CARTON_GROSS_WEIGHT
+      data_type: string
+    - name: OUTER_CARTON_GROSS_WEIGHT_UNIT
+      data_type: string
+    - name: OUTER_CARTON_NET_WEIGHT
+      data_type: string
+    - name: OUTER_CARTON_NET_WEIGHT_UNIT
+      data_type: string
+    - name: OUTER_CARTON_LENGTH
+      data_type: string
+    - name: OUTER_CARTON_WIDTH
+      data_type: string
+    - name: OUTER_CARTON_HEIGHT
+      data_type: string
+    - name: OUTER_CARTON_UOM
+      data_type: string
+    - name: OUTER_CARTON_VOLUME_IN_CBM
+      data_type: string
+    - name: OUTER_CARTON_VOLUME_IN_CUFT
+      data_type: string
+    - name: OUTER_CARTON_UNIT_PER_CARTON
+      data_type: string
+    - name: PALLET_BARCODE
+      data_type: string
+    - name: PALLET_QTY
+      data_type: string
+    - name: PALLET_QTY_UNIT
+      data_type: string
+    - name: PALLET_GROSS_WEIGHT
+      data_type: string
+    - name: PALLET_GROSS_WEIGHT_UNIT
+      data_type: string
+    - name: PALLET_NET_WEIGHT
+      data_type: string
+    - name: PALLET_NET_WEIGHT_UNIT
+      data_type: string
+    - name: PALLET_LENGTH
+      data_type: string
+    - name: PALLET_WIDTH
+      data_type: string
+    - name: PALLET_HEIGHT
+      data_type: string
+    - name: PALLET_UOM
+      data_type: string
+    - name: PALLET_VOLUME_IN_CBM
+      data_type: string
+    - name: PALLET_VOLUME_IN_CUFT
+      data_type: string
+    - name: PALLET_UNIT_PER_CARTON
+      data_type: string
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_DATE
+      data_type: date
+    - name: STATUS
+      data_type: string
+    - name: OPCO_ITEM_SUB_CAT
+      data_type: string
+    - name: OPCO_INS_TYPE
+      data_type: string
+    - name: OLD_PRICE
+      data_type: string
+    - name: ITEM_TYPE
+      data_type: string
+    - name: OSO_CODE
+      data_type: string
+    - name: OSO_ITEM_CAT
+      data_type: string
+    - name: PROJECT_CODE
+      data_type: string
+    - name: OSO_ITEM_SUB_CAT
+      data_type: string
+    - name: SIZE_CODE
+      data_type: string
+    - name: VOLUNTARY_MARKING
+      data_type: string
+    - name: PACKAGING
+      data_type: string
+    - name: CERT_OBT_REMARK
+      data_type: string
+    - name: MANU_REF_NO
+      data_type: string
+    - name: PRICE_VALID_DATE
+      data_type: date
+    - name: INCOTERM
+      data_type: string
+    - name: PO_CARGO_LEAD_TIME
+      data_type: string
+    - name: SHIPMENT_PORT
+      data_type: string
+    - name: PAYMENT_TERM
+      data_type: string
+    - name: PAYMENT_PERIOD
+      data_type: string
+    - name: ITEM_SIZE
+      data_type: string
+    - name: APPR_STATUS
+      data_type: string
+    - name: PROJECT_TYPE
+      data_type: string
+    - name: RELATED_OPCO_ITEM_NO
+      data_type: string
+    - name: PALLET_VENDOR_QTY
+      data_type: string
+    - name: PALLET_MULTIPLE_QTY
+      data_type: string
+    - name: BASE_UOM_BARCODE
+      data_type: string
+    - name: BASE_UOM_QTY
+      data_type: string
+    - name: BASE_UOM_QTY_UNIT
+      data_type: string
+    - name: BASE_UOM_GROSS_WEIGHT
+      data_type: string
+    - name: BASE_UOM_GROSS_WEIGHT_UNIT
+      data_type: string
+    - name: BASE_UOM_NET_WEIGHT
+      data_type: string
+    - name: BASE_UOM_NET_WEIGHT_UNIT
+      data_type: string
+    - name: BASE_UOM_LENGTH
+      data_type: string
+    - name: BASE_UOM_WIDTH
+      data_type: string
+    - name: BASE_UOM_HEIGHT
+      data_type: string
+    - name: BASE_UOM_UOM
+      data_type: string
+    - name: BASE_UOM_VOLUME_IN_CBM
+      data_type: string
+    - name: BASE_UOM_VOLUME_IN_CUFT
+      data_type: string
+    - name: BASE_UOM_UNIT_PER_CARTON
+      data_type: string
+    - name: FACTORY_LOCATION_CODE
+      data_type: string
+    - name: DUTY_RATE
+      data_type: string
+    - name: CONTAINER_TYPE_SIZE
+      data_type: string
+    - name: QTY_PER_CONTAINER
+      data_type: string
+    - name: FACTORY_COUNTRY_ORIGIN
+      data_type: string
+    - name: BQ_CODE
+      data_type: string
+    - name: VENDOR_DOWNLOAD_STATUS
+      data_type: string
+    - name: OSO_QA_TECHNOLOGIST
+      data_type: string
+    - name: TMP_OPCO_CAT
+      data_type: string
+    - name: SAP_DC_COST
+      data_type: string
+    - name: OPCO_ITEM_CODE_ENTER_DATE
+      data_type: date
+    - name: QUOTATION_ITEM_CODE
+      data_type: string
+    - name: QUOTATION_LINE_NO
+      data_type: int
+    - name: BATCH_NO
+      data_type: string
+    - name: COST_1_DESC
+      data_type: string
+    - name: COST_1_AMT
+      data_type: string
+    - name: COST_1_CCY_CODE
+      data_type: string
+    - name: COST_2_DESC
+      data_type: string
+    - name: COST_2_AMT
+      data_type: string
+    - name: COST_2_CCY_CODE
+      data_type: string
+    - name: WEEE_CCY_CODE
+      data_type: string
+    - name: WEEE_AMT
+      data_type: string
+    - name: BOGSCD_PERCENT
+      data_type: string
+    - name: COST_REMARK
+      data_type: string
+    - name: RELATED_ITEM_CODE
+      data_type: string
+    - name: CBM_QTY
+      data_type: string
+    - name: ITEM_FORM_DATA_SYNC
+      data_type: date
+    - name: ITEM_FORM_DATA_SYNC_USER
+      data_type: string
+    - name: ITEM_FORM_DATA_SYNC_EMAIL_DATE
+      data_type: date
+    - name: REVISED_COMPANY_CODE
+      data_type: string
+    - name: CREATE_COMPANY_CODE
+      data_type: string
+    - name: UPDATE_COMPANY_CODE
+      data_type: string
+    - name: LAY_UOM_PER_PALLET_QTY
+      data_type: string
+    - name: PRICE_DETAIL_REMARK
+      data_type: string
+    - name: BRAND_NAME
+      data_type: string
+    - name: GLORIA_PATCHED
+      data_type: string
+    - name: COST_UPDATE_USER
+      data_type: string
+    - name: FORECASTED_SALES
+      data_type: string
+    - name: RECAL_COST
+      data_type: string
+    - name: WOOD_IN_PRODUCT
+      data_type: string
+    - name: CONT_CBM_CHECK
+      data_type: string
+    - name: CONT_WEIGHT_CHECK
+      data_type: string
+    - name: CONT_CBM_OVERRIDE
+      data_type: string
+    - name: CONT_WEIGHT_OVERRIDE
+      data_type: string
+    - name: CONT_CBM_OVERRIDE_REASON
+      data_type: string
+    - name: CONT_WEIGHT_OVERRIDE_REASON
+      data_type: string
+    - name: LAST_CONT_CHECK_WITH_ERR_DATE
+      data_type: date
+    - name: DISPLAY_PAYMENT_PERIOD
+      data_type: string
+    - name: DUTY_TARIFF_CHANGE_DATE
+      data_type: date
+    - name: IS_LOCKED
+      data_type: string
+    - name: VENDOR_DOWNLOAD_DATE
+      data_type: date
+    - name: PRODUCT_FORM_UPLOADED
+      data_type: string
+    - name: PRODUCT_FORM_NOTIFY_EMAIL_SENT
+      data_type: string
+    - name: UNLOCK_REASON_CODE
+      data_type: string
+    - name: UNLOCK_REASON
+      data_type: string
+    - name: NEED_UPDATE_PORTAL
+      data_type: string
+    - name: PORTAL_STAGE2_PF_VERSION_NO
+      data_type: string
+    - name: PRODUCT_FORM_SENT_TO_OPCO
+      data_type: string
+    - name: SKIP_INSPECTION
+      data_type: string
+    - name: INSPECTION_RECOMMENDATION
+      data_type: string
+    - name: BRAND
+      data_type: string
+    - name: BRAND_FLAG
+      data_type: string
+    - name: EXPORT_TO_QMT_BEFORE
+      data_type: string
+    - name: READY_EXPORT_TO_QMT
+      data_type: string
+    - name: EXPORT_TO_QMT_COMPANY_CODE
+      data_type: string
+    - name: EXPORT_TO_QMT_USER_CODE
+      data_type: string
+    - name: MIN_LRD
+      data_type: date
+    - name: STAGE1_FORM_1ST_UPLOAD_DATE
+      data_type: date
+    - name: STAGE2_FORM_1ST_UPLOAD_DATE
+      data_type: date
+    - name: STAGE2_NOTIFY_EMAIL_SENT_DATE
+      data_type: date
+    - name: TOTAL_PACK_COST
+      data_type: string
+    - name: TOTAL_PACK_COST_PERCENT
+      data_type: string
+    - name: PACK_TYPE1
+      data_type: string
+    - name: PACK_TYPE2
+      data_type: string
+    - name: PACK_TYPE3
+      data_type: string
+    - name: PACK_TYPE4
+      data_type: string
+    - name: PACK_TYPE5
+      data_type: string
+    - name: PACK_MATERIAL1
+      data_type: string
+    - name: PACK_MATERIAL2
+      data_type: string
+    - name: PACK_MATERIAL3
+      data_type: string
+    - name: PACK_MATERIAL4
+      data_type: string
+    - name: PACK_MATERIAL5
+      data_type: string
+    - name: REPRO_COST
+      data_type: string
+    - name: PRINTING_COST
+      data_type: string
+    - name: PRIMARY_COST
+      data_type: string
+    - name: SHELF_READY_COST
+      data_type: string
+    - name: OLD_OSO_CODE
+      data_type: string
+    - name: OLD_COMPANY_CODE
+      data_type: string
+    - name: SOURCE_TAG_REQUIRED
+      data_type: string
+    - name: CPR_TYPE
+      data_type: string
+    - name: RANGE_SEGMENTATION
+      data_type: string
+    - name: OLD_PRICE_CCY
+      data_type: string
+    - name: SEND_FAILED
+      data_type: string
+    - name: SEND_FAILED_TIME
+      data_type: timestamp
+    - name: EARLIEST_LRD
+      data_type: date
+    - name: LATEST_LRD
+      data_type: date
+    - name: EXEMPT_AUTO_INACTIVE
+      data_type: string
+    - name: EXEMPT_VALID_UNTIL
+      data_type: date
+    - name: ROUTE_TO_MARKET_CODE
+      data_type: string
+    - name: IMAGE_CNT
+      data_type: string
+    - name: IMG_UPDATE_DATE
+      data_type: date
+    - name: VENDOR_UNIT_PRICE_NEW
+      data_type: string
+    - name: VENDOR_UNIT_PRICE_NEW_DATE
+      data_type: date
+    - name: VENDOR_UNIT_PRICE_INPUT_USER
+      data_type: string
+    - name: VENDOR_UNIT_PRICE_COMP_CODE
+      data_type: string
+    - name: BATCH_UPDATE
+      data_type: string
+    - name: EXPORT_DATA_FEED
+      data_type: string
+    - name: EXPORT_DATE
+      data_type: date
+    - name: DATA_FEED_BATCH_NO
+      data_type: int
+    - name: VENDOR_PROD_MOQ
+      data_type: string
+    - name: FIRST_ACTUAL_CRD
+      data_type: date
+    - name: STOCK_AT_ORIGIN
+      data_type: string
+    - name: SPARE_PARTS
+      data_type: int
+    - name: NET_CONTENT_QTY
+      data_type: string
+    - name: NET_CONTENT_UNIT
+      data_type: string
+    - name: OLD_OPCO_ITEM_CODE
+      data_type: string
+  - name: t_opco_fact
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OPCO_FACT_CODE
+      data_type: string
+    - name: VENDOR_CODE
+      data_type: string
+    - name: FACT_CODE
+      data_type: string
+    - name: COMPANY_CODE
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_DATE
+      data_type: date
+    - name: OSO_CODE
+      data_type: string
+    - name: OLD_OSO_CODE
+      data_type: string
+    - name: EXPORT_DATA_FEED
+      data_type: string
+    - name: EXPORT_DATE
+      data_type: date
+    - name: DATA_FEED_BATCH_NO
+      data_type: string
+  - name: t_origin_country
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COUNTRY_CODE
+      data_type: string
+    - name: REF_DESC
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: date
+    - name: SAP_COUNTRY_CODE
+      data_type: string
+    - name: SHIPPING_AGENT
+      data_type: string
+    - name: ISO_COUNTRY_CODE
+      data_type: string
+  - name: t_oso_item_cat
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ITEM_CAT_CODE
+      data_type: string
+    - name: ITEM_CAT_DESC
+      data_type: string
+    - name: ISACTIVE
+      data_type: string
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: timestamp
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: timestamp
+    - name: PSM_CAT_KEY
+      data_type: string
+  - name: t_psm_cat
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PSM_CAT_KEY
+      data_type: string
+    - name: PRODUCT_GROUP
+      data_type: string
+    - name: PSM_CODE
+      data_type: string
+    - name: RCM_CODE
+      data_type: string
+    - name: CREATE_COMPANY_CODE
+      data_type: string
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: timestamp
+    - name: UPDATE_COMPANY_CODE
+      data_type: string
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: timestamp
+    - name: PRODUCT_LINE_DESC
+      data_type: string
+  - name: t_sc_hdr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ORDER_NO
+      data_type: string
+    - name: ORDER_DATE
+      data_type: date
+    - name: ORDER_STATUS
+      data_type: string
+    - name: REVISION_NO
+      data_type: int
+    - name: LAST_REVISED_DATE
+      data_type: date
+    - name: REVISION_STATUS
+      data_type: string
+    - name: OSO_OFFICE
+      data_type: string
+    - name: DIVISION_CODE
+      data_type: string
+    - name: MERCHANDISER_CODE
+      data_type: string
+    - name: OPCO_CODE
+      data_type: string
+    - name: OPCO_DEPT_CODE
+      data_type: string
+    - name: OPCO_ORDER_DATE
+      data_type: date
+    - name: VENDOR_CODE
+      data_type: string
+    - name: FACTORY_CODE
+      data_type: string
+    - name: DELIVERY_DATE
+      data_type: date
+    - name: SHIP_BY
+      data_type: string
+    - name: PAYMENT_TERMS
+      data_type: string
+    - name: BUYING_TERMS
+      data_type: string
+    - name: COUNTRY_ORIGIN
+      data_type: string
+    - name: PORT_LOADING
+      data_type: string
+    - name: PORT_DISCHARGE
+      data_type: string
+    - name: DISTINATION
+      data_type: string
+    - name: DC_CENTER
+      data_type: string
+    - name: PROJECT_CODE
+      data_type: string
+    - name: REPLENISHMENT
+      data_type: string
+    - name: MAIN_MARK
+      data_type: string
+    - name: SIDE_MARK
+      data_type: string
+    - name: REMARK
+      data_type: string
+    - name: CCY_CODE
+      data_type: string
+    - name: AMOUNT
+      data_type: int
+    - name: TOTAL_CHARGES
+      data_type: int
+    - name: TOTAL_DISCOUNT
+      data_type: int
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: date
+    - name: HISTORY
+      data_type: string
+    - name: BENEF_CODE
+      data_type: string
+    - name: DOC_REQ
+      data_type: string
+    - name: TERMS_AND_CONDITIONS
+      data_type: string
+    - name: OPCO_INS_AGENT
+      data_type: string
+    - name: LC_ISSUED_DATE
+      data_type: date
+    - name: LC_NO
+      data_type: string
+    - name: PAYMENT_PERIOD
+      data_type: string
+    - name: OSO_SUPPLY_CHAIN
+      data_type: string
+    - name: OPCO_ORDER_NO
+      data_type: string
+    - name: BANK
+      data_type: string
+    - name: PSM_CODE
+      data_type: string
+    - name: LC_LINE_NO
+      data_type: int
+    - name: CONFIRM_REQ
+      data_type: string
+    - name: OPCO_ITEM_CAT
+      data_type: string
+    - name: DC_COUNTRY
+      data_type: string
+    - name: LOADING_COUNTRY
+      data_type: string
+    - name: DISCHARGE_COUNTRY
+      data_type: string
+    - name: OFFICIAL_DATE
+      data_type: date
+    - name: LRD
+      data_type: date
+    - name: ETA_DC
+      data_type: date
+    - name: OPCO_FACTORY_CODE
+      data_type: string
+    - name: STANDARD_DOC_REQ
+      data_type: string
+    - name: INNER_PACK_QTY
+      data_type: int
+    - name: INNER_PACK_SIZE
+      data_type: int
+    - name: VBA_TERMS_AND_CONDITIONS
+      data_type: string
+    - name: VENDOR_STATUS
+      data_type: string
+    - name: VENDOR_ACK_DATE
+      data_type: date
+    - name: PRINT_EMAIL_COUNT
+      data_type: int
+    - name: PRINT_EMAIL_USER
+      data_type: string
+    - name: PRINT_EMAIL_DATE
+      data_type: date
+    - name: ISMULTIFACT
+      data_type: string
+    - name: ISOLD
+      data_type: string
+    - name: RECEIPT_DATE
+      data_type: date
+    - name: REQ_FOR_APPR_DATE
+      data_type: date
+    - name: FROM_SAP
+      data_type: string
+    - name: SAP_SUPPLIER_NO
+      data_type: string
+    - name: SAP_SUPPLIER_NAME
+      data_type: string
+    - name: SAP_ADDRESS1
+      data_type: string
+    - name: SAP_ADDRESS2
+      data_type: string
+    - name: SAP_ADDRESS3
+      data_type: string
+    - name: SAP_ADDRESS4
+      data_type: string
+    - name: SAP_POST_CODE
+      data_type: string
+    - name: SAP_SPLIT_NO
+      data_type: string
+    - name: SAP_DATA_SOURCE
+      data_type: string
+    - name: SAP_TOTAL_VALUE
+      data_type: int
+    - name: SAP_TOTAL_VALUE_PER_PO
+      data_type: int
+    - name: SAP_IMPORT_DUTY
+      data_type: int
+    - name: SAP_SHIPPING_COST
+      data_type: int
+    - name: SAP_TRANSPORT_CODE
+      data_type: int
+    - name: SAP_SHIP_AGENT
+      data_type: string
+    - name: SAP_UPLOAD_DATE
+      data_type: date
+    - name: SAP_SHIPPING_PORT
+      data_type: string
+    - name: EXPORT_DATE
+      data_type: date
+    - name: SC_COMMENTS
+      data_type: string
+    - name: CREATE_COMPANY_CODE
+      data_type: string
+    - name: UPDATE_COMPANY_CODE
+      data_type: string
+    - name: CANCEL_DATE
+      data_type: date
+    - name: CANCEL_USER
+      data_type: string
+    - name: CANCEL_COMPANY_CODE
+      data_type: string
+    - name: PALLETIZATION
+      data_type: string
+    - name: STORE_READY_PACKAGING
+      data_type: string
+    - name: INTF_OWNER
+      data_type: string
+    - name: OPCO_AUTO_APPR
+      data_type: string
+    - name: FROM_INTERFACE
+      data_type: string
+    - name: INTERFACE_UPLOAD_DATE
+      data_type: date
+    - name: RECEIPT_EMAIL_ALERT_SENT_DATE
+      data_type: date
+    - name: PRINT_TO_EMAIL_ADDRESS
+      data_type: string
+    - name: CANCEL_REASON
+      data_type: string
+    - name: OLD_PAYMENT_TERMS
+      data_type: string
+    - name: NUM_OF_AMD_TO_LRD
+      data_type: int
+    - name: NUM_OF_AMD_TO_ETA_DC
+      data_type: int
+    - name: NUM_OF_AMD_TO_PAY_TERM
+      data_type: int
+    - name: NUM_OF_PROD_AMD_PRICE
+      data_type: int
+    - name: NUM_OF_ADDED_PROD
+      data_type: int
+    - name: NUM_OF_DEL_PROD
+      data_type: int
+    - name: NUM_OF_PROD_AMD_QTY
+      data_type: int
+    - name: NUM_OF_AMD_POL
+      data_type: int
+    - name: NUM_OF_AMD_POD
+      data_type: int
+    - name: NUM_OF_AMD_SHIP_SCH
+      data_type: int
+    - name: NUM_OF_AMD_SHIP_MODE
+      data_type: int
+    - name: CREATE_PRE_RECORD_TIMESTAMP
+      data_type: timestamp
+    - name: ORDER_TYPE
+      data_type: string
+    - name: IS_OLD_ORDER
+      data_type: string
+    - name: LAST_SC_PROD_INFO_LINE_NO
+      data_type: int
+    - name: IGNORE_CONSTRUCT_COMPARE_VAL
+      data_type: string
+    - name: CONT20_NO_OF_CONTAINER
+      data_type: int
+    - name: CONT40_NO_OF_CONTAINER
+      data_type: int
+    - name: CONT40HQ_NO_OF_CONTAINER
+      data_type: int
+    - name: CONT45_NO_OF_CONTAINER
+      data_type: int
+    - name: CONSOLIDATED_NO_OF_CONTAINER
+      data_type: int
+    - name: VENDOR_FIRST_VIEW_ORDER_DATE
+      data_type: date
+    - name: VENDOR_LASTEST_VIEW_ORDER_DATE
+      data_type: date
+    - name: WAIT_VENDOR_VIEW_ORDER
+      data_type: string
+    - name: OLD_OSO_OFFICE
+      data_type: string
+    - name: TOTAL_OUTER_CBM
+      data_type: int
+    - name: FIRST_RECEIPT_DATE
+      data_type: date
+    - name: LAST_PRINT_EMAIL_DATE
+      data_type: date
+    - name: OWNER_EMAIL
+      data_type: string
+    - name: IS_READ_APPROVAL
+      data_type: string
+    - name: IS_UPDATED
+      data_type: string
+    - name: IS_ACKNOWLEDGED
+      data_type: string
+    - name: STOCK_AT_ORIGIN
+      data_type: string
+    - name: IS_URGENT_ORDER
+      data_type: string
+    - name: IS_CANCEL_REQ
+      data_type: string
+    - name: IS_FIRST_ATTEMPTED
+      data_type: string
+    - name: ROUTE_TO_MARKET_CODE
+      data_type: string
+    - name: NO_OF_TRUCK
+      data_type: int
+    - name: NO_OF_PALLET
+      data_type: int
+    - name: EQUIP_SUBMIT_BY
+      data_type: string
+    - name: EQUIP_SUBMIT_DATE
+      data_type: date
+    - name: AUTO_SEND_TO_PORTAL
+      data_type: string
+    - name: OPCO_USER_LAST_UPDATE
+      data_type: date
+    - name: PREV_TERMS_AND_CONDITIONS
+      data_type: string
+    - name: LAST_EXPORT_DATE
+      data_type: date
+    - name: LCOA_EXPORT
+      data_type: string
+    - name: O_OA_EXP
+      data_type: string
+    - name: OA_REVISED_EXP
+      data_type: string
+  - name: t_sc_prod_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ORDER_NO
+      data_type: string
+    - name: LINE_NO
+      data_type: int
+    - name: PROD_CODE
+      data_type: string
+    - name: OPCO_PROD_CODE
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: QTY
+      data_type: int
+    - name: UNIT
+      data_type: string
+    - name: UNIT_PRICE
+      data_type: int
+    - name: ITEM_TOTAL
+      data_type: int
+    - name: BARCODE_ATTACH
+      data_type: string
+    - name: ITEM_REMARK
+      data_type: string
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: date
+    - name: CONTENT_TYPE
+      data_type: string
+    - name: TERMS_AND_CONDITIONS
+      data_type: string
+    - name: CCY_CODE
+      data_type: string
+    - name: INNER_PACK_SIZE
+      data_type: int
+    - name: INNER_PACK_QTY
+      data_type: int
+    - name: OPCO_ITEM_CAT
+      data_type: string
+    - name: INSPECTION_AGENT
+      data_type: string
+    - name: SUPL_CODE
+      data_type: string
+    - name: FACTORY_CODE
+      data_type: string
+    - name: SAP_PROD_COLOUR
+      data_type: string
+    - name: SAP_SINGLE_ITEM_SKU_VOL
+      data_type: string
+    - name: SAP_PROD_VOL
+      data_type: int
+    - name: SAP_PROD_VOL_UOM
+      data_type: string
+    - name: SAP_EAN_CODE
+      data_type: string
+    - name: SAP_MATERIAL_NO
+      data_type: string
+    - name: SAP_VENDOR_PACK_VOL
+      data_type: int
+    - name: SAP_VENDOR_PACK_VOL_UOM
+      data_type: string
+    - name: SAP_MERCH_CAT_CODE
+      data_type: string
+    - name: SAP_GROUP
+      data_type: string
+    - name: SAP_SUB_GROUP
+      data_type: string
+    - name: SAP_SUB_SUB_GROUP
+      data_type: string
+    - name: SAP_QTY_SINGLES_PER_SHIP_UNIT
+      data_type: int
+    - name: SAP_TOTAL_WEIGHT
+      data_type: int
+    - name: SAP_TOTAL_WEIGHT_UOM
+      data_type: string
+    - name: SAP_IMPORT_TARIFF_NO
+      data_type: string
+    - name: SAP_COST_PRICE_GBP
+      data_type: int
+    - name: SAP_EST_DC_DATE
+      data_type: date
+    - name: SAP_QTY_VENDOR_PACK
+      data_type: int
+    - name: OSO_ITEM_CAT
+      data_type: string
+    - name: BARCODE
+      data_type: string
+    - name: VENDOR_ITEM_CODE
+      data_type: string
+    - name: CREATE_COMPANY_CODE
+      data_type: string
+    - name: UPDATE_COMPANY_CODE
+      data_type: string
+    - name: PRINT_CASE_LABEL
+      data_type: string
+    - name: SEQ_NO
+      data_type: int
+    - name: DIVISION_CODE
+      data_type: string
+    - name: METRIC
+      data_type: string
+    - name: BASE_OUTER_RATIO
+      data_type: int
+    - name: OUTER_UNIT
+      data_type: string
+    - name: NUM_OF_AMD_TO_PRICE
+      data_type: int
+    - name: NUM_OF_AMD_TO_QTY
+      data_type: int
+    - name: OUTER_QTY
+      data_type: int
+    - name: ITEM_TYPE
+      data_type: string
+    - name: FILE_NAME
+      data_type: string
+    - name: ORG_OPCO_ITEM_CODE
+      data_type: string
+    - name: EUDRDDREF
+      data_type: string
+  - name: t_sc_schedule
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ORDER_NO
+      data_type: string
+    - name: LINE_NO
+      data_type: int
+    - name: SHIPMENT_NO
+      data_type: string
+    - name: EXPECT_ERD
+      data_type: date
+    - name: EXPECT_LRD
+      data_type: date
+    - name: EXPECT_ETA_DC
+      data_type: date
+    - name: PORT_LOADING
+      data_type: string
+    - name: PORT_DISCHARGE
+      data_type: string
+    - name: DESTINATION
+      data_type: string
+    - name: DC_CENTER
+      data_type: string
+    - name: SHIP_BY
+      data_type: string
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: date
+    - name: LOADING_COUNTRY
+      data_type: string
+    - name: DISCHARGE_COUNTRY
+      data_type: string
+    - name: REVISED_LRD
+      data_type: date
+    - name: REASON
+      data_type: string
+    - name: REVISED_SHIP_DATE
+      data_type: date
+    - name: CREATE_COMPANY_CODE
+      data_type: string
+    - name: UPDATE_COMPANY_CODE
+      data_type: string
+    - name: OLD_EXPECT_LRD
+      data_type: date
+    - name: OLD_EXPECT_ETA_DC
+      data_type: date
+    - name: NUM_OF_AMD_TO_LRD
+      data_type: int
+    - name: NUM_OF_AMD_TO_ETA_DC
+      data_type: int
+    - name: NUM_OF_AMD_POL
+      data_type: int
+    - name: NUM_OF_AMD_POD
+      data_type: int
+    - name: NUM_OF_AMD_SHIP_MODE
+      data_type: int
+    - name: SHIP_OUTER_CBM
+      data_type: int
+    - name: LRD_CHANGE_REASON
+      data_type: string
+    - name: OPCO_REQUESTED_LRD
+      data_type: date
+    - name: EXPECT_LRD_CHANGED
+      data_type: string
+    - name: OLD_INTF_EXPECT_LRD
+      data_type: date
+    - name: REVISED_ETA_DC
+      data_type: date
+    - name: TMP_REVISED_ETA_DC
+      data_type: date
+    - name: TMP_REVISED_LRD
+      data_type: date
+    - name: EMAIL_DOCID
+      data_type: string
+    - name: VENDOR_NEW_LRD
+      data_type: date
+  - name: t_sc_schedule_actual
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ORDER_NO
+      data_type: string
+    - name: SHIP_LINE_NO
+      data_type: int
+    - name: SHIP_PROD_LINE_NO
+      data_type: int
+    - name: LINE_NO
+      data_type: int
+    - name: ACTIVITY
+      data_type: string
+    - name: ACT_STUFF_LOCATION
+      data_type: string
+    - name: ACT_VENDOR_BOOK_DATE
+      data_type: date
+    - name: ACT_CRD
+      data_type: date
+    - name: ACT_STUFF_DATE
+      data_type: date
+    - name: ACT_DIS_DATE
+      data_type: date
+    - name: ACT_SHIP_DATE
+      data_type: date
+    - name: ACT_DC_DELIVER_DATE
+      data_type: date
+    - name: CONTAINER_NO
+      data_type: string
+    - name: BOOK_QTY
+      data_type: int
+    - name: RECEIVE_QTY
+      data_type: int
+    - name: STUFF_QTY
+      data_type: int
+    - name: SHIP_QTY
+      data_type: int
+    - name: TEU
+      data_type: int
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: date
+    - name: SZ_TY
+      data_type: string
+    - name: DC_QTY
+      data_type: int
+    - name: ACT_SO_NUMBER
+      data_type: string
+    - name: ACT_BOOK_VOL
+      data_type: int
+    - name: ACT_BOOK_WEIGHT
+      data_type: int
+    - name: ACT_ORIGIN_SERVICE_TYPE
+      data_type: string
+    - name: ACT_RECEIVE_VOL
+      data_type: int
+    - name: ACT_RECEIVE_WEIGHT
+      data_type: int
+    - name: ACT_LOADING_PORT
+      data_type: string
+    - name: ACT_DEST_SERVICE_TYPE
+      data_type: string
+    - name: ACT_SHIP_VOL
+      data_type: int
+    - name: ACT_SHIP_WEIGHT
+      data_type: int
+    - name: ACT_VESSEL_NAME
+      data_type: string
+    - name: ACT_SHIPPING_LINE
+      data_type: string
+    - name: ACT_DISCHARGE_PORT
+      data_type: string
+    - name: ACT_DC
+      data_type: string
+    - name: ACT_STUFF_VOL
+      data_type: int
+    - name: ACT_STUFF_WEIGHT
+      data_type: int
+    - name: EXPECT_CRD
+      data_type: date
+    - name: SO_RELEASE_DATE
+      data_type: date
+    - name: PLAN_ETD
+      data_type: date
+    - name: PLAN_ETA
+      data_type: date
+  - name: t_sc_schedule_prod
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: ORDER_NO
+      data_type: string
+    - name: SHIP_LINE_NO
+      data_type: int
+    - name: LINE_NO
+      data_type: int
+    - name: PROD_CODE
+      data_type: string
+    - name: OPCO_PROD_CODE
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: EXPECTED_QTY
+      data_type: decimal
+    - name: ACTUAL_QTY
+      data_type: decimal
+    - name: ACTUAL_CRD
+      data_type: decimal
+    - name: ACTUAL_DC_QTY
+      data_type: decimal
+    - name: CREATE_USER
+      data_type: string
+    - name: CREATE_DATE
+      data_type: timestamp
+    - name: UPDATE_USER
+      data_type: string
+    - name: UPDATE_DATE
+      data_type: timestamp
+    - name: PROD_LINE_NO
+      data_type: int
+    - name: LINE_ITEM_NO
+      data_type: int
+    - name: REVISED_QTY
+      data_type: decimal
+    - name: OUTSTANDING_INSP_QTY
+      data_type: decimal
+    - name: CREATE_COMPANY_CODE
+      data_type: string
+    - name: UPDATE_COMPANY_CODE
+      data_type: string
+    - name: SHIP_PROD_OUTER_CBM
+      data_type: decimal
+    - name: RPT_CONCAT_CONTAINER_NO
+      data_type: string
+    - name: RPT_SUM_RECEIVE_QTY
+      data_type: int
+    - name: RPT_MIN_ACT_CRD
+      data_type: timestamp
+    - name: RPT_SECOND_MIN_ACT_CRD
+      data_type: timestamp
+    - name: RPT_CONCAT_ORIGIN_SERVICE_TYPE
+      data_type: string
+    - name: RPT_CONCAT_ACT_SHIP_DATE
+      data_type: timestamp
+    - name: RPT_SUM_ACT_SHIP_VOL
+      data_type: decimal
+    - name: RPT_SUM_ACT_SHIP_WEIGHT
+      data_type: decimal
+    - name: RPT_CONCAT_SZ_TY
+      data_type: string
+    - name: RPT_CONCAT_ACT_VESSEL_NAME
+      data_type: string
+    - name: RPT_CONCAT_ACT_SHIPPING_LINE
+      data_type: string
+    - name: RPT_CONCAT_ACT_DISCHARGE_PORT
+      data_type: string
+    - name: RPT_CONCAT_ACT_DIS_DATE
+      data_type: timestamp
+    - name: RPT_CONCAT_ACT_DC_DELIVER_DATE
+      data_type: timestamp
+    - name: RPT_MIN_ACT_VENDOR_BOOK_DATE
+      data_type: timestamp
+    - name: IS_PROCESSED_BY_QMT
+      data_type: string
+    - name: QMT_FIRST_RECOMMENDATION
+      data_type: string
+    - name: QMT_PK
+      data_type: string
+    - name: RPT_MIN_RECEIVE_QTY
+      data_type: int
+    - name: RPT_SECOND_RECEIVE_QTY
+      data_type: int
+    - name: RPT_SUM_SHIP_QTY
+      data_type: int
+    - name: COMPLETED_SHIPMENT_DATE
+      data_type: timestamp
+    - name: COMPLETED_SHIPMENT_AMEND_DATE
+      data_type: timestamp
+    - name: TMP_REVISED_QTY
+      data_type: decimal
+    - name: EMAIL_DOCID
+      data_type: string
+  - name: t_vendor_hdr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMPANY_CODE
+      data_type: string
+    - name: VENDOR_CODE
+      data_type: string
+    - name: VENDOR_NAME
+      data_type: string
+    - name: VENDOR_SHORT_NAME
+      data_type: string
+    - name: VENDOR_TYPE
+      data_type: string
+    - name: INPUT_DATE
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: AIM_PURPOSE
+      data_type: string
+    - name: OWNERSHIP
+      data_type: string
+    - name: MANAGEMENT
+      data_type: string
+    - name: SAMPLE_SALE
+      data_type: string
+    - name: ADDRESS_1
+      data_type: string
+    - name: ADDRESS_2
+      data_type: string
+    - name: ADDRESS_3
+      data_type: string
+    - name: COUNTRY
+      data_type: string
+    - name: TEL_NO_1
+      data_type: string
+    - name: TEL_NO_2
+      data_type: string
+    - name: TEL_NO_3
+      data_type: string
+    - name: FAX_NO_1
+      data_type: string
+    - name: FAX_NO_2
+      data_type: string
+    - name: EMAIL
+      data_type: string
+    - name: WEB_SITE
+      data_type: string
+    - name: COMMUNICATION_METHOD
+      data_type: string
+    - name: CONTACT_PERSON
+      data_type: string
+    - name: CONTACT_PROCEDURE
+      data_type: string
+    - name: POSITION
+      data_type: string
+    - name: BACKGROUND
+      data_type: string
+    - name: REMARKS
+      data_type: string
+    - name: ACCOUNT_CODE
+      data_type: string
+    - name: POST_CODE
+      data_type: string
+    - name: ADDRESS_TYPE
+      data_type: string
+    - name: BR_NO
+      data_type: string
+    - name: POL
+      data_type: string
+    - name: SHIP_BY
+      data_type: string
+    - name: COUNTRY_OF_ORIGIN
+      data_type: string
+    - name: FOB_COUNTRY
+      data_type: string
+    - name: LEAD_TIME
+      data_type: string
+    - name: OTHER_REMARKS
+      data_type: string
+    - name: PRICE_LEVEL
+      data_type: string
+    - name: PAY_TERM
+      data_type: string
+    - name: CREATE_DATE
+      data_type: date
+    - name: UPDATE_DATE
+      data_type: date
+    - name: LOCAL_NAME
+      data_type: string
+    - name: LOCAL_ADDRESS_1
+      data_type: string
+    - name: LOCAL_ADDRESS_2
+      data_type: string
+    - name: LOCAL_ADDRESS_3
+      data_type: string
+    - name: FOB_PORT
+      data_type: string
+    - name: PAYMENT_PERIOD
+      data_type: string
+    - name: ADDRESS_4
+      data_type: string
+    - name: REG_OFFICE
+      data_type: string
+    - name: EMAIL_ORDER
+      data_type: string
+    - name: EMAIL_SAP
+      data_type: string
+    - name: TERMS_AND_CONDITIONS
+      data_type: string
+    - name: VBA_TERMS_AND_CONDITIONS
+      data_type: string
+    - name: QC_EMAIL
+      data_type: string
+    - name: BOGSCD_PERCENT
+      data_type: string
+    - name: COMPANY_TYPE
+      data_type: string
+    - name: OSO_CHARGE_RATE
+      data_type: string
+    - name: USE_VENDOR_PORTAL
+      data_type: string
+    - name: VENDOR_PORTAL_ADMIN_USER_CODE
+      data_type: string
+    - name: VENDOR_PORTAL_ADMIN_PWD
+      data_type: string
+    - name: VENDOR_PORTAL_ADMIN_EMAIL
+      data_type: string
+    - name: OSO_GROUP
+      data_type: string
+    - name: OLD_COMPANY_CODE
+      data_type: string
+    - name: MANAGED_BY
+      data_type: string
+    - name: MOV
+      data_type: string
+    - name: MOV_CCY
+      data_type: string
+    - name: ORDER_LEAD_TIME
+      data_type: string
+    - name: AUTO_SEND_TO_PORTAL
+      data_type: string
+    - name: READY_EXPORT_TO_QMT
+      data_type: string
+    - name: EXPORT_TO_QMT_COMPANY_CODE
+      data_type: string
+    - name: EXPORT_TO_QMT_USER_CODE
+      data_type: string
+    - name: EXPORT_DATA_FEED
+      data_type: string
+    - name: EXPORT_DATE
+      data_type: date
+    - name: DATA_FEED_BATCH_NO
+      data_type: string
+    - name: OPCO_VENDOR_CODE
+      data_type: string

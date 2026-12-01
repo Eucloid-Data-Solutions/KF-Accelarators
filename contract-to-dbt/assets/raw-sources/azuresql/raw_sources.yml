@@ -1,0 +1,208 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: azuresql
+  database: native_gcp
+  meta:
+    source_system: AzureSQL
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: vwadjustment
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Code
+      data_type: string
+    - name: Format
+      data_type: string
+    - name: RaisedOn
+      data_type: timestamp
+    - name: RaisedBy
+      data_type: string
+    - name: RaisedByRole
+      data_type: string
+    - name: IsApproved
+      data_type: boolean
+    - name: ApprovedOn
+      data_type: timestamp
+    - name: ApprovedBy
+      data_type: string
+    - name: ApprovedByRole
+      data_type: string
+    - name: IsSignedOff
+      data_type: boolean
+    - name: SignedOffOn
+      data_type: timestamp
+    - name: SignedOffBy
+      data_type: string
+    - name: IsRejected
+      data_type: boolean
+    - name: RejectedOn
+      data_type: timestamp
+    - name: RejectedBy
+      data_type: string
+    - name: RejectedByRole
+      data_type: string
+    - name: EffectiveFrom
+      data_type: timestamp
+    - name: EffectiveTo
+      data_type: timestamp
+    - name: DiscontinueProductDate
+      data_type: timestamp
+    - name: Category
+      data_type: string
+    - name: Group
+      data_type: string
+    - name: SubGroup
+      data_type: string
+  - name: vwformat
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Code
+      data_type: string
+    - name: FormatType
+      data_type: string
+    - name: CountryCode
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: SKULimit
+      data_type: int
+    - name: AwkwardLimit
+      data_type: int
+    - name: HazardLimit
+      data_type: int
+    - name: Geography
+      data_type: string
+    - name: Demographic
+      data_type: string
+    - name: M3Space
+      data_type: decimal
+    - name: LinearSpace
+      data_type: decimal
+    - name: EffectiveFrom
+      data_type: timestamp
+    - name: EffectiveTo
+      data_type: timestamp
+  - name: vwsku
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Code
+      data_type: string
+    - name: ProductStatus
+      data_type: string
+    - name: InitialDescription
+      data_type: string
+    - name: Category
+      data_type: string
+    - name: Group
+      data_type: string
+    - name: SubGroup
+      data_type: string
+    - name: Barcode
+      data_type: string
+    - name: SupplierName
+      data_type: string
+    - name: CodaId
+      data_type: string
+    - name: Brand
+      data_type: string
+    - name: DirectDispatch
+      data_type: boolean
+    - name: OREAuthorised
+      data_type: boolean
+    - name: SprintEligible
+      data_type: boolean
+    - name: DiscontinueProductDate
+      data_type: timestamp
+    - name: LiveDate
+      data_type: timestamp
+    - name: Hazard
+      data_type: boolean
+    - name: Awkward
+      data_type: boolean
+    - name: LaunchDate
+      data_type: timestamp
+    - name: ProposedDeployment
+      data_type: string
+    - name: ROIInStore
+      data_type: boolean
+    - name: ROIMailOrder
+      data_type: boolean
+    - name: OEB
+      data_type: boolean
+    - name: SuperSKU
+      data_type: string
+    - name: BOMSKU
+      data_type: string
+    - name: SKU_EffectiveFrom
+      data_type: timestamp
+    - name: SKU_EffectiveTo
+      data_type: timestamp
+    - name: CountryCode
+      data_type: string
+    - name: IsOnline
+      data_type: boolean
+    - name: Online_EffectiveFrom
+      data_type: timestamp
+    - name: Online_EffectiveTo
+      data_type: timestamp
+    - name: IsFRAssociated
+      data_type: boolean
+    - name: IsIEAssociated
+      data_type: boolean
+    - name: IsGBAssociated
+      data_type: boolean
+    - name: ProductAssociation_EffectiveFrom
+      data_type: timestamp
+    - name: ProductAssociation_EffectiveTo
+      data_type: timestamp
+    - name: ABCPolicy
+      data_type: string
+    - name: LifeCycleStatus
+      data_type: string
+    - name: LVSChannelMatrix
+      data_type: string
+    - name: ThreeMonthRanging
+      data_type: string
+    - name: AllPartsRanging
+      data_type: string
+    - name: RangeDetail
+      data_type: string
+    - name: STEP_EffectiveFrom
+      data_type: timestamp
+    - name: STEP_EffectiveTo
+      data_type: timestamp
+  - name: vwstore
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Code
+      data_type: string
+    - name: Name
+      data_type: string
+    - name: CountryCode
+      data_type: string
+    - name: Area
+      data_type: string
+    - name: CostCode
+      data_type: string
+    - name: Division
+      data_type: string
+    - name: Address
+      data_type: string
+    - name: PostCode
+      data_type: string
+    - name: Format
+      data_type: string
+    - name: EffectiveFrom
+      data_type: timestamp
+    - name: EffectiveTo
+      data_type: timestamp
+    - name: IsClosed
+      data_type: boolean

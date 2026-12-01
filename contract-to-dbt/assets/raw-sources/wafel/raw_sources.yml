@@ -1,0 +1,58 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: capl_wafel
+  database: native_gcp
+  meta:
+    source_system: WAFEL
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: ksef
+    meta:
+      v1_columns_removed:
+      - Meta_DataProviderKey
+      - Meta_SourceSlotId
+      - Meta_SourceSubmissionId
+    columns:
+    - name: InvoiceId
+      data_type: string
+    - name: PurchaseOrderId
+      data_type: string
+    - name: InvoiceDate
+      data_type: date
+    - name: CompanyPublicId
+      data_type: string
+    - name: Company
+      data_type: string
+    - name: OrganisationGlobalLocationNumber
+      data_type: string
+    - name: Organisation
+      data_type: string
+    - name: SourceSystem
+      data_type: string
+    - name: InvoiceType
+      data_type: string
+    - name: ProcessingDate
+      data_type: timestamp
+    - name: DeliveryDate
+      data_type: date
+    - name: KsefId
+      data_type: string
+    - name: ParserStatus
+      data_type: string
+    - name: ValidationStatus
+      data_type: string
+    - name: MatchingStatus
+      data_type: string
+    - name: SentToSystem
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: HasAttachementFlag
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,2193 @@
+# NOT PREDICTED: native pattern is connector-defined or undecided; V1 columns shown as-is.
+version: 2
+sources:
+- name: bdfr_sap_bw
+  database: native_gcp
+  meta:
+    source_system: SAP_BW
+    native_pattern: sap_datasphere_publish
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: agg_sales_history_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FullStoreCode
+      data_type: string
+    - name: ArticleID
+      data_type: string
+    - name: ArticleDescription
+      data_type: string
+    - name: EAN
+      data_type: string
+    - name: VendorID
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Quantity
+      data_type: string
+    - name: SalesExclVat
+      data_type: string
+    - name: SalesInclVat
+      data_type: string
+    - name: Amount
+      data_type: string
+    - name: GrossMargin
+      data_type: string
+    - name: SalesUnit
+      data_type: string
+    - name: Currency
+      data_type: string
+- name: sap_bw
+  database: native_gcp
+  meta:
+    source_system: SAP_BW
+    native_pattern: sap_datasphere_publish
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: 1p_sales
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: _BIC_ZZPRCOVR0
+      data_type: string
+    - name: Price_Override_Label_ZPRCOVR_Text
+      data_type: string
+    - name: SALES_OFF
+      data_type: string
+    - name: Sales_Office_0SALES_OFF_Text
+      data_type: string
+    - name: _BIC_ZCFULROUT
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT_Text
+      data_type: string
+    - name: ROUTE
+      data_type: string
+    - name: Route_0ROUTE_Text
+      data_type: string
+    - name: REASON_REJ
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ_Text
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: Site_0PLANT_Text
+      data_type: string
+    - name: ITEM_CATEG
+      data_type: string
+    - name: Item_category_0ITEM_CATEG_Text
+      data_type: string
+    - name: Doc_Type_of_follow_o_ZDOCTYPE_Text
+      data_type: string
+    - name: DOC_TYPE
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE_Text
+      data_type: string
+    - name: DISTR_CHAN
+      data_type: int
+    - name: Distribution_Channel_0DISTR_CHAN_Text
+      data_type: string
+    - name: COMP_CODE
+      data_type: string
+    - name: Company_code_0COMP_CODE_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE
+      data_type: string
+    - name: DOC_NUMBER
+      data_type: string
+    - name: Item_0S_ORD_ITEM
+      data_type: int
+    - name: RECORDMODE
+      data_type: string
+    - name: CALDAY
+      data_type: string
+    - name: Site_0PLANT
+      data_type: string
+    - name: DOC_CURRCY
+      data_type: string
+    - name: SOLD_TO
+      data_type: string
+    - name: SHIP_TO
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN
+      data_type: string
+    - name: SHIP_POINT
+      data_type: string
+    - name: Created_on_0CREATEDON
+      data_type: string
+    - name: Sales_Office_0SALES_OFF
+      data_type: string
+    - name: RT_LOCATIO
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT
+      data_type: string
+    - name: Item_category_0ITEM_CATEG
+      data_type: string
+    - name: Article_0MATERIAL
+      data_type: string
+    - name: _BIC_ZZPROMCD
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ
+      data_type: string
+    - name: BILL_NUM
+      data_type: string
+    - name: Billing_doc__date_0BILL_DATE
+      data_type: string
+    - name: _BIC_ZBILLDATE
+      data_type: string
+    - name: Item_Status_Flag_ZITEMFLG
+      data_type: string
+    - name: _BIC_ZORDERFLG
+      data_type: string
+    - name: DELIV_NUMB
+      data_type: string
+    - name: Delivery_Status_0DLV_STS
+      data_type: string
+    - name: Requested_deliv_date_0DSDEL_DATE
+      data_type: string
+    - name: Conf__Delivery_Date_0CONF_DATE
+      data_type: string
+    - name: Changed_on_0CH_ON
+      data_type: string
+    - name: _BIC_ZCUST_TYP
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE
+      data_type: string
+    - name: Qty_in_Base_UoM
+      data_type: string
+    - name: NET_VALUE
+      data_type: string
+    - name: TAX_AMOUNT
+      data_type: string
+    - name: INV_QTY
+      data_type: string
+    - name: NETVAL_INV
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: SALES_UNIT
+      data_type: string
+    - name: Billing_Qty_in_BOM
+      data_type: string
+    - name: DOCTYPE
+      data_type: string
+    - name: RT_TAXCODE
+      data_type: string
+    - name: TAX_VALUE
+      data_type: string
+    - name: DLV_STSO
+      data_type: string
+    - name: LST_A_GD
+      data_type: string
+    - name: PLD_GI_DTE
+      data_type: string
+    - name: CONF_QTY
+      data_type: string
+    - name: REQU_QTY
+      data_type: string
+    - name: DLV_QTY
+      data_type: string
+    - name: Reference_Sales_Doc__ZREFDOCNO
+      data_type: string
+    - name: _BIC_ZREFDCITM
+      data_type: string
+    - name: Rejection_status_0REJECTN_ST
+      data_type: string
+    - name: Actual_Delivery_Date_0ACT_DL_DTE
+      data_type: string
+    - name: LST_A_DD
+      data_type: string
+    - name: LW_GISTS
+      data_type: string
+    - name: ITEM_DEL
+      data_type: string
+    - name: _BIC_ZBSARK
+      data_type: string
+    - name: Route_0ROUTE
+      data_type: string
+    - name: Reason_for_order_0ORD_REASON
+      data_type: string
+    - name: _BIC_ZOUTBASE
+      data_type: string
+    - name: Order_Quantiy__Canx
+      data_type: string
+    - name: Cost__Canx
+      data_type: string
+    - name: GN_R3_SSY
+      data_type: string
+    - name: _BIC_ZUEPOS
+      data_type: string
+    - name: Net_Value_in_OpCo_Cu
+      data_type: string
+    - name: _BIC_ZTAXVALOC
+      data_type: string
+    - name: OPCO_Currency
+      data_type: string
+    - name: _BIC_ZBILFLAG
+      data_type: string
+    - name: NUMERATOR
+      data_type: string
+    - name: DENOMINTR
+      data_type: string
+    - name: _BIC_ZEXCHRAT
+      data_type: string
+    - name: _BIC_ZKPRICEDC
+      data_type: string
+    - name: _BIC_ZKPRICEOC
+      data_type: string
+    - name: Calculated_Cost_DC
+      data_type: string
+    - name: _BIC_ZKCOSTOC
+      data_type: string
+    - name: ATG_Order_No_ZZORDNO
+      data_type: string
+    - name: _BIC_ZZINSTALL
+      data_type: string
+    - name: _BIC_ZZCOMPROD
+      data_type: string
+    - name: _BIC_ZZSURVEY
+      data_type: string
+    - name: _BIC_ZZACTION
+      data_type: string
+    - name: _BIC_ZZREASON
+      data_type: string
+    - name: _BIC_ZZPRCOVR
+      data_type: string
+    - name: _BIC_ZZDZ001
+      data_type: string
+    - name: _BIC_ZZDZZ01
+      data_type: string
+    - name: _BIC_ZQUANT_W
+      data_type: string
+    - name: _BIC_ZWEXPM
+      data_type: string
+    - name: _BIC_ZKMATWGHT
+      data_type: string
+    - name: _BIC_ZKVALEURO
+      data_type: string
+    - name: UNIT_OF_WT
+      data_type: string
+    - name: NET_WEIGHT
+      data_type: string
+    - name: DEL_BLOCK
+      data_type: string
+    - name: _BIC_ZIKFGTR
+      data_type: string
+    - name: _BIC_ZCUNIGTR
+      data_type: string
+    - name: Ranging_Status_ZRANGSTA
+      data_type: string
+    - name: _BIC_ZBRAND
+      data_type: string
+    - name: POSTAL_CD
+      data_type: string
+    - name: _BIC_ZTMORDPLC
+      data_type: string
+    - name: _BIC_ZTMPROMSD
+      data_type: string
+    - name: _BIC_ZTMPROMST
+      data_type: string
+    - name: _BIC_ZTMSTSCHG
+      data_type: string
+    - name: _BIC_ZTMREDYCL
+      data_type: string
+    - name: _BIC_ZTMDELVRD
+      data_type: string
+    - name: _BIC_ZSTFLAG
+      data_type: string
+    - name: _BIC_ZDLVGRP
+      data_type: string
+    - name: _BIC_ZCURRSTS
+      data_type: string
+    - name: _BIC_ZUSERID
+      data_type: string
+    - name: _BIC_ZKITEMCLC
+      data_type: string
+    - name: _BIC_ZKITEMOOS
+      data_type: string
+    - name: _BIC_ZKMINCLC
+      data_type: string
+    - name: _BIC_ZKMINPCK
+      data_type: string
+    - name: _BIC_ZORDDATE
+      data_type: string
+    - name: _BIC_ZORDTIME
+      data_type: string
+    - name: _BIC_ZKMINDLV
+      data_type: string
+    - name: _BIC_ZCOTIMFLG
+      data_type: string
+    - name: _BIC_ZKMINRDY
+      data_type: string
+    - name: CREATEDBY
+      data_type: string
+    - name: creation_date_ZFDDAT
+      data_type: string
+    - name: _BIC_ZDOCTYPE
+      data_type: string
+    - name: _BIC_ZDOCNUM
+      data_type: string
+    - name: _BIC_ZCOPPID
+      data_type: string
+    - name: _BIC_ZCDCMORD
+      data_type: string
+    - name: _BIC_ZCREFUSER
+      data_type: string
+    - name: _BIC_ZTERM
+      data_type: string
+    - name: CALMONTH
+      data_type: string
+    - name: EANUPC
+      data_type: string
+    - name: Article_0MATERIAL_Text
+      data_type: string
+  - name: azbiro00100
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PLANT
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: VENDOR
+      data_type: string
+    - name: RT_VENDP
+      data_type: string
+  - name: azcomstks00
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Client
+      data_type: string
+    - name: SiteCode
+      data_type: string
+    - name: SourceID
+      data_type: string
+    - name: StorageLocationID
+      data_type: string
+    - name: CalendarDay
+      data_type: date
+    - name: BwDeltaProcessRecordMode
+      data_type: string
+    - name: CompanyCode
+      data_type: string
+    - name: CurrencyKey
+      data_type: string
+    - name: MovingAveragePricePeriodicUnitPrice
+      data_type: double
+    - name: OverallCompanyStockQty
+      data_type: double
+    - name: OverallCompanyStockVal
+      data_type: double
+    - name: BlockedStockReturnsQty
+      data_type: double
+    - name: BlockedStockReturnsVal
+      data_type: double
+    - name: BlockedStockQty
+      data_type: double
+    - name: BlockedStockVal
+      data_type: double
+    - name: DistributionCentrePoQty
+      data_type: double
+    - name: DistributionCentrePoVal
+      data_type: double
+    - name: DirectToStorePoQty
+      data_type: double
+    - name: DirectToStorePoVal
+      data_type: double
+    - name: BaseUnitOfMeasure
+      data_type: string
+    - name: QualityInspectionStkQty
+      data_type: double
+    - name: QualityInspectionStockVal
+      data_type: double
+    - name: InTransferStockQty
+      data_type: double
+    - name: InTransferStockVal
+      data_type: double
+    - name: InTransitStockQty
+      data_type: double
+    - name: InTransitStockVal
+      data_type: double
+    - name: OpenDeliveryStockQty
+      data_type: double
+    - name: OpenDeliveryStockVal
+      data_type: double
+    - name: PurchaseDocumentOrderQty
+      data_type: double
+    - name: PurchaseDocumentOrderVal
+      data_type: double
+    - name: QualityInspectedArticlesToVendorQty
+      data_type: double
+    - name: QualityInspectedArticlesToVendorVal
+      data_type: double
+    - name: RestrictedArticlesToVendorQty
+      data_type: double
+    - name: RestrictedArticlesToVendorVal
+      data_type: double
+    - name: RegionalConsolidationCentrePoQty
+      data_type: double
+    - name: RegionalConsolidationCentrePoVal
+      data_type: double
+    - name: RestrictedStockQty
+      data_type: double
+    - name: RestrictedStockVal
+      data_type: double
+    - name: TiedEmptiesStockQty
+      data_type: double
+    - name: TiedEmptiesStockVal
+      data_type: double
+    - name: UnrestrictedArticlesToVendorQty
+      data_type: double
+    - name: UnrestrictedArticlesToVendorVal
+      data_type: double
+    - name: UnrestrictedStockQty
+      data_type: double
+    - name: UnrestrictedStockVal
+      data_type: double
+    - name: ValuatedGoodsReceiptBlockedStockQty
+      data_type: double
+    - name: ValuatedGoodsReceiptBlockedStockVal
+      data_type: double
+    - name: MinimumStock
+      data_type: double
+    - name: SellingClass
+      data_type: string
+    - name: SourceOfSupply
+      data_type: string
+    - name: RetailPrice
+      data_type: double
+    - name: Vendor
+      data_type: string
+    - name: CredibleDisplayLevel
+      data_type: double
+    - name: TargetStock
+      data_type: double
+    - name: DistributionChainSpecificArticleStatus
+      data_type: string
+    - name: ListingStatus
+      data_type: string
+    - name: SiteSpecificArticleStatus
+      data_type: string
+    - name: StockAtPortOfDestinationQty
+      data_type: double
+    - name: StockAtPortOfDestinationVal
+      data_type: double
+    - name: StockAtPortOfOriginQty
+      data_type: double
+    - name: StockAtPortOfOriginVal
+      data_type: double
+    - name: StockAtSeaQty
+      data_type: double
+    - name: StockAtSeaVal
+      data_type: double
+    - name: DcLandedCost
+      data_type: double
+    - name: PurchasingOrganization
+      data_type: string
+  - name: azcomstkw00_hist
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: STOR_LOC
+      data_type: string
+    - name: FISCPER
+      data_type: string
+    - name: FISCVARNT
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: COMP_CODE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: PRICE_AVG
+      data_type: float
+    - name: /BIC/ZKALLSTKQ
+      data_type: float
+    - name: /BIC/ZKALLSTKV
+      data_type: float
+    - name: /BIC/ZKBLRTSTQ
+      data_type: float
+    - name: /BIC/ZKBLRTSTV
+      data_type: float
+    - name: /BIC/ZKBLSTQ
+      data_type: float
+    - name: /BIC/ZKBLSTV
+      data_type: float
+    - name: /BIC/ZKDCPOSTQ
+      data_type: float
+    - name: /BIC/ZKDCPOSTV
+      data_type: float
+    - name: /BIC/ZKDSPOSTQ
+      data_type: float
+    - name: /BIC/ZKDSPOSTV
+      data_type: float
+    - name: BASE_UOM
+      data_type: string
+    - name: /BIC/ZKINSTKQ
+      data_type: float
+    - name: /BIC/ZKINSTKV
+      data_type: float
+    - name: /BIC/ZKITRASTQ
+      data_type: float
+    - name: /BIC/ZKITRASTV
+      data_type: float
+    - name: /BIC/ZKITRNSTQ
+      data_type: float
+    - name: /BIC/ZKITRNSTV
+      data_type: float
+    - name: /BIC/ZKODELSTQ
+      data_type: float
+    - name: /BIC/ZKODELSTV
+      data_type: float
+    - name: /BIC/ZKPORDSTQ
+      data_type: float
+    - name: /BIC/ZKPORDSTV
+      data_type: float
+    - name: /BIC/ZKQIARSTQ
+      data_type: float
+    - name: /BIC/ZKQIARSTV
+      data_type: float
+    - name: /BIC/ZKRARSTQ
+      data_type: float
+    - name: /BIC/ZKRARSTV
+      data_type: float
+    - name: /BIC/ZKRCPOSTQ
+      data_type: float
+    - name: /BIC/ZKRCPOSTV
+      data_type: float
+    - name: /BIC/ZKRESSTQ
+      data_type: float
+    - name: /BIC/ZKRESSTV
+      data_type: float
+    - name: /BIC/ZKTEMPSTQ
+      data_type: float
+    - name: /BIC/ZKTEMPSTV
+      data_type: float
+    - name: /BIC/ZKUNARSTQ
+      data_type: float
+    - name: /BIC/ZKUNARSTV
+      data_type: float
+    - name: /BIC/ZKUNSTKQ
+      data_type: float
+    - name: /BIC/ZKUNSTKV
+      data_type: float
+    - name: /BIC/ZKVGRBSTQ
+      data_type: float
+    - name: /BIC/ZKSOHCP
+      data_type: float
+    - name: /BIC/ZKSOH
+      data_type: float
+    - name: /BIC/ZKVGRBSTV
+      data_type: float
+    - name: FRE_MINSTK
+      data_type: float
+    - name: FRE_SELCLS
+      data_type: string
+    - name: RT_SUPS
+      data_type: string
+    - name: CP_SPRICE
+      data_type: float
+    - name: VENDOR
+      data_type: string
+    - name: /BIC/ZKCDL
+      data_type: double
+    - name: /BIC/ZKTRGSTK
+      data_type: float
+    - name: FRE_LISTST
+      data_type: string
+    - name: /BIC/ZCMMSTA
+      data_type: string
+    - name: /BIC/ZMMSTA
+      data_type: string
+    - name: /BIC/ZKSTKPDQ
+      data_type: float
+    - name: /BIC/ZKSTKPDV
+      data_type: float
+    - name: /BIC/ZKSTKPOQ
+      data_type: float
+    - name: /BIC/ZKSTKPOV
+      data_type: float
+    - name: /BIC/ZKSTKSQ
+      data_type: float
+    - name: /BIC/ZKSTKSV
+      data_type: float
+    - name: /BIC/ZDCLCOST
+      data_type: float
+    - name: PURCH_ORG
+      data_type: string
+  - name: azcomstkw00
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: STOR_LOC
+      data_type: string
+    - name: FISCPER
+      data_type: string
+    - name: FISCVARNT
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: COMP_CODE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: PRICE_AVG
+      data_type: float
+    - name: /BIC/ZKALLSTKQ
+      data_type: float
+    - name: /BIC/ZKALLSTKV
+      data_type: float
+    - name: /BIC/ZKBLRTSTQ
+      data_type: float
+    - name: /BIC/ZKBLRTSTV
+      data_type: float
+    - name: /BIC/ZKBLSTQ
+      data_type: float
+    - name: /BIC/ZKBLSTV
+      data_type: float
+    - name: /BIC/ZKDCPOSTQ
+      data_type: float
+    - name: /BIC/ZKDCPOSTV
+      data_type: float
+    - name: /BIC/ZKDSPOSTQ
+      data_type: float
+    - name: /BIC/ZKDSPOSTV
+      data_type: float
+    - name: BASE_UOM
+      data_type: string
+    - name: /BIC/ZKINSTKQ
+      data_type: float
+    - name: /BIC/ZKINSTKV
+      data_type: float
+    - name: /BIC/ZKITRASTQ
+      data_type: float
+    - name: /BIC/ZKITRASTV
+      data_type: float
+    - name: /BIC/ZKITRNSTQ
+      data_type: float
+    - name: /BIC/ZKITRNSTV
+      data_type: float
+    - name: /BIC/ZKODELSTQ
+      data_type: float
+    - name: /BIC/ZKODELSTV
+      data_type: float
+    - name: /BIC/ZKPORDSTQ
+      data_type: float
+    - name: /BIC/ZKPORDSTV
+      data_type: float
+    - name: /BIC/ZKQIARSTQ
+      data_type: float
+    - name: /BIC/ZKQIARSTV
+      data_type: float
+    - name: /BIC/ZKRARSTQ
+      data_type: float
+    - name: /BIC/ZKRARSTV
+      data_type: float
+    - name: /BIC/ZKRCPOSTQ
+      data_type: float
+    - name: /BIC/ZKRCPOSTV
+      data_type: float
+    - name: /BIC/ZKRESSTQ
+      data_type: float
+    - name: /BIC/ZKRESSTV
+      data_type: float
+    - name: /BIC/ZKTEMPSTQ
+      data_type: float
+    - name: /BIC/ZKTEMPSTV
+      data_type: float
+    - name: /BIC/ZKUNARSTQ
+      data_type: float
+    - name: /BIC/ZKUNARSTV
+      data_type: float
+    - name: /BIC/ZKUNSTKQ
+      data_type: float
+    - name: /BIC/ZKUNSTKV
+      data_type: float
+    - name: /BIC/ZKVGRBSTQ
+      data_type: float
+    - name: /BIC/ZKSOHCP
+      data_type: float
+    - name: /BIC/ZKSOH
+      data_type: float
+    - name: /BIC/ZKVGRBSTV
+      data_type: float
+    - name: FRE_MINSTK
+      data_type: float
+    - name: FRE_SELCLS
+      data_type: string
+    - name: RT_SUPS
+      data_type: string
+    - name: CP_SPRICE
+      data_type: float
+    - name: VENDOR
+      data_type: string
+    - name: /BIC/ZKCDL
+      data_type: double
+    - name: /BIC/ZKTRGSTK
+      data_type: float
+    - name: FRE_LISTST
+      data_type: string
+    - name: /BIC/ZCMMSTA
+      data_type: string
+    - name: /BIC/ZMMSTA
+      data_type: string
+    - name: /BIC/ZKSTKPDQ
+      data_type: float
+    - name: /BIC/ZKSTKPDV
+      data_type: float
+    - name: /BIC/ZKSTKPOQ
+      data_type: float
+    - name: /BIC/ZKSTKPOV
+      data_type: float
+    - name: /BIC/ZKSTKSQ
+      data_type: float
+    - name: /BIC/ZKSTKSV
+      data_type: float
+    - name: /BIC/ZDCLCOST
+      data_type: float
+    - name: PURCH_ORG
+      data_type: string
+  - name: azlogho022
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CALWEEK
+      data_type: string
+    - name: CALDAY
+      data_type: date
+    - name: MATERIAL
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: RT_PROMO
+      data_type: string
+    - name: STOR_LOC
+      data_type: string
+    - name: BATCH
+      data_type: string
+    - name: STOCKTYPE
+      data_type: string
+    - name: STOCKCAT
+      data_type: string
+    - name: VENDOR
+      data_type: string
+    - name: COMP_CODE
+      data_type: string
+    - name: CM_HIEID
+      data_type: string
+    - name: MOVETYPE
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: CPTSTISBU
+      data_type: float
+    - name: CPTSTISPV
+      data_type: float
+    - name: CPTSTREBU
+      data_type: float
+    - name: CPTSTREPV
+      data_type: float
+    - name: LOC_CURRCY
+      data_type: string
+    - name: RTTSTISST
+      data_type: float
+    - name: RTTSTISSV
+      data_type: float
+    - name: RTTSTREST
+      data_type: float
+    - name: RTTSTRESV
+      data_type: float
+    - name: MAT_PLANT
+      data_type: string
+    - name: RT_MAT_PRM
+      data_type: string
+    - name: FISCPER
+      data_type: string
+    - name: FISCVARNT
+      data_type: string
+    - name: MATMREA
+      data_type: string
+    - name: EANUPC
+      data_type: string
+    - name: /BIC/ZFISCALWK
+      data_type: string
+    - name: GN_R3_SSY
+      data_type: string
+    - name: /BIC/ZIKFGTR
+      data_type: string
+    - name: /BIC/ZCUNIGTR
+      data_type: string
+  - name: azsalstkd00
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMP_CODE
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: CALDAY
+      data_type: date
+    - name: RECORDMODE
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: STAT_CURR
+      data_type: string
+    - name: VENDOR
+      data_type: string
+    - name: /BIC/ZCVENDPCK
+      data_type: string
+    - name: /BIC/ZKCOSTPRC
+      data_type: float
+    - name: CP_SPRICE
+      data_type: float
+    - name: /BIC/ZMMSTA
+      data_type: string
+    - name: NET_VAL_S
+      data_type: float
+    - name: QUANT_B
+      data_type: float
+    - name: COST_VAL_S
+      data_type: float
+    - name: /BIC/ZGROSSMAR
+      data_type: float
+    - name: /BIC/ZKALLSTKQ
+      data_type: float
+    - name: /BIC/ZKALLSTKV
+      data_type: float
+    - name: /BIC/ZSTKXDISQ
+      data_type: float
+    - name: /BIC/ZSTKXDISV
+      data_type: float
+    - name: /BIC/ZKUNSTKQ
+      data_type: float
+    - name: /BIC/ZKUNSTKV
+      data_type: float
+    - name: /BIC/ZDISSTKQT
+      data_type: float
+    - name: /BIC/ZDISSTKVA
+      data_type: float
+    - name: /BIC/ZRESSTKQT
+      data_type: float
+    - name: /BIC/ZRESSTKVA
+      data_type: float
+    - name: /BIC/ZKITRNSTQ
+      data_type: float
+    - name: /BIC/ZKITRNSTV
+      data_type: float
+    - name: /BIC/ZKITRASTQ
+      data_type: float
+    - name: /BIC/ZKITRASTV
+      data_type: float
+    - name: FRE_MINSTK
+      data_type: float
+    - name: /BIC/ZCDLCVAL
+      data_type: float
+    - name: /BIC/ZKMAXSTK
+      data_type: float
+    - name: /BIC/ZCAPCVAL
+      data_type: float
+    - name: /BIC/ZKTRGSTK
+      data_type: float
+    - name: /BIC/ZKTRGVAL
+      data_type: float
+    - name: /BIC/ZAWSRVAL
+      data_type: float
+    - name: /BIC/ZAWSCVAL
+      data_type: float
+    - name: /BIC/ZAWSQUAN
+      data_type: float
+    - name: /BIC/ZAWSCOVER
+      data_type: float
+    - name: /BIC/ZCOGS52WK
+      data_type: float
+    - name: /BIC/ZPROJQTY
+      data_type: float
+    - name: /BIC/ZWEBTLRNC
+      data_type: float
+    - name: /BIC/ZKPORDSTQ
+      data_type: float
+    - name: /BIC/ZCROUTE
+      data_type: string
+    - name: /BIC/ZNSTKFLG
+      data_type: string
+    - name: /BIC/ZDCBOHQT
+      data_type: float
+    - name: /BIC/ZDCBOHVA
+      data_type: float
+    - name: /BIC/ZRCCBOHQT
+      data_type: float
+    - name: /BIC/ZRCCBOHVA
+      data_type: float
+    - name: /BIC/ZDCFSTKQT
+      data_type: float
+    - name: /BIC/ZDCFSTKVA
+      data_type: float
+    - name: /BIC/ZFRANGED
+      data_type: double
+    - name: /BIC/ZFSTOCKD
+      data_type: double
+    - name: /BIC/ZFPROJEC
+      data_type: double
+    - name: /BIC/ZFWEBAEC
+      data_type: double
+    - name: /BIC/ZFPROJOS
+      data_type: double
+    - name: /BIC/ZFWEBOS
+      data_type: double
+    - name: /BIC/ZFOUNITEC
+      data_type: double
+    - name: /BIC/ZFOUNITOS
+      data_type: double
+    - name: /BIC/ZSTOREASQ
+      data_type: float
+    - name: /BIC/ZSTOREASV
+      data_type: float
+    - name: /BIC/ZCRANGED
+      data_type: string
+    - name: /BIC/ZCSTOCKED
+      data_type: string
+    - name: /BIC/ZCWEBOS
+      data_type: string
+    - name: /BIC/ZCPROJOS
+      data_type: string
+    - name: /BIC/ZCOUNITOS
+      data_type: string
+    - name: /BIC/ZCREPLCED
+      data_type: string
+    - name: /BIC/ZLMATSTKQ
+      data_type: float
+    - name: /BIC/ZBILFLAG
+      data_type: string
+    - name: /BIC/ZPR_PRICE
+      data_type: float
+    - name: /BIC/ZMD_PRICE
+      data_type: float
+    - name: RT_VENDP
+      data_type: string
+    - name: /BIC/ZCMINBM
+      data_type: string
+    - name: /BIC/ZSITE_VEN
+      data_type: string
+    - name: /BIC/ZKSTKPDQ
+      data_type: float
+    - name: /BIC/ZKSTKPDV
+      data_type: float
+    - name: /BIC/ZKSTKPOQ
+      data_type: float
+    - name: /BIC/ZKSTKPOV
+      data_type: float
+    - name: /BIC/ZKSTKSQ
+      data_type: float
+    - name: /BIC/ZKSTKSV
+      data_type: float
+    - name: /BIC/ZDCLCOST
+      data_type: float
+    - name: PURCH_ORG
+      data_type: string
+    - name: /BIC/ZIKFGTR
+      data_type: string
+    - name: /BIC/ZCUNIGTR
+      data_type: string
+    - name: /BIC/ZVMSTA_10
+      data_type: string
+    - name: /BIC/ZVMSTA_20
+      data_type: string
+    - name: /BIC/ZVMSTA_40
+      data_type: string
+    - name: /BIC/ZCASSGR10
+      data_type: string
+    - name: /BIC/ZCASSGR20
+      data_type: string
+    - name: /BIC/ZCASSGR40
+      data_type: string
+    - name: /BIC/ZMDPRCD20
+      data_type: float
+    - name: /BIC/ZPRPRCD20
+      data_type: float
+    - name: /BIC/ZRTPRCD20
+      data_type: float
+    - name: /BIC/ZMDPRCD40
+      data_type: float
+    - name: /BIC/ZPRPRCD40
+      data_type: float
+    - name: /BIC/ZRTPRCD40
+      data_type: float
+    - name: /BIC/ZLISTSTA
+      data_type: string
+    - name: /BIC/ZRANGSTA
+      data_type: string
+    - name: PRICE_MAT
+      data_type: float
+    - name: /BIC/ZCDSVCSTS
+      data_type: string
+    - name: /BIC/ZCONLFLG
+      data_type: string
+    - name: /BIC/ZCTPRJQTY
+      data_type: float
+    - name: /BIC/ZCWPRJQTY
+      data_type: float
+    - name: /BIC/ZCBSBAND
+      data_type: string
+    - name: /BIC/ZCFRZFROM
+      data_type: date
+    - name: /BIC/ZCFRZTO
+      data_type: date
+    - name: /BIC/ZKOUAVCNT
+      data_type: int
+    - name: /BIC/ZKPQAVCNT
+      data_type: int
+    - name: /BIC/ZKOUEXCNT
+      data_type: int
+    - name: /BIC/ZKPQEVCNT
+      data_type: int
+    - name: FISCPER
+      data_type: string
+    - name: CALMONTH
+      data_type: string
+    - name: FISCVARNT
+      data_type: string
+    - name: DISMM
+      data_type: string
+    - name: MRP_CONTRL
+      data_type: string
+    - name: FRE_SELCLS
+      data_type: string
+    - name: /BIC/ZCLSDATE
+      data_type: date
+    - name: /BIC/ZSTSLVEND
+      data_type: string
+    - name: /BIC/ZDCSLVEND
+      data_type: string
+  - name: azsalstkw2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMP_CODE
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: FISCPER
+      data_type: string
+    - name: FISCVARNT
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: STAT_CURR
+      data_type: string
+    - name: VENDOR
+      data_type: string
+    - name: /BIC/ZCVENDPCK
+      data_type: string
+    - name: /BIC/ZMMSTA
+      data_type: string
+    - name: /BIC/ZCROUTE
+      data_type: string
+    - name: /BIC/ZNSTKFLG
+      data_type: string
+    - name: /BIC/ZCRANGED
+      data_type: string
+    - name: /BIC/ZCSTOCKED
+      data_type: string
+    - name: /BIC/ZCWEBOS
+      data_type: string
+    - name: /BIC/ZCPROJOS
+      data_type: string
+    - name: /BIC/ZCOUNITOS
+      data_type: string
+    - name: /BIC/ZCREPLCED
+      data_type: string
+    - name: /BIC/ZBILFLAG
+      data_type: string
+    - name: RT_VENDP
+      data_type: string
+    - name: /BIC/ZCMINBM
+      data_type: string
+    - name: /BIC/ZSITE_VEN
+      data_type: string
+    - name: PURCH_ORG
+      data_type: string
+    - name: /BIC/ZIKFGTR
+      data_type: string
+    - name: /BIC/ZCUNIGTR
+      data_type: string
+    - name: /BIC/ZVMSTA_10
+      data_type: string
+    - name: /BIC/ZVMSTA_20
+      data_type: string
+    - name: /BIC/ZVMSTA_40
+      data_type: string
+    - name: /BIC/ZCASSGR10
+      data_type: string
+    - name: /BIC/ZCASSGR20
+      data_type: string
+    - name: /BIC/ZCASSGR40
+      data_type: string
+    - name: /BIC/ZLISTSTA
+      data_type: string
+    - name: /BIC/ZRANGSTA
+      data_type: string
+    - name: /BIC/ZCDSVCSTS
+      data_type: string
+    - name: /BIC/ZCONLFLG
+      data_type: string
+    - name: /BIC/ZCBSBAND
+      data_type: string
+    - name: /BIC/ZCFRZFROM
+      data_type: date
+    - name: /BIC/ZCFRZTO
+      data_type: date
+    - name: DISMM
+      data_type: string
+    - name: MRP_CONTRL
+      data_type: string
+    - name: FRE_SELCLS
+      data_type: string
+    - name: /BIC/ZCLSDATE
+      data_type: date
+    - name: /BIC/ZSTSLVEND
+      data_type: string
+    - name: /BIC/ZDCSLVEND
+      data_type: string
+    - name: /BIC/ZKCOSTPRC
+      data_type: float
+    - name: CP_SPRICE
+      data_type: float
+    - name: NET_VAL_S
+      data_type: float
+    - name: QUANT_B
+      data_type: float
+    - name: COST_VAL_S
+      data_type: float
+    - name: /BIC/ZGROSSMAR
+      data_type: float
+    - name: /BIC/ZKALLSTKQ
+      data_type: float
+    - name: /BIC/ZKALLSTKV
+      data_type: float
+    - name: /BIC/ZSTKXDISQ
+      data_type: float
+    - name: /BIC/ZSTKXDISV
+      data_type: float
+    - name: /BIC/ZKUNSTKQ
+      data_type: float
+    - name: /BIC/ZKUNSTKV
+      data_type: float
+    - name: /BIC/ZDISSTKQT
+      data_type: float
+    - name: /BIC/ZDISSTKVA
+      data_type: float
+    - name: /BIC/ZRESSTKQT
+      data_type: float
+    - name: /BIC/ZRESSTKVA
+      data_type: float
+    - name: /BIC/ZKITRNSTQ
+      data_type: float
+    - name: /BIC/ZKITRNSTV
+      data_type: float
+    - name: /BIC/ZKITRASTQ
+      data_type: float
+    - name: /BIC/ZKITRASTV
+      data_type: float
+    - name: FRE_MINSTK
+      data_type: float
+    - name: /BIC/ZCDLCVAL
+      data_type: float
+    - name: /BIC/ZKMAXSTK
+      data_type: float
+    - name: /BIC/ZCAPCVAL
+      data_type: float
+    - name: /BIC/ZKTRGSTK
+      data_type: float
+    - name: /BIC/ZKTRGVAL
+      data_type: float
+    - name: /BIC/ZAWSRVAL
+      data_type: float
+    - name: /BIC/ZAWSCVAL
+      data_type: float
+    - name: /BIC/ZAWSQUAN
+      data_type: float
+    - name: /BIC/ZAWSCOVER
+      data_type: float
+    - name: /BIC/ZCOGS52WK
+      data_type: float
+    - name: /BIC/ZPROJQTY
+      data_type: float
+    - name: /BIC/ZWEBTLRNC
+      data_type: float
+    - name: /BIC/ZKPORDSTQ
+      data_type: float
+    - name: /BIC/ZDCBOHQT
+      data_type: float
+    - name: /BIC/ZDCBOHVA
+      data_type: float
+    - name: /BIC/ZRCCBOHQT
+      data_type: float
+    - name: /BIC/ZRCCBOHVA
+      data_type: float
+    - name: /BIC/ZDCFSTKQT
+      data_type: float
+    - name: /BIC/ZDCFSTKVA
+      data_type: float
+    - name: /BIC/ZFRANGED
+      data_type: double
+    - name: /BIC/ZFSTOCKD
+      data_type: double
+    - name: /BIC/ZFPROJEC
+      data_type: double
+    - name: /BIC/ZFWEBAEC
+      data_type: double
+    - name: /BIC/ZFPROJOS
+      data_type: double
+    - name: /BIC/ZFWEBOS
+      data_type: double
+    - name: /BIC/ZFOUNITEC
+      data_type: double
+    - name: /BIC/ZFOUNITOS
+      data_type: double
+    - name: /BIC/ZSTOREASQ
+      data_type: float
+    - name: /BIC/ZSTOREASV
+      data_type: float
+    - name: /BIC/ZLMATSTKQ
+      data_type: float
+    - name: /BIC/ZPR_PRICE
+      data_type: float
+    - name: /BIC/ZMD_PRICE
+      data_type: float
+    - name: /BIC/ZKSTKPDQ
+      data_type: float
+    - name: /BIC/ZKSTKPDV
+      data_type: float
+    - name: /BIC/ZKSTKPOQ
+      data_type: float
+    - name: /BIC/ZKSTKPOV
+      data_type: float
+    - name: /BIC/ZKSTKSQ
+      data_type: float
+    - name: /BIC/ZKSTKSV
+      data_type: float
+    - name: /BIC/ZDCLCOST
+      data_type: float
+    - name: /BIC/ZMDPRCD20
+      data_type: float
+    - name: /BIC/ZPRPRCD20
+      data_type: float
+    - name: /BIC/ZRTPRCD20
+      data_type: float
+    - name: /BIC/ZMDPRCD40
+      data_type: float
+    - name: /BIC/ZPRPRCD40
+      data_type: float
+    - name: /BIC/ZRTPRCD40
+      data_type: float
+    - name: PRICE_MAT
+      data_type: float
+    - name: /BIC/ZCTPRJQTY
+      data_type: float
+    - name: /BIC/ZCWPRJQTY
+      data_type: float
+    - name: /BIC/ZKOUAVCNT
+      data_type: int
+    - name: /BIC/ZKPQAVCNT
+      data_type: int
+    - name: /BIC/ZKOUEXCNT
+      data_type: int
+    - name: /BIC/ZKPQEVCNT
+      data_type: int
+    - name: /BIC/ZKOUEXSM
+      data_type: int
+    - name: /BIC/ZKPREXSM
+      data_type: int
+    - name: /BIC/ZKOUAVSM
+      data_type: int
+    - name: /BIC/ZKPRAVSM
+      data_type: int
+  - name: cancelled_orders
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CREATEDON2
+      data_type: string
+    - name: CH_ON2
+      data_type: string
+    - name: BILL_DATE2
+      data_type: string
+    - name: fCreatedOrders
+      data_type: int
+    - name: fCancelledOrders
+      data_type: int
+    - name: fRealisedOrders
+      data_type: int
+    - name: Price_Override_Label_ZPRCOVR_Text
+      data_type: string
+    - name: Sales_Office_0SALES_OFF_Text
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT_Text
+      data_type: string
+    - name: Route_0ROUTE_Text
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ_Text
+      data_type: string
+    - name: Site_0PLANT_Text
+      data_type: string
+    - name: Item_category_0ITEM_CATEG_Text
+      data_type: string
+    - name: Doc_Type_of_follow_o_ZDOCTYPE_Text
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE_Text
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE
+      data_type: string
+    - name: DOC_NUMBER
+      data_type: string
+    - name: Item_0S_ORD_ITEM
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: CALDAY
+      data_type: string
+    - name: Site_0PLANT
+      data_type: string
+    - name: DOC_CURRCY
+      data_type: string
+    - name: SOLD_TO
+      data_type: string
+    - name: SHIP_TO
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN
+      data_type: string
+    - name: SHIP_POINT
+      data_type: string
+    - name: Created_on_0CREATEDON
+      data_type: string
+    - name: Sales_Office_0SALES_OFF
+      data_type: string
+    - name: RT_LOCATIO
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT
+      data_type: string
+    - name: Item_category_0ITEM_CATEG
+      data_type: string
+    - name: Article_0MATERIAL
+      data_type: string
+    - name: _BIC_ZZPROMCD
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ
+      data_type: string
+    - name: BILL_NUM
+      data_type: string
+    - name: Billing_doc__date_0BILL_DATE
+      data_type: string
+    - name: _BIC_ZBILLDATE
+      data_type: string
+    - name: Item_Status_Flag_ZITEMFLG
+      data_type: string
+    - name: _BIC_ZORDERFLG
+      data_type: string
+    - name: DELIV_NUMB
+      data_type: string
+    - name: Delivery_Status_0DLV_STS
+      data_type: string
+    - name: Requested_deliv_date_0DSDEL_DATE
+      data_type: string
+    - name: Conf__Delivery_Date_0CONF_DATE
+      data_type: string
+    - name: Changed_on_0CH_ON
+      data_type: string
+    - name: _BIC_ZCUST_TYP
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE
+      data_type: string
+    - name: Qty_in_Base_UoM
+      data_type: string
+    - name: NET_VALUE
+      data_type: string
+    - name: TAX_AMOUNT
+      data_type: string
+    - name: INV_QTY
+      data_type: string
+    - name: NETVAL_INV
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: SALES_UNIT
+      data_type: string
+    - name: DOCTYPE
+      data_type: string
+    - name: RT_TAXCODE
+      data_type: string
+    - name: TAX_VALUE
+      data_type: string
+    - name: DLV_STSO
+      data_type: string
+    - name: LST_A_GD
+      data_type: string
+    - name: PLD_GI_DTE
+      data_type: string
+    - name: CONF_QTY
+      data_type: string
+    - name: REQU_QTY
+      data_type: string
+    - name: DLV_QTY
+      data_type: string
+    - name: Reference_Sales_Doc__ZREFDOCNO
+      data_type: string
+    - name: _BIC_ZREFDCITM
+      data_type: string
+    - name: Rejection_status_0REJECTN_ST
+      data_type: string
+    - name: Actual_Delivery_Date_0ACT_DL_DTE
+      data_type: string
+    - name: LST_A_DD
+      data_type: string
+    - name: LW_GISTS
+      data_type: string
+    - name: ITEM_DEL
+      data_type: string
+    - name: _BIC_ZBSARK
+      data_type: string
+    - name: Route_0ROUTE
+      data_type: string
+    - name: Reason_for_order_0ORD_REASON
+      data_type: string
+    - name: _BIC_ZOUTBASE
+      data_type: string
+    - name: Order_Quantiy__Canx
+      data_type: string
+    - name: Cost__Canx
+      data_type: string
+    - name: GN_R3_SSY
+      data_type: string
+    - name: _BIC_ZUEPOS
+      data_type: string
+    - name: Net_Value_in_OpCo_Cu
+      data_type: string
+    - name: _BIC_ZTAXVALOC
+      data_type: string
+    - name: OPCO_Currency
+      data_type: string
+    - name: _BIC_ZBILFLAG
+      data_type: string
+    - name: NUMERATOR
+      data_type: string
+    - name: DENOMINTR
+      data_type: string
+    - name: _BIC_ZEXCHRAT
+      data_type: string
+    - name: _BIC_ZKPRICEDC
+      data_type: string
+    - name: _BIC_ZKPRICEOC
+      data_type: string
+    - name: Calculated_Cost_DC
+      data_type: string
+    - name: _BIC_ZKCOSTOC
+      data_type: string
+    - name: ATG_Order_No_ZZORDNO
+      data_type: string
+    - name: _BIC_ZZINSTALL
+      data_type: string
+    - name: _BIC_ZZCOMPROD
+      data_type: string
+    - name: _BIC_ZZSURVEY
+      data_type: string
+    - name: _BIC_ZZACTION
+      data_type: string
+    - name: _BIC_ZZREASON
+      data_type: string
+    - name: _BIC_ZZPRCOVR
+      data_type: string
+    - name: _BIC_ZZDZ001
+      data_type: string
+    - name: _BIC_ZZDZZ01
+      data_type: string
+    - name: _BIC_ZQUANT_W
+      data_type: string
+    - name: _BIC_ZWEXPM
+      data_type: string
+    - name: _BIC_ZKMATWGHT
+      data_type: string
+    - name: _BIC_ZKVALEURO
+      data_type: string
+    - name: UNIT_OF_WT
+      data_type: string
+    - name: NET_WEIGHT
+      data_type: string
+    - name: DEL_BLOCK
+      data_type: string
+    - name: _BIC_ZIKFGTR
+      data_type: string
+    - name: _BIC_ZCUNIGTR
+      data_type: string
+    - name: Ranging_Status_ZRANGSTA
+      data_type: string
+    - name: _BIC_ZBRAND
+      data_type: string
+    - name: POSTAL_CD
+      data_type: string
+    - name: _BIC_ZTMORDPLC
+      data_type: string
+    - name: _BIC_ZTMPROMSD
+      data_type: string
+    - name: _BIC_ZTMPROMST
+      data_type: string
+    - name: _BIC_ZTMSTSCHG
+      data_type: string
+    - name: _BIC_ZTMREDYCL
+      data_type: string
+    - name: _BIC_ZTMDELVRD
+      data_type: string
+    - name: _BIC_ZSTFLAG
+      data_type: string
+    - name: _BIC_ZDLVGRP
+      data_type: string
+    - name: _BIC_ZCURRSTS
+      data_type: string
+    - name: _BIC_ZUSERID
+      data_type: string
+    - name: _BIC_ZKITEMCLC
+      data_type: string
+    - name: _BIC_ZKITEMOOS
+      data_type: string
+    - name: _BIC_ZKMINCLC
+      data_type: string
+    - name: _BIC_ZKMINPCK
+      data_type: string
+    - name: _BIC_ZORDDATE
+      data_type: string
+    - name: _BIC_ZORDTIME
+      data_type: string
+    - name: _BIC_ZKMINDLV
+      data_type: string
+    - name: _BIC_ZCOTIMFLG
+      data_type: string
+    - name: _BIC_ZKMINRDY
+      data_type: string
+    - name: CREATEDBY
+      data_type: string
+    - name: creation_date_ZFDDAT
+      data_type: string
+    - name: _BIC_ZDOCTYPE
+      data_type: string
+    - name: _BIC_ZDOCNUM
+      data_type: string
+    - name: _BIC_ZCOPPID
+      data_type: string
+    - name: _BIC_ZCDCMORD
+      data_type: string
+    - name: _BIC_ZCREFUSER
+      data_type: string
+    - name: _BIC_ZTERM
+      data_type: string
+    - name: CALMONTH
+      data_type: string
+    - name: EANUPC
+      data_type: string
+    - name: Article_0MATERIAL_Text
+      data_type: string
+  - name: created_orders
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order_Quantiy__Created
+      data_type: int
+    - name: CREATEDON2
+      data_type: string
+    - name: CH_ON2
+      data_type: string
+    - name: BILL_DATE2
+      data_type: string
+    - name: fCreatedOrders
+      data_type: int
+    - name: fCancelledOrders
+      data_type: int
+    - name: fRealisedOrders
+      data_type: int
+    - name: Price_Override_Label_ZPRCOVR_Text
+      data_type: string
+    - name: Sales_Office_0SALES_OFF_Text
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT_Text
+      data_type: string
+    - name: Route_0ROUTE_Text
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ_Text
+      data_type: string
+    - name: Site_0PLANT_Text
+      data_type: string
+    - name: Item_category_0ITEM_CATEG_Text
+      data_type: string
+    - name: Doc_Type_of_follow_o_ZDOCTYPE_Text
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE_Text
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE
+      data_type: string
+    - name: DOC_NUMBER
+      data_type: string
+    - name: Item_0S_ORD_ITEM
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: CALDAY
+      data_type: string
+    - name: Site_0PLANT
+      data_type: string
+    - name: DOC_CURRCY
+      data_type: string
+    - name: SOLD_TO
+      data_type: string
+    - name: SHIP_TO
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN
+      data_type: string
+    - name: SHIP_POINT
+      data_type: string
+    - name: Created_on_0CREATEDON
+      data_type: string
+    - name: Sales_Office_0SALES_OFF
+      data_type: string
+    - name: RT_LOCATIO
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT
+      data_type: string
+    - name: Item_category_0ITEM_CATEG
+      data_type: string
+    - name: Article_0MATERIAL
+      data_type: string
+    - name: _BIC_ZZPROMCD
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ
+      data_type: string
+    - name: BILL_NUM
+      data_type: string
+    - name: Billing_doc__date_0BILL_DATE
+      data_type: string
+    - name: _BIC_ZBILLDATE
+      data_type: string
+    - name: Item_Status_Flag_ZITEMFLG
+      data_type: string
+    - name: _BIC_ZORDERFLG
+      data_type: string
+    - name: DELIV_NUMB
+      data_type: string
+    - name: Delivery_Status_0DLV_STS
+      data_type: string
+    - name: Requested_deliv_date_0DSDEL_DATE
+      data_type: string
+    - name: Conf__Delivery_Date_0CONF_DATE
+      data_type: string
+    - name: _BIC_ZCUST_TYP
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE
+      data_type: string
+    - name: Qty_in_Base_UoM
+      data_type: string
+    - name: NET_VALUE
+      data_type: string
+    - name: INV_QTY
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: SALES_UNIT
+      data_type: string
+    - name: DOCTYPE
+      data_type: string
+    - name: RT_TAXCODE
+      data_type: string
+    - name: TAX_VALUE
+      data_type: string
+    - name: DLV_STSO
+      data_type: string
+    - name: LST_A_GD
+      data_type: string
+    - name: PLD_GI_DTE
+      data_type: string
+    - name: CONF_QTY
+      data_type: string
+    - name: REQU_QTY
+      data_type: string
+    - name: DLV_QTY
+      data_type: string
+    - name: Reference_Sales_Doc__ZREFDOCNO
+      data_type: string
+    - name: _BIC_ZREFDCITM
+      data_type: string
+    - name: Rejection_status_0REJECTN_ST
+      data_type: string
+    - name: Actual_Delivery_Date_0ACT_DL_DTE
+      data_type: string
+    - name: LST_A_DD
+      data_type: string
+    - name: LW_GISTS
+      data_type: string
+    - name: ITEM_DEL
+      data_type: string
+    - name: _BIC_ZBSARK
+      data_type: string
+    - name: Route_0ROUTE
+      data_type: string
+    - name: Reason_for_order_0ORD_REASON
+      data_type: string
+    - name: _BIC_ZOUTBASE
+      data_type: string
+    - name: Order_Quantiy__Canx
+      data_type: string
+    - name: GN_R3_SSY
+      data_type: string
+    - name: _BIC_ZUEPOS
+      data_type: string
+    - name: Net_Value_in_OpCo_Cu
+      data_type: string
+    - name: _BIC_ZTAXVALOC
+      data_type: string
+    - name: OPCO_Currency
+      data_type: string
+    - name: _BIC_ZBILFLAG
+      data_type: string
+    - name: NUMERATOR
+      data_type: string
+    - name: DENOMINTR
+      data_type: string
+    - name: _BIC_ZEXCHRAT
+      data_type: string
+    - name: _BIC_ZKPRICEDC
+      data_type: string
+    - name: _BIC_ZKPRICEOC
+      data_type: string
+    - name: Calculated_Cost_DC
+      data_type: string
+    - name: _BIC_ZKCOSTOC
+      data_type: string
+    - name: ATG_Order_No_ZZORDNO
+      data_type: string
+    - name: _BIC_ZZINSTALL
+      data_type: string
+    - name: _BIC_ZZCOMPROD
+      data_type: string
+    - name: _BIC_ZZSURVEY
+      data_type: string
+    - name: _BIC_ZZACTION
+      data_type: string
+    - name: _BIC_ZZREASON
+      data_type: string
+    - name: _BIC_ZZPRCOVR
+      data_type: string
+    - name: _BIC_ZZDZ001
+      data_type: string
+    - name: _BIC_ZZDZZ01
+      data_type: string
+    - name: _BIC_ZQUANT_W
+      data_type: string
+    - name: _BIC_ZWEXPM
+      data_type: string
+    - name: _BIC_ZKMATWGHT
+      data_type: string
+    - name: _BIC_ZKVALEURO
+      data_type: string
+    - name: UNIT_OF_WT
+      data_type: string
+    - name: NET_WEIGHT
+      data_type: string
+    - name: DEL_BLOCK
+      data_type: string
+    - name: _BIC_ZIKFGTR
+      data_type: string
+    - name: _BIC_ZCUNIGTR
+      data_type: string
+    - name: Ranging_Status_ZRANGSTA
+      data_type: string
+    - name: _BIC_ZBRAND
+      data_type: string
+    - name: POSTAL_CD
+      data_type: string
+    - name: _BIC_ZTMORDPLC
+      data_type: string
+    - name: _BIC_ZTMPROMSD
+      data_type: string
+    - name: _BIC_ZTMPROMST
+      data_type: string
+    - name: _BIC_ZTMSTSCHG
+      data_type: string
+    - name: _BIC_ZTMREDYCL
+      data_type: string
+    - name: _BIC_ZTMDELVRD
+      data_type: string
+    - name: _BIC_ZSTFLAG
+      data_type: string
+    - name: _BIC_ZDLVGRP
+      data_type: string
+    - name: _BIC_ZCURRSTS
+      data_type: string
+    - name: _BIC_ZUSERID
+      data_type: string
+    - name: _BIC_ZKITEMCLC
+      data_type: string
+    - name: _BIC_ZKITEMOOS
+      data_type: string
+    - name: _BIC_ZKMINCLC
+      data_type: string
+    - name: _BIC_ZKMINPCK
+      data_type: string
+    - name: _BIC_ZORDDATE
+      data_type: string
+    - name: _BIC_ZORDTIME
+      data_type: string
+    - name: _BIC_ZKMINDLV
+      data_type: string
+    - name: _BIC_ZCOTIMFLG
+      data_type: string
+    - name: _BIC_ZKMINRDY
+      data_type: string
+    - name: CREATEDBY
+      data_type: string
+    - name: creation_date_ZFDDAT
+      data_type: string
+    - name: _BIC_ZDOCTYPE
+      data_type: string
+    - name: _BIC_ZDOCNUM
+      data_type: string
+    - name: _BIC_ZCOPPID
+      data_type: string
+    - name: _BIC_ZCDCMORD
+      data_type: string
+    - name: _BIC_ZCREFUSER
+      data_type: string
+    - name: _BIC_ZTERM
+      data_type: string
+    - name: CALMONTH
+      data_type: string
+    - name: EANUPC
+      data_type: string
+    - name: Article_0MATERIAL_Text
+      data_type: string
+  - name: realised_orders
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Cost__Realised
+      data_type: string
+    - name: CREATEDON2
+      data_type: string
+    - name: CH_ON2
+      data_type: string
+    - name: BILL_DATE2
+      data_type: string
+    - name: fCreatedOrders
+      data_type: int
+    - name: fCancelledOrders
+      data_type: int
+    - name: fRealisedOrders
+      data_type: int
+    - name: Price_Override_Label_ZPRCOVR_Text
+      data_type: string
+    - name: Sales_Office_0SALES_OFF_Text
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT_Text
+      data_type: string
+    - name: Route_0ROUTE_Text
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ_Text
+      data_type: string
+    - name: Site_0PLANT_Text
+      data_type: string
+    - name: Item_category_0ITEM_CATEG_Text
+      data_type: string
+    - name: Doc_Type_of_follow_o_ZDOCTYPE_Text
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE_Text
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE_Text
+      data_type: string
+    - name: Company_code_0COMP_CODE
+      data_type: string
+    - name: DOC_NUMBER
+      data_type: string
+    - name: Item_0S_ORD_ITEM
+      data_type: string
+    - name: RECORDMODE
+      data_type: string
+    - name: CALDAY
+      data_type: string
+    - name: Site_0PLANT
+      data_type: string
+    - name: DOC_CURRCY
+      data_type: string
+    - name: SOLD_TO
+      data_type: string
+    - name: SHIP_TO
+      data_type: string
+    - name: Distribution_Channel_0DISTR_CHAN
+      data_type: string
+    - name: SHIP_POINT
+      data_type: string
+    - name: Created_on_0CREATEDON
+      data_type: string
+    - name: Sales_Office_0SALES_OFF
+      data_type: string
+    - name: RT_LOCATIO
+      data_type: string
+    - name: Fulfilment_Route_ZCFULROUT
+      data_type: string
+    - name: Item_category_0ITEM_CATEG
+      data_type: string
+    - name: Article_0MATERIAL
+      data_type: string
+    - name: _BIC_ZZPROMCD
+      data_type: string
+    - name: Reason_for_rejection_0REASON_REJ
+      data_type: string
+    - name: BILL_NUM
+      data_type: string
+    - name: Billing_doc__date_0BILL_DATE
+      data_type: string
+    - name: _BIC_ZBILLDATE
+      data_type: string
+    - name: Item_Status_Flag_ZITEMFLG
+      data_type: string
+    - name: _BIC_ZORDERFLG
+      data_type: string
+    - name: DELIV_NUMB
+      data_type: string
+    - name: Delivery_Status_0DLV_STS
+      data_type: string
+    - name: Requested_deliv_date_0DSDEL_DATE
+      data_type: string
+    - name: Conf__Delivery_Date_0CONF_DATE
+      data_type: string
+    - name: _BIC_ZCUST_TYP
+      data_type: string
+    - name: Sales_doc__type_0DOC_TYPE
+      data_type: string
+    - name: Qty_in_Base_UoM
+      data_type: string
+    - name: NET_VALUE
+      data_type: string
+    - name: TAX_AMOUNT
+      data_type: string
+    - name: INV_QTY
+      data_type: string
+    - name: NETVAL_INV
+      data_type: string
+    - name: BASE_UOM
+      data_type: string
+    - name: SALES_UNIT
+      data_type: string
+    - name: Billing_Qty_in_BOM
+      data_type: string
+    - name: DOCTYPE
+      data_type: string
+    - name: RT_TAXCODE
+      data_type: string
+    - name: TAX_VALUE
+      data_type: string
+    - name: DLV_STSO
+      data_type: string
+    - name: LST_A_GD
+      data_type: string
+    - name: PLD_GI_DTE
+      data_type: string
+    - name: CONF_QTY
+      data_type: string
+    - name: REQU_QTY
+      data_type: string
+    - name: DLV_QTY
+      data_type: string
+    - name: Reference_Sales_Doc__ZREFDOCNO
+      data_type: string
+    - name: _BIC_ZREFDCITM
+      data_type: string
+    - name: Rejection_status_0REJECTN_ST
+      data_type: string
+    - name: Actual_Delivery_Date_0ACT_DL_DTE
+      data_type: string
+    - name: LST_A_DD
+      data_type: string
+    - name: LW_GISTS
+      data_type: string
+    - name: ITEM_DEL
+      data_type: string
+    - name: _BIC_ZBSARK
+      data_type: string
+    - name: Route_0ROUTE
+      data_type: string
+    - name: Reason_for_order_0ORD_REASON
+      data_type: string
+    - name: _BIC_ZOUTBASE
+      data_type: string
+    - name: Cost__Canx
+      data_type: string
+    - name: GN_R3_SSY
+      data_type: string
+    - name: _BIC_ZUEPOS
+      data_type: string
+    - name: Net_Value_in_OpCo_Cu
+      data_type: string
+    - name: _BIC_ZTAXVALOC
+      data_type: string
+    - name: OPCO_Currency
+      data_type: string
+    - name: _BIC_ZBILFLAG
+      data_type: string
+    - name: NUMERATOR
+      data_type: string
+    - name: DENOMINTR
+      data_type: string
+    - name: _BIC_ZEXCHRAT
+      data_type: string
+    - name: _BIC_ZKPRICEDC
+      data_type: string
+    - name: _BIC_ZKPRICEOC
+      data_type: string
+    - name: Calculated_Cost_DC
+      data_type: string
+    - name: _BIC_ZKCOSTOC
+      data_type: string
+    - name: ATG_Order_No_ZZORDNO
+      data_type: string
+    - name: _BIC_ZZINSTALL
+      data_type: string
+    - name: _BIC_ZZCOMPROD
+      data_type: string
+    - name: _BIC_ZZSURVEY
+      data_type: string
+    - name: _BIC_ZZACTION
+      data_type: string
+    - name: _BIC_ZZREASON
+      data_type: string
+    - name: _BIC_ZZPRCOVR
+      data_type: string
+    - name: _BIC_ZZDZ001
+      data_type: string
+    - name: _BIC_ZZDZZ01
+      data_type: string
+    - name: _BIC_ZQUANT_W
+      data_type: string
+    - name: _BIC_ZWEXPM
+      data_type: string
+    - name: _BIC_ZKMATWGHT
+      data_type: string
+    - name: _BIC_ZKVALEURO
+      data_type: string
+    - name: UNIT_OF_WT
+      data_type: string
+    - name: NET_WEIGHT
+      data_type: string
+    - name: DEL_BLOCK
+      data_type: string
+    - name: _BIC_ZIKFGTR
+      data_type: string
+    - name: _BIC_ZCUNIGTR
+      data_type: string
+    - name: Ranging_Status_ZRANGSTA
+      data_type: string
+    - name: _BIC_ZBRAND
+      data_type: string
+    - name: POSTAL_CD
+      data_type: string
+    - name: _BIC_ZTMORDPLC
+      data_type: string
+    - name: _BIC_ZTMPROMSD
+      data_type: string
+    - name: _BIC_ZTMPROMST
+      data_type: string
+    - name: _BIC_ZTMSTSCHG
+      data_type: string
+    - name: _BIC_ZTMREDYCL
+      data_type: string
+    - name: _BIC_ZTMDELVRD
+      data_type: string
+    - name: _BIC_ZSTFLAG
+      data_type: string
+    - name: _BIC_ZDLVGRP
+      data_type: string
+    - name: _BIC_ZCURRSTS
+      data_type: string
+    - name: _BIC_ZUSERID
+      data_type: string
+    - name: _BIC_ZKITEMCLC
+      data_type: string
+    - name: _BIC_ZKITEMOOS
+      data_type: string
+    - name: _BIC_ZKMINCLC
+      data_type: string
+    - name: _BIC_ZKMINPCK
+      data_type: string
+    - name: _BIC_ZORDDATE
+      data_type: string
+    - name: _BIC_ZORDTIME
+      data_type: string
+    - name: _BIC_ZKMINDLV
+      data_type: string
+    - name: _BIC_ZCOTIMFLG
+      data_type: string
+    - name: _BIC_ZKMINRDY
+      data_type: string
+    - name: CREATEDBY
+      data_type: string
+    - name: creation_date_ZFDDAT
+      data_type: string
+    - name: _BIC_ZDOCTYPE
+      data_type: string
+    - name: _BIC_ZDOCNUM
+      data_type: string
+    - name: _BIC_ZCOPPID
+      data_type: string
+    - name: _BIC_ZCDCMORD
+      data_type: string
+    - name: _BIC_ZCREFUSER
+      data_type: string
+    - name: _BIC_ZTERM
+      data_type: string
+    - name: CALMONTH
+      data_type: string
+    - name: EANUPC
+      data_type: string
+    - name: Article_0MATERIAL_Text
+      data_type: string
+  - name: tvendor
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: VendorCode
+      data_type: string
+    - name: VendorName
+      data_type: string

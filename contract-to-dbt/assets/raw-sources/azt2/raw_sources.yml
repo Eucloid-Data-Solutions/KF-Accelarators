@@ -1,0 +1,193 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: azt2
+  database: native_gcp
+  meta:
+    source_system: AZT2
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: azt2_delivery_options
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Proposed delivery type
+      data_type: string
+    - name: Proposed store transport type
+      data_type: string
+    - name: Delivery options date
+      data_type: string
+    - name: Proposed delivery date
+      data_type: string
+    - name: Proposed pricelist name
+      data_type: string
+    - name: Proposed price
+      data_type: string
+    - name: Standard price
+      data_type: string
+    - name: Casto cost
+      data_type: string
+    - name: Delivery zone
+      data_type: string
+    - name: Distance in km
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: azt2_events
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Status
+      data_type: int
+    - name: Event type
+      data_type: int
+    - name: Event date
+      data_type: string
+    - name: Delivery type
+      data_type: int
+    - name: Transport type
+      data_type: int
+    - name: Roadcard number
+      data_type: string
+    - name: Changed At
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: azt2_extra_notes_to_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Note
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: azt2_main_file
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Warehouse code
+      data_type: string
+    - name: Region code
+      data_type: string
+    - name: Status
+      data_type: int
+    - name: Created date and time
+      data_type: string
+    - name: Delivery type
+      data_type: int
+    - name: Store transport type
+      data_type: int
+    - name: Order channel
+      data_type: int
+    - name: Is pay on delivery
+      data_type: string
+    - name: 'Delivery Address: City'
+      data_type: string
+    - name: 'Delivery Address: Street'
+      data_type: string
+    - name: 'Delivery Address: PostCode'
+      data_type: string
+    - name: 'Delivery Address: HouseNumber'
+      data_type: string
+    - name: 'Delivery Address: FlatNumber'
+      data_type: string
+    - name: Changed At
+      data_type: string
+    - name: Delivery date
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: azt2_notes_to_delivery
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Note creation date
+      data_type: string
+    - name: Note body
+      data_type: string
+    - name: Note reason
+      data_type: string
+    - name: Is Sms
+      data_type: string
+    - name: Is Alert
+      data_type: string
+    - name: Is System note
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: azt2_parcels
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Parcel number
+      data_type: string
+    - name: Parcel type
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: Parcel weight
+      data_type: string
+    - name: Changed At
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: azt2_payment_data
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Order number
+      data_type: string
+    - name: Delivery group
+      data_type: string
+    - name: Warehouse code
+      data_type: string
+    - name: Is possible to issue
+      data_type: string
+    - name: Is fiscalised
+      data_type: string
+    - name: Is advanced payment collected
+      data_type: string
+    - name: Changed At
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

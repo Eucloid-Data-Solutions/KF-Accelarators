@@ -1,0 +1,47 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: cheetahloyalty
+  database: native_gcp
+  meta:
+    source_system: CheetahLoyalty
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: cheetah_loyalty_coupons
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cheetah_loyalty_members
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cheetah_loyalty_points
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cheetah_loyalty_cev_reissued
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

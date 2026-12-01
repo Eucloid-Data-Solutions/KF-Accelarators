@@ -1,0 +1,152 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: seamlesspaymentsdatabase
+  database: native_gcp
+  meta:
+    source_system: SeamlessPaymentsDatabase
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: pos_trn_post
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+  - name: pos_trn_post_bf_customer
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+  - name: pos_trn_post_bf
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+  - name: pos_trn_post_bf_rp_beta
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+  - name: pos_trn_post_bf_modifier
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+  - name: pos_trn_post_bf_return
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+  - name: pos_trn_post_historical
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string

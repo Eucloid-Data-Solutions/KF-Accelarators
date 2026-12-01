@@ -1,0 +1,525 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdfr_staticsource
+  database: native_gcp
+  meta:
+    source_system: StaticSource
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: dim_prod_hierarchy_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Version
+      data_type: int
+    - name: "Id March\xE9"
+      data_type: string
+    - name: "March\xE9"
+      data_type: string
+    - name: "Id Groupe march\xE9"
+      data_type: string
+    - name: "Groupe march\xE9"
+      data_type: string
+    - name: "Id cat\xE9gorie"
+      data_type: string
+    - name: Categorie
+      data_type: string
+    - name: Id subcat
+      data_type: string
+    - name: Sub Cat
+      data_type: string
+    - name: Id subsubcat
+      data_type: string
+    - name: SubSub Category
+      data_type: string
+    - name: Id Brick
+      data_type: string
+    - name: Brick ( commun structure Easier )
+      data_type: string
+  - name: bdfr_site_transcodification
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BDFRSiteCode
+      data_type: string
+    - name: EasierSiteCode
+      data_type: string
+    - name: SiteName
+      data_type: string
+    - name: SiteDetailedName
+      data_type: string
+    - name: SiteRegion
+      data_type: string
+    - name: SiteStatus
+      data_type: string
+    - name: BannerCode
+      data_type: string
+- name: bdib_staticsource
+  database: native_gcp
+  meta:
+    source_system: StaticSource
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: bdib_11k_file
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sap file
+      data_type: string
+    - name: ES
+      data_type: string
+    - name: PT
+      data_type: string
+  - name: bdib_mirakl_code
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Mirakl Brick Category Code
+      data_type: int
+    - name: Kingfisher Brick Category Code
+      data_type: int
+    - name: Category Code
+      data_type: int
+    - name: Sub Category Code
+      data_type: int
+    - name: Sub Sub Category Code
+      data_type: int
+    - name: Brick Description - English
+      data_type: string
+    - name: Brick Description - French
+      data_type: string
+    - name: Brick Description - Spanish
+      data_type: string
+    - name: Brick Description - Portuguese
+      data_type: string
+    - name: SubSub Category Description - English
+      data_type: string
+    - name: SubSub Category Description - French
+      data_type: string
+    - name: SubSub Category Description - Spanish
+      data_type: string
+    - name: SubSub Category Description - Portuguese
+      data_type: string
+    - name: Sub Category Description - English
+      data_type: string
+    - name: Sub Category Description - French
+      data_type: string
+    - name: Sub Category Description - Spanish
+      data_type: string
+    - name: Sub Category Description - Portuguese
+      data_type: string
+    - name: Category Description - English
+      data_type: string
+    - name: Category Description - French
+      data_type: string
+    - name: Category Description - Spanish
+      data_type: string
+    - name: Category Description - Portuguese
+      data_type: string
+- name: bdro_staticsource
+  database: native_gcp
+  meta:
+    source_system: StaticSource
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: bdro_region_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SAPSiteRegionName
+      data_type: string
+    - name: SemanticRegionName
+      data_type: string
+    - name: CompanyCode
+      data_type: string
+    - name: BannerCode
+      data_type: string
+- name: bqui_staticsource
+  database: native_gcp
+  meta:
+    source_system: StaticSource
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: bqui_historical_transactions
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+- name: staticsource
+  database: native_gcp
+  meta:
+    source_system: StaticSource
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: customer_account_sap_id
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CustomerAccountSapId
+      data_type: bigint
+  - name: budget_monthly
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: budget_weekly
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: calendar_impact
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: dim_assortment_grade_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AG
+      data_type: string
+    - name: Language
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: GradeGroup
+      data_type: string
+    - name: PurchaseOrganisationKey
+      data_type: string
+  - name: dim_banner
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MarketGroup
+      data_type: string
+    - name: Market
+      data_type: string
+    - name: BannerDisplayName
+      data_type: string
+    - name: SubBannerDisplayName
+      data_type: string
+    - name: CompanyCode
+      data_type: string
+    - name: CompanyName
+      data_type: string
+    - name: PurchasingOrganisationKey
+      data_type: string
+    - name: PurchasingOrganisationName
+      data_type: string
+    - name: SalesOrganisationKey
+      data_type: string
+    - name: SalesOrganisationName
+      data_type: string
+    - name: BannerCode
+      data_type: string
+    - name: BannerName
+      data_type: string
+    - name: SubBannerCode
+      data_type: string
+    - name: SubBannerName
+      data_type: string
+    - name: RandomSourceSystem1SalesOrg
+      data_type: string
+    - name: ApexBannerCode
+      data_type: string
+  - name: dim_po_doc_type_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PurchasingDocumentType
+      data_type: string
+    - name: OrderType
+      data_type: string
+    - name: POGrouping
+      data_type: string
+    - name: PurchasingDocumentDescriptionGroup
+      data_type: string
+  - name: dim_route_to_market_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OrgA
+      data_type: string
+    - name: RouteProfile
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: RTM
+      data_type: string
+    - name: RTMGroup
+      data_type: string
+  - name: dim_sfx_dc_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LifeCycleStatus
+      data_type: string
+    - name: DC10_Value
+      data_type: string
+    - name: DC10_Description
+      data_type: string
+  - name: dim_top_product_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ArticleNumber
+      data_type: string
+    - name: Rank
+      data_type: int
+    - name: TopProductFlag
+      data_type: string
+    - name: PurchasingOrganisationKey
+      data_type: string
+  - name: fulfilment_route_reference
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: historical_tradepoint_cards
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CardNumber
+      data_type: string
+    - name: CustomerAccountSapId
+      data_type: string
+    - name: CardType
+      data_type: string
+    - name: CardStatus
+      data_type: string
+  - name: iso_language_key
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: 639_1_code
+      data_type: string
+    - name: language_name
+      data_type: string
+  - name: lat_long
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SiteCode
+      data_type: string
+    - name: Longitude
+      data_type: double
+    - name: Latitude
+      data_type: double
+  - name: leading_super_category_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CategoryNameCode
+      data_type: string
+    - name: LeadingCategoryName
+      data_type: string
+    - name: SuperCategoryName
+      data_type: string
+    - name: LanguageIndicator
+      data_type: string
+  - name: product_seasonality
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SubCategoryName
+      data_type: string
+    - name: Seasonality
+      data_type: string
+    - name: SubCategoryCode
+      data_type: string
+  - name: sbo_jdv_code_retour_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ReturnCode
+      data_type: smallint
+    - name: ReturnReason
+      data_type: string
+  - name: sfx_fascia
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotId
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: SalesOrderPlatformId
+      data_type: string
+    - name: CreatedDateTime
+      data_type: string
+    - name: UpdatedDateTime
+      data_type: string
+    - name: SystemBatchJobId
+      data_type: string
+    - name: SalesOrderPlatformGroupId
+      data_type: string
+    - name: CurrentFlag
+      data_type: string
+    - name: DeletedFlag
+      data_type: string
+    - name: SalesOrderPlatform
+      data_type: string
+    - name: Slot
+      data_type: int
+    - name: Submission
+      data_type: int
+  - name: seller_name
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SellerName
+      data_type: string
+    - name: SellerDescription
+      data_type: string
+  - name: selling_hierarchy_temp_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Project
+      data_type: string
+    - name: CATID
+      data_type: string
+    - name: Document Name
+      data_type: string
+    - name: EANs
+      data_type: string
+    - name: Primary Classification
+      data_type: string
+    - name: Level 1
+      data_type: string
+    - name: Level 2
+      data_type: string
+    - name: Level 3
+      data_type: string
+    - name: Level 4
+      data_type: string
+    - name: Level 5
+      data_type: string
+    - name: Canonical Folder
+      data_type: string
+    - name: Agent Only
+      data_type: boolean
+  - name: comerzzia_store_go_live
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: StoreCode
+      data_type: string
+    - name: TestDate
+      data_type: date
+    - name: LiveDate
+      data_type: date
+    - name: BannerCode
+      data_type: string
+  - name: cronis_client_type
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: Denumire
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: cronis_tender_type
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Cod
+      data_type: string
+    - name: Denumire
+      data_type: string
+    - name: Description
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: ecc_legacy_article_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LocalArticleID
+      data_type: int
+    - name: SAPArticleID
+      data_type: int
+  - name: ecc_legacy_vendor_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LocalVendorID
+      data_type: string
+    - name: SAPVendorID
+      data_type: string
+  - name: kingfisher_financial_years
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FinancialWeekYearStartDate
+      data_type: string
+    - name: FinancialWeekYearName
+      data_type: string
+    - name: CalendarWeekStartDate
+      data_type: string
+    - name: CalendarWeekYearName
+      data_type: string
+  - name: mbods_site_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LocalStoreName
+      data_type: string
+    - name: LocalStoreCode
+      data_type: int
+    - name: SAPStoreCode
+      data_type: string
+  - name: membership_card_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ColumnName
+      data_type: string
+    - name: SourceValue
+      data_type: string
+    - name: TargetTarget
+      data_type: string
+  - name: non_store_categorisation_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SiteCode
+      data_type: string
+    - name: SiteType
+      data_type: string
+  - name: site_code_mapping_atg
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: OLD_EXTERNAL_STORE_ID
+      data_type: string
+    - name: EXTERNAL_STORE_ID
+      data_type: string
+    - name: BANNER_CODE
+      data_type: string
+  - name: static_dim_map_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SourceSystem
+      data_type: string
+    - name: SourceValue
+      data_type: string
+    - name: TargetValue
+      data_type: int
+    - name: TargetDimension
+      data_type: string

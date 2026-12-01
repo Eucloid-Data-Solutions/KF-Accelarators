@@ -1,0 +1,33 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: lfl
+  database: native_gcp
+  meta:
+    source_system: LFL
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: lfl
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DATA_TYPE
+      data_type: string
+    - name: DATE
+      data_type: string
+    - name: $(site_column)
+      data_type: string
+    - name: LFL_N_1
+      data_type: string
+    - name: LFL_N_2
+      data_type: string
+    - name: CS_N_1
+      data_type: string
+    - name: CS_N_2
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,251 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: kbs_services
+  database: native_gcp
+  meta:
+    source_system: KBS_Services
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: atgfcstock
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FulfilmentCentre
+      data_type: string
+    - name: ArticleNumber
+      data_type: bigint
+    - name: UnitOfMeasure
+      data_type: string
+    - name: StockOnHand
+      data_type: int
+    - name: MaterialAvailabilityDate
+      data_type: timestamp
+    - name: CreatedDate
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: atgfcstockhistory
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FulfilmentCentre
+      data_type: string
+    - name: ArticleNumber
+      data_type: bigint
+    - name: MaterialAvailabilityDate
+      data_type: timestamp
+    - name: UnitOfMeasure
+      data_type: string
+    - name: StockOnHand
+      data_type: int
+    - name: CreatedDate
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: call_list
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CallListId
+      data_type: int
+    - name: CallToActionId
+      data_type: int
+    - name: ProposalStatusId
+      data_type: int
+    - name: CreatedDate
+      data_type: timestamp
+    - name: CreatedBy
+      data_type: string
+    - name: UpdatedDate
+      data_type: timestamp
+    - name: UpdatedBy
+      data_type: string
+    - name: SentForReviewDate
+      data_type: timestamp
+    - name: SentForReviewBy
+      data_type: string
+    - name: ApprovedDate
+      data_type: timestamp
+    - name: ApprovedBy
+      data_type: string
+    - name: RejectedDate
+      data_type: timestamp
+    - name: RejectedBy
+      data_type: string
+    - name: SentToSAPDate
+      data_type: timestamp
+    - name: SentToSAPBy
+      data_type: string
+    - name: RedateToDate
+      data_type: timestamp
+    - name: AltEANInstruction
+      data_type: string
+    - name: SubmissionCallListType
+      data_type: string
+    - name: SubmissionCallListTitle
+      data_type: string
+    - name: SubmissionPartnerType
+      data_type: string
+    - name: SubmissionSalesOrg
+      data_type: string
+    - name: SubmissionCallListValidToDate
+      data_type: timestamp
+    - name: SubmissionInstruction
+      data_type: string
+    - name: ReasonForCallListCreation
+      data_type: string
+    - name: OutcomeStatus
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: call_list_submission_line_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CallListSubmissionLineItemId
+      data_type: int
+    - name: CallListId
+      data_type: int
+    - name: HistoricTotalAmt
+      data_type: decimal
+    - name: SalesOrderNum
+      data_type: bigint
+    - name: ATGOrderNum
+      data_type: bigint
+    - name: OriginatingStore
+      data_type: int
+    - name: SalesOrg
+      data_type: string
+    - name: Currency
+      data_type: string
+    - name: NetAmt
+      data_type: decimal
+    - name: IsInstallation
+      data_type: int
+    - name: DeliveryDate
+      data_type: timestamp
+    - name: LineNum
+      data_type: int
+    - name: Price
+      data_type: decimal
+    - name: FulfilmentStore
+      data_type: string
+    - name: UrgencyIndicator
+      data_type: string
+    - name: OutcomeStatus
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: call_to_action_log
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CallToActionLogId
+      data_type: int
+    - name: CallToActionId
+      data_type: int
+    - name: RecoveryOptionId
+      data_type: int
+    - name: CreatedDate
+      data_type: timestamp
+    - name: CreatedBy
+      data_type: string
+    - name: Notes
+      data_type: string
+    - name: IsVendorCompensationEnabled
+      data_type: boolean
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: product_make_to_order
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotId
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: ProductSapId
+      data_type: int
+    - name: EAN
+      data_type: bigint
+    - name: ProductRange
+      data_type: string
+    - name: ProductDescription
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: product_paid_to_order
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotId
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: ProductSapId
+      data_type: int
+    - name: EAN
+      data_type: bigint
+    - name: ProductRange
+      data_type: string
+    - name: ProductDescription
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: reactive_call_list
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: IDOCNumber
+      data_type: string
+    - name: ItemNumber
+      data_type: int
+    - name: CreationDate
+      data_type: timestamp
+    - name: FCCode
+      data_type: string
+    - name: OrderNumber
+      data_type: bigint
+    - name: DeliveryNumber
+      data_type: bigint
+    - name: ChangeNumber
+      data_type: bigint
+    - name: MissingQuantity
+      data_type: decimal
+    - name: ArticleNumber
+      data_type: bigint
+    - name: UOM
+      data_type: string
+    - name: GTIN
+      data_type: bigint
+    - name: OOSSituationType
+      data_type: string
+    - name: SAPCustomerNumber
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,141 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: ons
+  database: native_gcp
+  meta:
+    source_system: ONS
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: countryname
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CTRY12CD
+      data_type: string
+    - name: CTRY12CDO
+      data_type: string
+    - name: CTRY12NM
+      data_type: string
+    - name: CTRY12NMW
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: onspd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: pcd
+      data_type: string
+    - name: pcd2
+      data_type: string
+    - name: pcds
+      data_type: string
+    - name: dointr
+      data_type: string
+    - name: doterm
+      data_type: string
+    - name: oscty
+      data_type: string
+    - name: ced
+      data_type: string
+    - name: oslaua
+      data_type: string
+    - name: osward
+      data_type: string
+    - name: parish
+      data_type: string
+    - name: usertype
+      data_type: string
+    - name: oseast1m
+      data_type: string
+    - name: osnrth1m
+      data_type: string
+    - name: osgrdind
+      data_type: string
+    - name: oshlthau
+      data_type: string
+    - name: nhser
+      data_type: string
+    - name: ctry
+      data_type: string
+    - name: rgn
+      data_type: string
+    - name: streg
+      data_type: string
+    - name: pcon
+      data_type: string
+    - name: eer
+      data_type: string
+    - name: teclec
+      data_type: string
+    - name: ttwa
+      data_type: string
+    - name: pct
+      data_type: string
+    - name: itl
+      data_type: string
+    - name: statsward
+      data_type: string
+    - name: oa01
+      data_type: string
+    - name: casward
+      data_type: string
+    - name: npark
+      data_type: string
+    - name: lsoa01
+      data_type: string
+    - name: msoa01
+      data_type: string
+    - name: ur01ind
+      data_type: string
+    - name: oac01
+      data_type: string
+    - name: oa11
+      data_type: string
+    - name: lsoa11
+      data_type: string
+    - name: msoa11
+      data_type: string
+    - name: wz11
+      data_type: string
+    - name: sicbl
+      data_type: string
+    - name: bua11
+      data_type: string
+    - name: buasd11
+      data_type: string
+    - name: ru11ind
+      data_type: string
+    - name: oac11
+      data_type: string
+    - name: lat
+      data_type: string
+    - name: long
+      data_type: string
+    - name: lep1
+      data_type: string
+    - name: lep2
+      data_type: string
+    - name: pfa
+      data_type: string
+    - name: imd
+      data_type: string
+    - name: calncv
+      data_type: string
+    - name: icb
+      data_type: string
+    - name: oa21
+      data_type: string
+    - name: lsoa21
+      data_type: string
+    - name: msoa21
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,81 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdro_jda
+  database: native_gcp
+  meta:
+    source_system: JDA
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: jdabookingslotsbdro
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Material Code
+      data_type: string
+    - name: Material Label
+      data_type: string
+    - name: Inbound Qty
+      data_type: string
+    - name: Inbound Cost
+      data_type: string
+    - name: PO Number
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Calendar Year Financial Week
+      data_type: string
+    - name: Weekday
+      data_type: string
+    - name: Booking Ref
+      data_type: string
+    - name: SiteCode
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: bqui_jda
+  database: native_gcp
+  meta:
+    source_system: JDA
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: jdabookingslotsbqui
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Article
+      data_type: string
+    - name: MaterialLabel
+      data_type: string
+    - name: InboundQty
+      data_type: string
+    - name: InboundCost
+      data_type: string
+    - name: InboundPallets
+      data_type: string
+    - name: InboundCube
+      data_type: string
+    - name: InboundCases
+      data_type: string
+    - name: PONumber
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Week Number
+      data_type: string
+    - name: Weekday
+      data_type: string
+    - name: Booking Ref
+      data_type: string
+    - name: DC
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

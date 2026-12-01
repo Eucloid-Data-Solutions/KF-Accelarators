@@ -1,0 +1,35 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdib_trf
+  database: native_gcp
+  meta:
+    source_system: TRF
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: bdib_blocked_codes
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COUNTRY
+      data_type: string
+    - name: PRODUCT
+      data_type: string
+    - name: PRODUCT_DESCR
+      data_type: string
+    - name: EAN
+      data_type: string
+    - name: VENDOR
+      data_type: string
+    - name: VENDOR_DESCR
+      data_type: string
+    - name: COMMENTS
+      data_type: string
+    - name: CATEGORY
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

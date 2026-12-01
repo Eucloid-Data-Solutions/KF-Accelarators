@@ -1,0 +1,1111 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: braze
+  database: native_gcp
+  meta:
+    source_system: Braze
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: campaign
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: updated_at
+      data_type: timestamp
+    - name: name
+      data_type: string
+    - name: message
+      data_type: string
+    - name: schedule_type
+      data_type: string
+    - name: archived
+      data_type: boolean
+    - name: channel_email
+      data_type: boolean
+    - name: channel_android_push
+      data_type: boolean
+    - name: channel_ios_push
+      data_type: boolean
+    - name: channel_web_push
+      data_type: boolean
+    - name: channel_webhook
+      data_type: boolean
+    - name: channel_in_app_message
+      data_type: boolean
+    - name: channel_sms
+      data_type: boolean
+    - name: channel_content_cards
+      data_type: boolean
+    - name: draft
+      data_type: boolean
+    - name: error
+      data_type: boolean
+    - name: is_api_campaign
+      data_type: boolean
+    - name: _fivetran_deleted
+      data_type: boolean
+    - name: first_sent
+      data_type: timestamp
+    - name: last_sent
+      data_type: timestamp
+    - name: created_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: campaign_conversion_behavior
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: campaign_id
+      data_type: string
+    - name: id
+      data_type: string
+    - name: conversion_behavior_index
+      data_type: int
+    - name: conversion_behavior
+      meta:
+        v1_type: MapType
+    - name: updated_at
+      data_type: timestamp
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: campaign_conversion_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: campaign_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: message_variation_id
+      data_type: string
+    - name: send_id
+      data_type: string
+    - name: campaign_conversion_behavior_id
+      data_type: string
+    - name: conversion_behavior_index
+      data_type: int
+    - name: app_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: timezone
+      data_type: string
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: message_variation_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: campaign_enrollment_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: campaign_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: message_variation_id
+      data_type: string
+    - name: send_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: timezone
+      data_type: string
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: message_variation_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: campaign_tag
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: campaign_id
+      data_type: string
+    - name: tag
+      data_type: string
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: updated_at
+      data_type: timestamp
+    - name: name
+      data_type: string
+    - name: message
+      data_type: string
+    - name: archived
+      data_type: boolean
+    - name: channel_email
+      data_type: boolean
+    - name: channel_android_push
+      data_type: boolean
+    - name: channel_ios_push
+      data_type: boolean
+    - name: channel_web_push
+      data_type: boolean
+    - name: channel_webhook
+      data_type: boolean
+    - name: channel_in_app_message
+      data_type: boolean
+    - name: channel_sms
+      data_type: boolean
+    - name: channel_content_cards
+      data_type: boolean
+    - name: draft
+      data_type: boolean
+    - name: error
+      data_type: boolean
+    - name: created_at
+      data_type: timestamp
+    - name: first_entry
+      data_type: timestamp
+    - name: last_entry
+      data_type: timestamp
+    - name: schedule_type
+      data_type: string
+    - name: _fivetran_deleted
+      data_type: boolean
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_conversion_behavior
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: canvas_id
+      data_type: string
+    - name: id
+      data_type: string
+    - name: conversion_behavior_index
+      data_type: int
+    - name: conversion_behavior
+      meta:
+        v1_type: MapType
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_conversion_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: canvas_conversion_behavior_id
+      data_type: string
+    - name: app_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: timezone
+      data_type: string
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_entry_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: in_control_group
+      data_type: boolean
+    - name: timezone
+      data_type: string
+    - name: time
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_exit_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: app_group_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_experiment_step_conversion_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: canvas_conversion_behavior_id
+      data_type: string
+    - name: app_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: experiment_step_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: experiment_split_id
+      data_type: string
+    - name: experiment_split_name
+      data_type: string
+    - name: time
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_experiment_step_entry_event
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EventId
+      data_type: string
+    - name: CanvasId
+      data_type: string
+    - name: CanvasVariationId
+      data_type: string
+    - name: CustomerAccountBrazeId
+      data_type: string
+    - name: CustomerAccountSapId
+      data_type: string
+    - name: CanvasStepId
+      data_type: string
+    - name: ExperimentStepId
+      data_type: string
+    - name: CanvasUpdatedDateTime
+      data_type: timestamp
+    - name: EventType
+      data_type: string
+    - name: CreatedDateTime
+      data_type: timestamp
+    - name: CanvasStepUpdatedDateTime
+      data_type: timestamp
+    - name: ExperimentSplitId
+      data_type: string
+    - name: ExperimentSplit
+      data_type: string
+    - name: IsCustomerAccountInControlGroup
+      data_type: boolean
+    - name: FivetranSyncedDateTime
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_step
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: name
+      data_type: string
+    - name: channel_email
+      data_type: boolean
+    - name: channel_android_push
+      data_type: boolean
+    - name: channel_ios_push
+      data_type: boolean
+    - name: channel_web_push
+      data_type: boolean
+    - name: channel_webhook
+      data_type: boolean
+    - name: channel_in_app_message
+      data_type: boolean
+    - name: channel_sms
+      data_type: boolean
+    - name: channel_content_cards
+      data_type: boolean
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_step_seq
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: canvas_id
+      data_type: string
+    - name: canvas_step_seq
+      data_type: string
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_tag
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: canvas_id
+      data_type: string
+    - name: tag
+      data_type: string
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: canvas_variation
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: canvas_id
+      data_type: string
+    - name: id
+      data_type: string
+    - name: name
+      data_type: string
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: content_card_event
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EventId
+      data_type: string
+    - name: CampaignId
+      data_type: string
+    - name: CanvasId
+      data_type: string
+    - name: CanvasStepId
+      data_type: string
+    - name: CanvasVariationId
+      data_type: string
+    - name: MessageVariationId
+      data_type: string
+    - name: CustomerAccountBrazeId
+      data_type: string
+    - name: CustomerAccountSapId
+      data_type: string
+    - name: DeviceId
+      data_type: string
+    - name: CanvasStepMessageVariationId
+      data_type: string
+    - name: PageId
+      data_type: string
+    - name: AppId
+      data_type: string
+    - name: MessageSenderId
+      data_type: string
+    - name: AppGroupId
+      data_type: string
+    - name: MessageDispatchId
+      data_type: string
+    - name: UpdatedDateTime
+      data_type: timestamp
+    - name: CanvasUpdatedDateTime
+      data_type: timestamp
+    - name: CanvasStepUpdatedDateTime
+      data_type: timestamp
+    - name: MessageVariationDateTime
+      data_type: timestamp
+    - name: CreatedDateTime
+      data_type: timestamp
+    - name: CanvasStepMessageVariationUpdatedDateTime
+      data_type: timestamp
+    - name: EventType
+      data_type: string
+    - name: TimeZone
+      data_type: string
+    - name: AbortType
+      data_type: string
+    - name: AbortDetails
+      data_type: string
+    - name: MessageAdditionalInfo
+      data_type: string
+    - name: FivetranSyncedDateTime
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: device
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: device_model
+      data_type: string
+    - name: platform
+      data_type: string
+    - name: os_version
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: email_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: campaign_id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: message_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: device_id
+      data_type: string
+    - name: canvas_step_message_variation_id
+      data_type: string
+    - name: dispatch_id
+      data_type: string
+    - name: send_id
+      data_type: string
+    - name: link_id
+      data_type: string
+    - name: app_group_id
+      data_type: string
+    - name: email_address
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: sending_ip
+      data_type: string
+    - name: timezone
+      data_type: string
+    - name: url
+      data_type: string
+    - name: user_agent
+      data_type: string
+    - name: bounce_reason
+      data_type: string
+    - name: esp
+      data_type: string
+    - name: from_domain
+      data_type: string
+    - name: ip_pool
+      data_type: string
+    - name: is_amp
+      data_type: boolean
+    - name: is_drop
+      data_type: boolean
+    - name: link_alias
+      data_type: string
+    - name: machine_open
+      data_type: string
+    - name: abort_type
+      data_type: string
+    - name: abort_log
+      data_type: string
+    - name: message_extras
+      meta:
+        v1_type: MapType
+    - name: time
+      data_type: timestamp
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: message_variation_updated_at
+      data_type: timestamp
+    - name: canvas_step_message_variation_updated_at
+      data_type: timestamp
+    - name: is_suspected_bot_click
+      data_type: boolean
+    - name: suspected_bot_click_reason
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: in_app_message_event
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EventId
+      data_type: string
+    - name: CampaignId
+      data_type: string
+    - name: CanvasId
+      data_type: string
+    - name: CanvasStepId
+      data_type: string
+    - name: CanvasVariationId
+      data_type: string
+    - name: MessageVariationId
+      data_type: string
+    - name: CustomerAccountBrazeId
+      data_type: string
+    - name: CustomerAccountSapId
+      data_type: string
+    - name: DeviceId
+      data_type: string
+    - name: CanvasStepMessageVariationId
+      data_type: string
+    - name: PageId
+      data_type: string
+    - name: AppId
+      data_type: string
+    - name: ButtonId
+      data_type: string
+    - name: MessageSenderId
+      data_type: string
+    - name: AppGroupId
+      data_type: string
+    - name: MessageDispatchId
+      data_type: string
+    - name: AdvertId
+      data_type: string
+    - name: UpdatedDateTime
+      data_type: timestamp
+    - name: CanvasUpdatedDateTime
+      data_type: timestamp
+    - name: CanvasStepUpdatedDateTime
+      data_type: timestamp
+    - name: MessageVariationDateTime
+      data_type: timestamp
+    - name: CreatedDateTime
+      data_type: timestamp
+    - name: CanvasStepMessageVariationUpdatedDateTime
+      data_type: timestamp
+    - name: PageUpdatedDateTime
+      data_type: timestamp
+    - name: EventType
+      data_type: string
+    - name: TimeZone
+      data_type: string
+    - name: Resolution
+      data_type: string
+    - name: Carrier
+      data_type: string
+    - name: Browser
+      data_type: string
+    - name: AbortType
+      data_type: string
+    - name: AbortDetails
+      data_type: string
+    - name: MessageVersion
+      data_type: string
+    - name: AdvertIdType
+      data_type: string
+    - name: IsAdvertTrackingOn
+      data_type: boolean
+    - name: FivetranSyncedDateTime
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: message_variation
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: updated_at
+      data_type: timestamp
+    - name: campaign_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: alert
+      data_type: string
+    - name: body
+      data_type: string
+    - name: channel
+      data_type: string
+    - name: extras
+      meta:
+        v1_type: MapType
+    - name: from
+      data_type: string
+    - name: headers
+      meta:
+        v1_type: MapType
+    - name: method
+      data_type: string
+    - name: name
+      data_type: string
+    - name: reply_to
+      data_type: string
+    - name: subject
+      data_type: string
+    - name: title
+      data_type: string
+    - name: type
+      data_type: string
+    - name: preheader
+      data_type: string
+    - name: url
+      data_type: string
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: push_notification_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: campaign_id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: message_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: device_id
+      data_type: string
+    - name: canvas_step_message_variation_id
+      data_type: string
+    - name: app_id
+      data_type: string
+    - name: dispatch_id
+      data_type: string
+    - name: send_id
+      data_type: string
+    - name: app_group_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: abort_type
+      data_type: string
+    - name: abort_log
+      data_type: string
+    - name: message_extras
+      meta:
+        v1_type: MapType
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: message_variation_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: canvas_step_message_variation_updated_at
+      data_type: timestamp
+    - name: timezone
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: segment
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: name
+      data_type: string
+    - name: description
+      data_type: string
+    - name: text_description
+      data_type: string
+    - name: message
+      data_type: string
+    - name: analytics_tracking_enabled
+      data_type: boolean
+    - name: error
+      data_type: boolean
+    - name: _fivetran_deleted
+      data_type: boolean
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: segment_tag
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: segment_id
+      data_type: string
+    - name: tag
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: sms_event
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EventId
+      data_type: string
+    - name: CampaignId
+      data_type: string
+    - name: CanvasId
+      data_type: string
+    - name: CanvasStepId
+      data_type: string
+    - name: CanvasVariationId
+      data_type: string
+    - name: MessageVariationId
+      data_type: string
+    - name: CustomerAccountBrazeId
+      data_type: string
+    - name: CustomerAccountSapId
+      data_type: string
+    - name: CanvasStepMessageVariationId
+      data_type: string
+    - name: MessageDispatchId
+      data_type: string
+    - name: SubscriptionGroupId
+      data_type: string
+    - name: SubscriptionGroupApiId
+      data_type: string
+    - name: AppGroupId
+      data_type: string
+    - name: UpdatedDateTime
+      data_type: timestamp
+    - name: CanvasUpdatedDateTime
+      data_type: timestamp
+    - name: CanvasStepUpdatedDateTime
+      data_type: timestamp
+    - name: MessageVariationDateTime
+      data_type: timestamp
+    - name: CreatedDateTime
+      data_type: timestamp
+    - name: CanvasStepMessageVariationUpdatedDateTime
+      data_type: timestamp
+    - name: CustomerAccountAction
+      data_type: string
+    - name: ErrorMessage
+      data_type: string
+    - name: SenderPhoneNumber
+      data_type: string
+    - name: ReceiverPhoneNumber
+      data_type: string
+    - name: CustomerAccountResponseMessage
+      data_type: string
+    - name: ProviderErrorCode
+      data_type: string
+    - name: CustomerAccountPhoneNumber2
+      data_type: string
+    - name: AbortType
+      data_type: string
+    - name: AbortDetails
+      data_type: string
+    - name: TimeZone
+      data_type: string
+    - name: Url
+      data_type: string
+    - name: UrlShort
+      data_type: string
+    - name: UserAgent
+      data_type: string
+    - name: EventType
+      data_type: string
+    - name: CustomerAccountPhoneNumber
+      data_type: string
+    - name: MessageAdditionalInfo
+      data_type: string
+    - name: FivetranSyncedDateTime
+      data_type: timestamp
+    - name: IsBotSuspected
+      data_type: boolean
+    - name: BotSuspectedReason
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: subscription_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: campaign_id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: message_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: send_id
+      data_type: string
+    - name: subscription_group_id
+      data_type: string
+    - name: app_group_id
+      data_type: string
+    - name: app_id
+      data_type: string
+    - name: channel
+      data_type: string
+    - name: email_address
+      data_type: string
+    - name: phone_number
+      data_type: string
+    - name: subscription_status
+      data_type: string
+    - name: timezone
+      data_type: string
+    - name: state_change_source
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: message_variation_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: uninstall_event
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EventId
+      data_type: string
+    - name: CustomerAccountBrazeId
+      data_type: string
+    - name: CustomerAccountSapId
+      data_type: string
+    - name: AppId
+      data_type: string
+    - name: CreatedDateTime
+      data_type: timestamp
+    - name: EventType
+      data_type: string
+    - name: FivetranSyncedDateTime
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: webhook_event
+    meta:
+      v1_columns_removed:
+      - _fivetran_synced
+    columns:
+    - name: id
+      data_type: string
+    - name: campaign_id
+      data_type: string
+    - name: canvas_id
+      data_type: string
+    - name: canvas_step_id
+      data_type: string
+    - name: canvas_variation_id
+      data_type: string
+    - name: message_variation_id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: external_user_id
+      data_type: string
+    - name: device_id
+      data_type: string
+    - name: canvas_step_message_variation_id
+      data_type: string
+    - name: send_id
+      data_type: string
+    - name: app_group_id
+      data_type: string
+    - name: dispatch_id
+      data_type: string
+    - name: timezone
+      data_type: string
+    - name: abort_type
+      data_type: string
+    - name: abort_log
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: message_extras
+      meta:
+        v1_type: MapType
+    - name: campaign_updated_at
+      data_type: timestamp
+    - name: canvas_updated_at
+      data_type: timestamp
+    - name: canvas_step_updated_at
+      data_type: timestamp
+    - name: message_variation_updated_at
+      data_type: timestamp
+    - name: time
+      data_type: timestamp
+    - name: canvas_step_message_variation_updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,495 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: leo
+  database: native_gcp
+  meta:
+    source_system: LEO
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: vw_rpt_subject
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: _last_touched_dt_utc
+      data_type: timestamp
+    - name: subject_id
+      data_type: string
+    - name: title
+      data_type: string
+    - name: active
+      data_type: boolean
+    - name: parent_id
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vw_rpt_subject_training
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: _last_touched_dt_utc
+      data_type: timestamp
+    - name: object_id
+      data_type: string
+    - name: subject_id
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vw_rpt_training
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: _last_touched_dt_utc
+      data_type: timestamp
+    - name: browser_compatibility_mode
+      data_type: string
+    - name: classification
+      data_type: string
+    - name: classification_id
+      data_type: string
+    - name: course_code
+      data_type: string
+    - name: electronic_signature_required
+      data_type: boolean
+    - name: event_max_enrollment
+      data_type: int
+    - name: event_min_enrollment
+      data_type: int
+    - name: is_available_offline
+      data_type: boolean
+    - name: is_available_offline_network
+      data_type: boolean
+    - name: is_latest_training_version
+      data_type: boolean
+    - name: is_excluded_from_recommendation
+      data_type: boolean
+    - name: is_ojt_enabled
+      data_type: boolean
+    - name: keywords
+      data_type: string
+    - name: lo_active
+      data_type: string
+    - name: lo_admin_session_selection_allowed
+      data_type: boolean
+    - name: lo_adv_reg_deadline
+      data_type: string
+    - name: lo_billing_entity
+      data_type: int
+    - name: lo_billing_entity_name
+      data_type: string
+    - name: lo_connect_item_type_id
+      data_type: int
+    - name: lo_contact
+      data_type: string
+    - name: lo_contact_user_ref
+      data_type: string
+    - name: lo_create_dt
+      data_type: string
+    - name: lo_created_by
+      data_type: string
+    - name: lo_created_by_fullname
+      data_type: string
+    - name: lo_created_by_user_id
+      data_type: int
+    - name: lo_created_by_user_ref
+      data_type: string
+    - name: lo_credit
+      data_type: float
+    - name: lo_currency_code
+      data_type: string
+    - name: lo_currency_id
+      data_type: int
+    - name: lo_currency_symbol
+      data_type: string
+    - name: lo_email_option_id
+      data_type: int
+    - name: lo_end_dt
+      data_type: string
+    - name: lo_end_registration
+      data_type: string
+    - name: lo_eval_01
+      data_type: int
+    - name: lo_eval_01_override
+      data_type: int
+    - name: lo_eval_02
+      data_type: int
+    - name: lo_eval_03
+      data_type: int
+    - name: lo_eval_02_override
+      data_type: int
+    - name: lo_eval_03_override
+      data_type: int
+    - name: lo_hours
+      data_type: float
+    - name: lo_instructor
+      data_type: string
+    - name: lo_instructor_id
+      data_type: string
+    - name: lo_interest_tracking_allowed
+      data_type: boolean
+    - name: lo_is_mobile_compatible
+      data_type: boolean
+    - name: lo_is_part_of_curriculum
+      data_type: boolean
+    - name: lo_language
+      data_type: string
+    - name: lo_language_id
+      data_type: int
+    - name: lo_location_id
+      data_type: int
+    - name: lo_locator
+      data_type: int
+    - name: lo_mastery_score
+      data_type: int
+    - name: lo_material_status
+      data_type: int
+    - name: lo_material_type_active
+      data_type: boolean
+    - name: lo_material_type_id
+      data_type: int
+    - name: lo_max_score
+      data_type: int
+    - name: lo_min_parts
+      data_type: int
+    - name: lo_modified_by
+      data_type: string
+    - name: lo_modified_by_fullname
+      data_type: string
+    - name: lo_modified_by_user_id
+      data_type: int
+    - name: lo_modified_by_user_ref
+      data_type: string
+    - name: lo_modified_dt
+      data_type: string
+    - name: lo_multiple_sessions_allowed
+      data_type: boolean
+    - name: lo_no_show
+      data_type: float
+    - name: lo_object_id
+      data_type: string
+    - name: lo_object_type
+      data_type: string
+    - name: lo_owner_names
+      data_type: string
+    - name: lo_owners_ids
+      data_type: string
+    - name: lo_postwork_titles
+      data_type: string
+    - name: lo_prework_titles
+      data_type: string
+    - name: lo_price
+      data_type: float
+    - name: lo_provider
+      data_type: string
+    - name: lo_provider_active
+      data_type: string
+    - name: lo_provider_address1
+      data_type: string
+    - name: lo_provider_address2
+      data_type: string
+    - name: lo_provider_city
+      data_type: string
+    - name: lo_provider_id
+      data_type: string
+    - name: lo_provider_mailstop
+      data_type: int
+    - name: lo_provider_state
+      data_type: string
+    - name: lo_provider_zip
+      data_type: string
+    - name: lo_publication_created_by
+      data_type: string
+    - name: lo_product_code
+      data_type: string
+    - name: lo_publication_created_dt
+      data_type: string
+    - name: lo_publication_id
+      data_type: int
+    - name: lo_publication_published
+      data_type: int
+    - name: lo_ref
+      data_type: string
+    - name: lo_reg_max
+      data_type: int
+    - name: lo_reg_min
+      data_type: int
+    - name: lo_root_id
+      data_type: string
+    - name: lo_root_ref
+      data_type: string
+    - name: lo_root_title
+      data_type: string
+    - name: lo_seats_available
+      data_type: int
+    - name: lo_seats_taken
+      data_type: int
+    - name: lo_seats_total
+      data_type: int
+    - name: lo_secondary_training_provider
+      data_type: string
+    - name: lo_secondary_training_provider_id
+      data_type: string
+    - name: lo_session_selection_allowed
+      data_type: boolean
+    - name: lo_size
+      data_type: float
+    - name: lo_skills
+      data_type: string
+    - name: lo_start_dt
+      data_type: string
+    - name: lo_status
+      data_type: string
+    - name: lo_status_type
+      data_type: string
+    - name: lo_test_attempts_allowed
+      data_type: int
+    - name: lo_test_graders_ids
+      data_type: string
+    - name: lo_test_max_entries
+      data_type: int
+    - name: lo_test_max_time_allowed
+      data_type: int
+    - name: lo_timezone_code
+      data_type: string
+    - name: lo_timezone_id
+      data_type: int
+    - name: lo_title
+      data_type: string
+    - name: lo_total_cost
+      data_type: float
+    - name: lo_total_users_requests
+      data_type: int
+    - name: lo_training_ref
+      data_type: string
+    - name: lo_type
+      data_type: string
+    - name: lo_type_id
+      data_type: int
+    - name: lo_version
+      data_type: string
+    - name: lo_waitlist_allowed
+      data_type: boolean
+    - name: lo_waitlist_auto_manage
+      data_type: boolean
+    - name: lo_waitlist_auto_register
+      data_type: boolean
+    - name: lo_withdraw_dt
+      data_type: string
+    - name: lo_withdrawal_penalty
+      data_type: float
+    - name: object_id
+      data_type: string
+    - name: object_type
+      data_type: string
+    - name: online_course_protocol_id
+      data_type: string
+    - name: related_lo_id
+      data_type: string
+    - name: total_sco
+      data_type: int
+    - name: training_deactivation_dt
+      data_type: string
+    - name: training_latest_version
+      data_type: string
+    - name: training_version_effective_dt
+      data_type: string
+    - name: training_version_end_dt
+      data_type: string
+    - name: training_version_start_dt
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vw_rpt_transcript
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: _last_touched_dt_utc
+      data_type: timestamp
+    - name: approver_exempt_comment
+      data_type: string
+    - name: archived
+      data_type: boolean
+    - name: completed_sco
+      data_type: int
+    - name: exempt_approver_reason
+      data_type: string
+    - name: exempt_approver_reason_id
+      data_type: int
+    - name: exempt_comment
+      data_type: string
+    - name: exempt_dt
+      data_type: timestamp
+    - name: exempt_reason
+      data_type: string
+    - name: exempt_reason_id
+      data_type: int
+    - name: exemptor_id
+      data_type: int
+    - name: is_archive
+      data_type: int
+    - name: is_assigned
+      data_type: boolean
+    - name: is_express_class
+      data_type: boolean
+    - name: is_latest_reg_num
+      data_type: int
+    - name: is_latest_version_on_transcript
+      data_type: boolean
+    - name: is_removed
+      data_type: boolean
+    - name: is_required
+      data_type: boolean
+    - name: is_standalone
+      data_type: boolean
+    - name: is_suggested
+      data_type: boolean
+    - name: reg_num
+      data_type: int
+    - name: training_purpose
+      data_type: int
+    - name: training_purpose_category
+      data_type: int
+    - name: transc_object_id
+      data_type: string
+    - name: transc_user_id
+      data_type: int
+    - name: transcript_badge_id
+      data_type: int
+    - name: transcript_badge_points
+      data_type: int
+    - name: transcript_training_points
+      data_type: int
+    - name: user_lo_assigned_comments
+      data_type: string
+    - name: user_lo_assigned_dt
+      data_type: timestamp
+    - name: user_lo_assignor
+      data_type: string
+    - name: user_lo_assignor_id
+      data_type: int
+    - name: user_lo_assignor_ref
+      data_type: string
+    - name: user_lo_available_dt
+      data_type: string
+    - name: user_lo_cancellation_reason
+      data_type: string
+    - name: user_lo_cancellation_reason_id
+      data_type: int
+    - name: user_lo_comment
+      data_type: string
+    - name: user_lo_comp_dt
+      data_type: string
+    - name: user_lo_create_dt
+      data_type: string
+    - name: user_lo_delivery_method_id
+      data_type: int
+    - name: user_lo_equivalency_type
+      data_type: int
+    - name: user_lo_equivalent_object_id
+      data_type: string
+    - name: user_lo_from_training_plan
+      data_type: string
+    - name: user_lo_last_access_dt
+      data_type: timestamp
+    - name: user_lo_last_action_dt
+      data_type: timestamp
+    - name: user_lo_last_modified_dt
+      data_type: timestamp
+    - name: user_lo_min_due_date
+      data_type: string
+    - name: user_lo_minutes_participated
+      data_type: int
+    - name: user_lo_num_attempts
+      data_type: int
+    - name: user_lo_pass
+      data_type: boolean
+    - name: user_lo_pct_complete
+      data_type: string
+    - name: user_lo_reg_dt
+      data_type: string
+    - name: user_lo_removed_comments
+      data_type: string
+    - name: user_lo_removed_dt
+      data_type: string
+    - name: user_lo_removed_reason_id
+      data_type: int
+    - name: user_lo_remover_id
+      data_type: int
+    - name: user_lo_score
+      data_type: int
+    - name: user_lo_start_dt
+      data_type: string
+    - name: user_lo_status_group_id
+      data_type: int
+    - name: user_lo_status_id
+      data_type: string
+    - name: user_lo_timezone_code
+      data_type: string
+    - name: user_lo_training_link_expiration_date
+      data_type: string
+    - name: user_lo_withdrawal_date
+      data_type: string
+    - name: user_lo_withdrawal_reason
+      data_type: string
+    - name: user_lo_withdrawal_reason_id
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vw_rpt_transcript_status
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: status
+      data_type: string
+    - name: status_id
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vw_rpt_transcript_status_group
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_lo_status_group
+      data_type: string
+    - name: user_lo_status_group_id
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vw_rpt_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_id
+      data_type: string
+    - name: user_ref
+      data_type: string
+    - name: user_approvals
+      data_type: string
+    - name: user_login
+      data_type: string
+    - name: user_last_login
+      data_type: timestamp
+    - name: user_language_id
+      data_type: int
+    - name: user_type
+      data_type: string
+    - name: user_modify_date
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

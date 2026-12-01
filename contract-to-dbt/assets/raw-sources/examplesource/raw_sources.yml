@@ -1,0 +1,29 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: examplesource
+  database: native_gcp
+  meta:
+    source_system: ExampleSource
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: cities
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: name
+      data_type: string
+    - name: continent
+      data_type: string
+  - name: people
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: name
+      data_type: string
+    - name: age
+      data_type: int
+    - name: city
+      data_type: string

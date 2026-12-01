@@ -1,0 +1,119 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: omnistore
+  database: native_gcp
+  meta:
+    source_system: Omnistore
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: pos_trn_post
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTIONID
+      data_type: string
+    - name: STOREID
+      data_type: string
+    - name: WORKSTATIONID
+      data_type: string
+    - name: POSLOGXML
+      data_type: string
+    - name: BUSINESSDATE
+      data_type: string
+    - name: TRANSACTIONTYPECODE
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pos_trn_post_sp_bf_all
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pos_trn_post_sp_bf
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_TRN
+      data_type: string
+    - name: TY_TRN
+      data_type: string
+    - name: ID_BSN_UN
+      data_type: string
+    - name: DC_DY_BSN
+      data_type: string
+    - name: ERR_MSG
+      data_type: string
+    - name: POS_LOG
+      data_type: string
+    - name: PRNT_CNT
+      data_type: string
+    - name: EXEC_STATUS
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pos_trn_post_sp_bf_new
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTIONID
+      data_type: string
+    - name: STOREID
+      data_type: string
+    - name: WORKSTATIONID
+      data_type: string
+    - name: POSLOGXML
+      data_type: string
+    - name: BUSINESSDATE
+      data_type: string
+    - name: TRANSACTIONTYPECODE
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pos_trn_post_hourly
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTIONID
+      data_type: string
+    - name: STOREID
+      data_type: string
+    - name: WORKSTATIONID
+      data_type: string
+    - name: POSLOGXML
+      data_type: string
+    - name: BUSINESSDATE
+      data_type: string
+    - name: TRANSACTIONTYPECODE
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

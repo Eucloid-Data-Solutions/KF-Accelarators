@@ -1,0 +1,423 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdfr_budgettarget
+  database: native_gcp
+  meta:
+    source_system: BudgetTarget
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: availability_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: sales_move_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE
+      data_type: int
+    - name: SUBSUBCATEGORY
+      data_type: int
+    - name: DATE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: BUDGET_SALES_EXVAT
+      data_type: string
+    - name: BUDGET_SALES_INCVAT
+      data_type: string
+    - name: BUDGET_GROSS_MARGIN
+      data_type: string
+    - name: BUDGET_STOCK_VAL
+      data_type: string
+  - name: stock_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string
+- name: bdib_budgettarget
+  database: native_gcp
+  meta:
+    source_system: BudgetTarget
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: availability_bdib
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: sales_move_bdib
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE
+      data_type: int
+    - name: SUBSUBCATEGORY
+      data_type: int
+    - name: DATE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: BUDGET_SALES_EXVAT
+      data_type: string
+    - name: BUDGET_SALES_INCVAT
+      data_type: string
+    - name: BUDGET_GROSS_MARGIN
+      data_type: string
+    - name: BUDGET_STOCK_VAL
+      data_type: string
+  - name: stock_bdib
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string
+- name: bdro_budgettarget
+  database: native_gcp
+  meta:
+    source_system: BudgetTarget
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: availability_bdro
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: sales_bdro
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Sales (m)
+      data_type: string
+    - name: Budget Gross Margin (m)
+      data_type: string
+  - name: stock_bdro
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string
+- name: budgettarget
+  database: native_gcp
+  meta:
+    source_system: BudgetTarget
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: availability_b_q
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: availability_capo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: availability_sfx
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: sales_move_b_q
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE
+      data_type: int
+    - name: SUBSUBCATEGORY
+      data_type: int
+    - name: DATE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: BUDGET_SALES_EXVAT
+      data_type: string
+    - name: BUDGET_SALES_INCVAT
+      data_type: string
+    - name: BUDGET_GROSS_MARGIN
+      data_type: string
+    - name: BUDGET_STOCK_VAL
+      data_type: string
+  - name: sales_move_capo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE
+      data_type: int
+    - name: SUBSUBCATEGORY
+      data_type: int
+    - name: DATE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: BUDGET_SALES_EXVAT
+      data_type: string
+    - name: BUDGET_SALES_INCVAT
+      data_type: string
+    - name: BUDGET_GROSS_MARGIN
+      data_type: string
+    - name: BUDGET_STOCK_VAL
+      data_type: string
+  - name: sales_sfx
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Sales (m)
+      data_type: string
+    - name: Budget Gross Margin (m)
+      data_type: string
+  - name: stock_b_q
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: stock_capo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: stock_sfx
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string
+- name: cafr_budgettarget
+  database: native_gcp
+  meta:
+    source_system: BudgetTarget
+    native_pattern: dbt_seed_or_reference_table
+    predicted: true
+    type_basis: V1 cast; set in the seed config
+  tables:
+  - name: availability_cafr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Budget Availability (%)
+      data_type: string
+    - name: Budget Availability Project (%)
+      data_type: string
+    - name: Budget Availability Top Sellers (%)
+      data_type: string
+    - name: Location
+      data_type: string
+  - name: sales_move_cafr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE
+      data_type: int
+    - name: SUBSUBCATEGORY
+      data_type: int
+    - name: DATE
+      data_type: string
+    - name: CURRENCY
+      data_type: string
+    - name: BUDGET_SALES_EXVAT
+      data_type: string
+    - name: BUDGET_SALES_INCVAT
+      data_type: string
+    - name: BUDGET_GROSS_MARGIN
+      data_type: string
+    - name: BUDGET_STOCK_VAL
+      data_type: string
+  - name: stock_cafr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Sub-category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: ISOCurrencyCode
+      data_type: string
+    - name: Budget Stock (units)
+      data_type: int
+    - name: Budget Stock (CCY)
+      data_type: string
+    - name: Budget Stock (MAP)
+      data_type: string
+    - name: Budget Stock Reflow
+      data_type: string
+    - name: Location
+      data_type: string

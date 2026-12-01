@@ -1,0 +1,603 @@
+# NOT PREDICTED: native pattern is connector-defined or undecided; V1 columns shown as-is.
+version: 2
+sources:
+- name: bdfr_sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: sales_orders_bdfr
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: sales_orders_bdfr_history
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: order_creation_date_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TransactionId
+      data_type: string
+    - name: SubmissionDate
+      data_type: string
+  - name: otif_amendment_bdfr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: PurchasingDocumentNumber
+      data_type: string
+    - name: OverrideDate
+      data_type: date
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: otif_amendment_promo_bdfr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: PurchasingDocumentNumber
+      data_type: string
+    - name: OverrideDate
+      data_type: date
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: otif_exclusion_bdfr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: SupplyingVendorCode
+      data_type: string
+    - name: ExclusionType
+      data_type: string
+    - name: ExclusionValue
+      data_type: string
+    - name: EffectiveFromDate
+      data_type: date
+    - name: EffectiveToDate
+      data_type: date
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: project_availability_seasonal_product_bdfr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: ProductId
+      data_type: string
+    - name: Product
+      data_type: string
+    - name: ProductSeasonStartDate
+      data_type: date
+    - name: ProductSeasonEndDate
+      data_type: date
+    - name: ProductOffSeasonTreatment
+      data_type: string
+    - name: ProductRange
+      data_type: string
+    - name: ManagerId
+      data_type: string
+    - name: ProductCategory
+      data_type: string
+    - name: MarketCategory
+      data_type: string
+    - name: DummyField
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: sales_and_budget_bdfr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Category
+      data_type: string
+    - name: Date
+      data_type: string
+    - name: Channel
+      data_type: string
+    - name: Site
+      data_type: string
+    - name: Brand
+      data_type: string
+    - name: SALES_VALUE_EXC_TAX
+      data_type: string
+    - name: Gross Margin
+      data_type: string
+    - name: Quantity
+      data_type: string
+- name: bdib_sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: otif_exclusion_bdib
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: CountryCode
+      data_type: string
+    - name: SupplyingVendorCode
+      data_type: string
+    - name: OTIFSupplyingVendorName
+      data_type: string
+    - name: SourceID
+      data_type: string
+    - name: OTIFArticleDescriptionGroup
+      data_type: string
+    - name: PurchasingDocumentNumber
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+- name: bqui_sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: otif_exclusion_bqui
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: PurchasingDocumentNumber
+      data_type: string
+    - name: SourceID
+      data_type: string
+    - name: RecordDate
+      data_type: date
+    - name: ExclusionReason
+      data_type: string
+    - name: SourceAlertValidation
+      data_type: string
+    - name: SourcePOCharacterCheck
+      data_type: string
+    - name: SourceArticleCharacterCheck
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+- name: cafr_sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: otif_amendment_cafr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: PurchasingDocumentNumber
+      data_type: string
+    - name: OverrideDate
+      data_type: date
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: otif_amendment_promo_cafr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: PurchasingDocumentNumber
+      data_type: string
+    - name: OverrideDate
+      data_type: date
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: otif_exclusion_cafr
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: SupplyingVendorCode
+      data_type: string
+    - name: ExclusionType
+      data_type: string
+    - name: ExclusionValue
+      data_type: string
+    - name: EffectiveFromDate
+      data_type: date
+    - name: EffectiveToDate
+      data_type: date
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+- name: capl_sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: otif_exclusion_capl
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: ExclusionYear
+      data_type: string
+    - name: ExclusionMonth
+      data_type: string
+    - name: FirstDayOfMonth
+      data_type: date
+    - name: LastDayOfMonth
+      data_type: date
+    - name: SourceID
+      data_type: string
+    - name: OTIFArticleDescription
+      data_type: string
+    - name: SupplyingVendorCode
+      data_type: string
+    - name: OTIFSupplyingVendorName
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: otif_exclusion_doctype_capl
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: OTIFPurchasingDocumentTypeGroup
+      data_type: string
+    - name: PurchasingDocumentType
+      data_type: string
+    - name: OTIFPurchasingDocumentTypeDescription
+      data_type: string
+    - name: UsedInOTIF
+      data_type: string
+    - name: EffectiveFromDate
+      data_type: date
+    - name: EffectiveToDate
+      data_type: date
+    - name: CurrentRecordFlag
+      data_type: boolean
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+- name: sfui_sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: otif_exclusion_vendor_prefix_sfui
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: VendorCodePrefix
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: otif_exclusion_vendor_sfui
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: VendorCode
+      data_type: string
+    - name: VendorName
+      data_type: string
+    - name: ExclusionReason
+      data_type: string
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+- name: sharepoint
+  database: native_gcp
+  meta:
+    source_system: SharePoint
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: ean_database
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ean_code
+      data_type: string
+    - name: Supplier_ZC_Code
+      data_type: string
+    - name: Factory_ZS_Code
+      data_type: string
+    - name: product_description
+      data_type: string
+    - name: product_description_Global
+      data_type: string
+    - name: opco_product_code
+      data_type: string
+    - name: Brand_Name
+      data_type: string
+    - name: Cleansed_Brand_Name
+      data_type: string
+    - name: OEB_Flag
+      data_type: string
+    - name: Brand_Class
+      data_type: string
+    - name: vendor_code
+      data_type: string
+    - name: vendor_name_local
+      data_type: string
+    - name: vendor_name_global
+      data_type: string
+    - name: BUYING_OFFICE
+      data_type: string
+    - name: Supplier_ZS_Code
+      data_type: string
+    - name: Factory_ZC_Code
+      data_type: string
+    - name: brick_code
+      data_type: string
+    - name: brick_name
+      data_type: string
+    - name: ssc_code
+      data_type: string
+    - name: ssc_name
+      data_type: string
+    - name: sc_code
+      data_type: string
+    - name: sc_name
+      data_type: string
+    - name: cat_code
+      data_type: string
+    - name: cat_name
+      data_type: string
+    - name: lcat_code
+      data_type: string
+    - name: lcat_name
+      data_type: string
+    - name: Common Vendor Code
+      data_type: string
+    - name: Common Vendor
+      data_type: string
+    - name: Actual Vendor Code
+      data_type: string
+    - name: Actual Vendor
+      data_type: string
+    - name: EAN Common Vendor
+      data_type: string
+    - name: EAN Actual Vendor
+      data_type: string
+    - name: Wood or Paper
+      data_type: string
+    - name: BOM
+      data_type: string
+    - name: Year
+      data_type: string
+    - name: EAN Vendor Test
+      data_type: string
+    - name: EAN Test
+      data_type: string
+    - name: Search Up
+      data_type: string
+  - name: freight_spot_rates
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: CarrierName
+      data_type: string
+    - name: PortOfLoading
+      data_type: string
+    - name: PortOfDelivery
+      data_type: string
+    - name: PurchaseOrderDocumentNumber
+      data_type: string
+    - name: ContainerNumber
+      data_type: string
+    - name: IsContainerRate20
+      data_type: boolean
+    - name: IsContainerRate40
+      data_type: boolean
+    - name: IsContainerRate40HC
+      data_type: boolean
+    - name: TwentyFootEquivalentUnits
+      data_type: decimal
+    - name: ExpectedDepartureDate
+      data_type: date
+    - name: ExpectedArrivalDate
+      data_type: date
+    - name: ExpectedArrivalWeekNumber
+      data_type: int
+    - name: TotalFeeUSD
+      data_type: decimal
+    - name: ShippingStatus
+      data_type: string
+  - name: freight_surcharges
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: CarrierName
+      data_type: string
+    - name: RegionOfOrigin
+      data_type: string
+    - name: PortOfDelivery
+      data_type: string
+    - name: PortOfLoading
+      data_type: string
+    - name: DestinationLocation
+      data_type: string
+    - name: SurchargeValidFrom
+      data_type: date
+    - name: SurchargeValidTo
+      data_type: date
+    - name: ContainerRate20USD
+      data_type: decimal
+    - name: ContainerRate40USD
+      data_type: decimal
+    - name: ContainerRate40HCUSD
+      data_type: decimal
+    - name: ShipmentsLiablePercentage
+      data_type: decimal
+    - name: SurchargeName
+      data_type: string
+    - name: SurchargeTrigger
+      data_type: string
+    - name: SurchargeTriggerComment
+      data_type: string
+  - name: otif_amendment_cafr_bdfr_rtm
+    meta:
+      v1_columns_removed:
+      - Meta_SourceSlotID
+      - Meta_SourceSubmissionId
+      - Meta_DataProviderKey
+    columns:
+    - name: BannerCode
+      data_type: string
+    - name: RouteToMarketCode
+      data_type: string
+    - name: AmendmentRule
+      data_type: string
+    - name: NegativeDays
+      data_type: int
+    - name: PositiveDays
+      data_type: int
+    - name: EffectiveFromDate
+      data_type: date
+    - name: EffectiveToDate
+      data_type: date
+    - name: CurrentRecordFlag
+      data_type: boolean
+    - name: slot
+      data_type: int
+    - name: submission
+      data_type: int
+  - name: sbo_transcodification
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EAN_CODE
+      data_type: string
+    - name: PMM_ARTICLE_ID
+      data_type: string
+    - name: PMM_UOM_CODE
+      data_type: string
+    - name: PMM_EAN_PRIMARY
+      data_type: string
+    - name: ECC_ARTICLE_ID
+      data_type: string
+    - name: ECC_UOM_CODE
+      data_type: string
+    - name: CREATED_DATE
+      data_type: date
+    - name: MODIFIED_DATE
+      data_type: date
+    - name: TRANSCO_STATUS
+      data_type: string
+    - name: Common_OPCOs
+      data_type: string
+    - name: MULTI_EASIER
+      data_type: string
+    - name: MULTI_PMM
+      data_type: string
+  - name: brand_name_cleansing
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Title
+      data_type: string
+    - name: field_1
+      data_type: string
+  - name: oeb_brand_subtypes
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Title
+      data_type: string
+    - name: BrandSubType
+      data_type: string

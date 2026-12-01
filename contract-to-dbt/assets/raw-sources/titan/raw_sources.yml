@@ -1,0 +1,83 @@
+# NOT PREDICTED: native pattern is connector-defined or undecided; V1 columns shown as-is.
+version: 2
+sources:
+- name: titan
+  database: native_gcp
+  meta:
+    source_system: Titan
+    native_pattern: lakeflow_connect_sharepoint
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: vendortobuyingofficemapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Banner+EAN+Vcode
+      data_type: string
+    - name: Banner+EAN
+      data_type: string
+    - name: Banner+OrigVcode+OEB
+      data_type: string
+    - name: Banner
+      data_type: string
+    - name: Local EAN
+      data_type: string
+    - name: Product Description
+      data_type: string
+    - name: Vendor Code
+      data_type: string
+    - name: Vendor Name
+      data_type: string
+    - name: Legacy Vendor Code (BDFR only)
+      data_type: string
+    - name: Vendor Code if Orig Vendor considered
+      data_type: string
+    - name: OEB status
+      data_type: string
+    - name: Global Vendor Name
+      data_type: string
+    - name: Original Vendor Code
+      data_type: string
+    - name: Original Global Vendor Name
+      data_type: string
+    - name: Management
+      data_type: string
+    - name: Management (Post Maple)
+      data_type: string
+    - name: Sourcing Director
+      data_type: string
+    - name: RSM Category
+      data_type: string
+    - name: RSM Name
+      data_type: string
+    - name: RSM Location
+      data_type: string
+    - name: PSM Title
+      data_type: string
+    - name: PSM Name
+      data_type: string
+    - name: PSM Location
+      data_type: string
+    - name: Apex Vendor Code
+      data_type: string
+    - name: PC Code
+      data_type: string
+    - name: KSO Product Category
+      data_type: string
+    - name: Product Group
+      data_type: string
+    - name: Sub Cat
+      data_type: string
+    - name: KCM
+      data_type: string
+    - name: Brick Code
+      data_type: string
+    - name: Sub Category Name
+      data_type: string
+    - name: Category Name
+      data_type: string
+    - name: Lead Category Name
+      data_type: string
+    - name: Vendor Record Code (VRC)
+      data_type: string

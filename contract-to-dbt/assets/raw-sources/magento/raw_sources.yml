@@ -1,0 +1,1009 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdib_magento
+  database: native_gcp
+  meta:
+    source_system: Magento
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: magentocategoryes
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: magentocategorypt
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+- name: magento
+  database: native_gcp
+  meta:
+    source_system: Magento
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: magentoproductes
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: magentoproductpt
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: order_store
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: increment_id
+      data_type: string
+    - name: order_id
+      data_type: string
+    - name: store_code
+      data_type: string
+    - name: reallocated
+      data_type: boolean
+    - name: sent_to_trf
+      data_type: timestamp
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+    - name: old_entity_id
+      data_type: string
+  - name: sales_creditmemo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: adjustment_positive
+      data_type: float
+    - name: base_shipping_tax_amount
+      data_type: float
+    - name: store_to_order_rate
+      data_type: float
+    - name: base_discount_amount
+      data_type: float
+    - name: base_to_order_rate
+      data_type: float
+    - name: grand_total
+      data_type: float
+    - name: base_adjustment_negative
+      data_type: float
+    - name: base_subtotal_incl_tax
+      data_type: float
+    - name: shipping_amount
+      data_type: float
+    - name: subtotal_incl_tax
+      data_type: float
+    - name: adjustment_negative
+      data_type: float
+    - name: base_shipping_amount
+      data_type: float
+    - name: store_to_base_rate
+      data_type: float
+    - name: base_to_global_rate
+      data_type: float
+    - name: base_adjustment
+      data_type: float
+    - name: base_subtotal
+      data_type: float
+    - name: discount_amount
+      data_type: float
+    - name: subtotal
+      data_type: float
+    - name: adjustment
+      data_type: float
+    - name: base_grand_total
+      data_type: float
+    - name: base_adjustment_positive
+      data_type: float
+    - name: base_tax_amount
+      data_type: float
+    - name: shipping_tax_amount
+      data_type: float
+    - name: tax_amount
+      data_type: float
+    - name: order_id
+      data_type: string
+    - name: email_sent
+      data_type: boolean
+    - name: send_email
+      data_type: boolean
+    - name: creditmemo_status
+      data_type: string
+    - name: state
+      data_type: string
+    - name: shipping_address_id
+      data_type: string
+    - name: billing_address_id
+      data_type: string
+    - name: invoice_id
+      data_type: string
+    - name: store_currency_code
+      data_type: string
+    - name: order_currency_code
+      data_type: string
+    - name: base_currency_code
+      data_type: string
+    - name: global_currency_code
+      data_type: string
+    - name: transaction_id
+      data_type: string
+    - name: increment_id
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+    - name: discount_tax_compensation_amount
+      data_type: float
+    - name: base_discount_tax_compensation_amount
+      data_type: float
+    - name: shipping_discount_tax_compensation_amount
+      data_type: float
+    - name: base_shipping_discount_tax_compensation_amnt
+      data_type: float
+    - name: shipping_incl_tax
+      data_type: float
+    - name: base_shipping_incl_tax
+      data_type: float
+    - name: discount_description
+      data_type: string
+    - name: customer_note
+      data_type: string
+    - name: customer_note_notify
+      data_type: boolean
+    - name: base_customer_balance_amount
+      data_type: float
+    - name: customer_balance_amount
+      data_type: float
+    - name: bs_customer_bal_total_refunded
+      data_type: float
+    - name: customer_bal_total_refunded
+      data_type: float
+    - name: base_gift_cards_amount
+      data_type: float
+    - name: gift_cards_amount
+      data_type: float
+    - name: gw_base_price
+      data_type: float
+    - name: gw_price
+      data_type: float
+    - name: gw_items_base_price
+      data_type: float
+    - name: gw_items_price
+      data_type: float
+    - name: gw_card_base_price
+      data_type: float
+    - name: gw_card_price
+      data_type: float
+    - name: gw_base_tax_amount
+      data_type: float
+    - name: gw_tax_amount
+      data_type: float
+    - name: gw_items_base_tax_amount
+      data_type: float
+    - name: gw_items_tax_amount
+      data_type: float
+    - name: gw_card_base_tax_amount
+      data_type: float
+    - name: gw_card_tax_amount
+      data_type: float
+    - name: base_reward_currency_amount
+      data_type: float
+    - name: reward_currency_amount
+      data_type: float
+    - name: reward_points_balance
+      data_type: string
+    - name: reward_points_balance_refund
+      data_type: string
+    - name: is_treasury_exported
+      data_type: boolean
+    - name: mirakl_base_shipping_excl_tax
+      data_type: float
+    - name: mirakl_shipping_excl_tax
+      data_type: float
+    - name: mirakl_base_shipping_incl_tax
+      data_type: float
+    - name: mirakl_shipping_incl_tax
+      data_type: float
+  - name: sales_creditmemo_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: parent_id
+      data_type: string
+    - name: base_price
+      data_type: float
+    - name: tax_amount
+      data_type: float
+    - name: base_row_total
+      data_type: float
+    - name: discount_amount
+      data_type: float
+    - name: row_total
+      data_type: float
+    - name: base_discount_amount
+      data_type: float
+    - name: price_incl_tax
+      data_type: float
+    - name: base_tax_amount
+      data_type: float
+    - name: base_price_incl_tax
+      data_type: float
+    - name: qty
+      data_type: float
+    - name: base_cost
+      data_type: float
+    - name: price
+      data_type: float
+    - name: base_row_total_incl_tax
+      data_type: float
+    - name: row_total_incl_tax
+      data_type: float
+    - name: product_id
+      data_type: string
+    - name: order_item_id
+      data_type: string
+    - name: additional_data
+      data_type: string
+    - name: description
+      data_type: string
+    - name: sku
+      data_type: string
+    - name: name
+      data_type: string
+    - name: discount_tax_compensation_amount
+      data_type: float
+    - name: base_discount_tax_compensation_amount
+      data_type: float
+    - name: tax_ratio
+      data_type: string
+    - name: weee_tax_applied
+      data_type: string
+    - name: weee_tax_applied_amount
+      data_type: float
+    - name: weee_tax_applied_row_amount
+      data_type: float
+    - name: weee_tax_disposition
+      data_type: float
+    - name: weee_tax_row_disposition
+      data_type: float
+    - name: base_weee_tax_applied_amount
+      data_type: float
+    - name: base_weee_tax_applied_row_amnt
+      data_type: float
+    - name: base_weee_tax_disposition
+      data_type: float
+    - name: base_weee_tax_row_disposition
+      data_type: float
+  - name: sales_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: state
+      data_type: string
+    - name: status
+      data_type: string
+    - name: coupon_code
+      data_type: string
+    - name: protect_code
+      data_type: string
+    - name: shipping_description
+      data_type: string
+    - name: is_virtual
+      data_type: boolean
+    - name: store_id
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: base_discount_amount
+      data_type: float
+    - name: base_discount_canceled
+      data_type: float
+    - name: base_discount_invoiced
+      data_type: float
+    - name: base_discount_refunded
+      data_type: float
+    - name: base_grand_total
+      data_type: float
+    - name: base_shipping_amount
+      data_type: float
+    - name: base_shipping_canceled
+      data_type: float
+    - name: base_shipping_invoiced
+      data_type: float
+    - name: base_shipping_refunded
+      data_type: float
+    - name: base_shipping_tax_amount
+      data_type: float
+    - name: base_shipping_tax_refunded
+      data_type: float
+    - name: base_subtotal
+      data_type: float
+    - name: base_subtotal_canceled
+      data_type: float
+    - name: base_subtotal_invoiced
+      data_type: float
+    - name: base_subtotal_refunded
+      data_type: float
+    - name: base_tax_amount
+      data_type: float
+    - name: base_tax_canceled
+      data_type: float
+    - name: base_tax_invoiced
+      data_type: float
+    - name: base_tax_refunded
+      data_type: float
+    - name: base_to_global_rate
+      data_type: float
+    - name: base_to_order_rate
+      data_type: float
+    - name: base_total_canceled
+      data_type: float
+    - name: base_total_invoiced
+      data_type: float
+    - name: base_total_invoiced_cost
+      data_type: float
+    - name: base_total_offline_refunded
+      data_type: float
+    - name: base_total_online_refunded
+      data_type: float
+    - name: base_total_paid
+      data_type: float
+    - name: base_total_qty_ordered
+      data_type: float
+    - name: base_total_refunded
+      data_type: float
+    - name: discount_amount
+      data_type: float
+    - name: discount_canceled
+      data_type: float
+    - name: discount_invoiced
+      data_type: float
+    - name: discount_refunded
+      data_type: float
+    - name: grand_total
+      data_type: float
+    - name: shipping_amount
+      data_type: float
+    - name: shipping_canceled
+      data_type: float
+    - name: shipping_invoiced
+      data_type: float
+    - name: shipping_refunded
+      data_type: float
+    - name: shipping_tax_amount
+      data_type: float
+    - name: shipping_tax_refunded
+      data_type: float
+    - name: store_to_base_rate
+      data_type: float
+    - name: store_to_order_rate
+      data_type: float
+    - name: subtotal
+      data_type: float
+    - name: subtotal_canceled
+      data_type: float
+    - name: subtotal_invoiced
+      data_type: float
+    - name: subtotal_refunded
+      data_type: float
+    - name: tax_amount
+      data_type: float
+    - name: tax_canceled
+      data_type: float
+    - name: tax_invoiced
+      data_type: float
+    - name: tax_refunded
+      data_type: float
+    - name: total_canceled
+      data_type: float
+    - name: total_invoiced
+      data_type: float
+    - name: total_offline_refunded
+      data_type: float
+    - name: total_online_refunded
+      data_type: float
+    - name: total_paid
+      data_type: float
+    - name: total_qty_ordered
+      data_type: float
+    - name: total_refunded
+      data_type: float
+    - name: can_ship_partially
+      data_type: boolean
+    - name: can_ship_partially_item
+      data_type: boolean
+    - name: customer_is_guest
+      data_type: boolean
+    - name: customer_note_notify
+      data_type: boolean
+    - name: billing_address_id
+      data_type: string
+    - name: customer_group_id
+      data_type: string
+    - name: edit_increment
+      data_type: string
+    - name: email_sent
+      data_type: boolean
+    - name: send_email
+      data_type: boolean
+    - name: forced_shipment_with_invoice
+      data_type: boolean
+    - name: payment_auth_expiration
+      data_type: string
+    - name: quote_address_id
+      data_type: string
+    - name: quote_id
+      data_type: string
+    - name: shipping_address_id
+      data_type: string
+    - name: adjustment_negative
+      data_type: float
+    - name: adjustment_positive
+      data_type: float
+    - name: base_adjustment_negative
+      data_type: float
+    - name: base_adjustment_positive
+      data_type: float
+    - name: base_shipping_discount_amount
+      data_type: float
+    - name: base_subtotal_incl_tax
+      data_type: float
+    - name: base_total_due
+      data_type: float
+    - name: payment_authorization_amount
+      data_type: float
+    - name: shipping_discount_amount
+      data_type: float
+    - name: subtotal_incl_tax
+      data_type: float
+    - name: total_due
+      data_type: float
+    - name: weight
+      data_type: float
+    - name: customer_dob
+      data_type: date
+    - name: increment_id
+      data_type: string
+    - name: applied_rule_ids
+      data_type: string
+    - name: base_currency_code
+      data_type: string
+    - name: customer_email
+      data_type: string
+    - name: customer_firstname
+      data_type: string
+    - name: customer_lastname
+      data_type: string
+    - name: customer_middlename
+      data_type: string
+    - name: customer_prefix
+      data_type: string
+    - name: customer_suffix
+      data_type: string
+    - name: customer_taxvat
+      data_type: string
+    - name: discount_description
+      data_type: string
+    - name: ext_customer_id
+      data_type: string
+    - name: ext_order_id
+      data_type: string
+    - name: global_currency_code
+      data_type: string
+    - name: hold_before_state
+      data_type: string
+    - name: hold_before_status
+      data_type: string
+    - name: order_currency_code
+      data_type: string
+    - name: relation_child_id
+      data_type: string
+    - name: relation_child_real_id
+      data_type: string
+    - name: relation_parent_id
+      data_type: string
+    - name: relation_parent_real_id
+      data_type: string
+    - name: remote_ip
+      data_type: string
+    - name: shipping_method
+      data_type: string
+    - name: store_currency_code
+      data_type: string
+    - name: store_name
+      data_type: string
+    - name: x_forwarded_for
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+    - name: total_item_count
+      data_type: int
+    - name: customer_gender
+      data_type: string
+    - name: discount_tax_compensation_amount
+      data_type: float
+    - name: base_discount_tax_compensation_amount
+      data_type: float
+    - name: shipping_discount_tax_compensation_amount
+      data_type: float
+    - name: base_shipping_discount_tax_compensation_amnt
+      data_type: float
+    - name: discount_tax_compensation_invoiced
+      data_type: float
+    - name: base_discount_tax_compensation_invoiced
+      data_type: float
+    - name: discount_tax_compensation_refunded
+      data_type: float
+    - name: base_discount_tax_compensation_refunded
+      data_type: float
+    - name: shipping_incl_tax
+      data_type: float
+    - name: base_shipping_incl_tax
+      data_type: float
+    - name: coupon_rule_name
+      data_type: string
+    - name: base_customer_balance_amount
+      data_type: float
+    - name: customer_balance_amount
+      data_type: float
+    - name: base_customer_balance_invoiced
+      data_type: float
+    - name: customer_balance_invoiced
+      data_type: float
+    - name: base_customer_balance_refunded
+      data_type: float
+    - name: customer_balance_refunded
+      data_type: float
+    - name: bs_customer_bal_total_refunded
+      data_type: float
+    - name: customer_bal_total_refunded
+      data_type: float
+    - name: base_gift_cards_amount
+      data_type: float
+    - name: gift_cards_amount
+      data_type: float
+    - name: base_gift_cards_invoiced
+      data_type: float
+    - name: gift_cards_invoiced
+      data_type: float
+    - name: base_gift_cards_refunded
+      data_type: float
+    - name: gift_cards_refunded
+      data_type: float
+    - name: paypal_ipn_customer_notified
+      data_type: boolean
+    - name: reward_points_balance
+      data_type: int
+    - name: base_reward_currency_amount
+      data_type: float
+    - name: reward_currency_amount
+      data_type: float
+    - name: base_rwrd_crrncy_amt_invoiced
+      data_type: float
+    - name: rwrd_currency_amount_invoiced
+      data_type: float
+    - name: base_rwrd_crrncy_amnt_refnded
+      data_type: float
+    - name: rwrd_crrncy_amnt_refunded
+      data_type: float
+    - name: reward_points_balance_refund
+      data_type: int
+    - name: old_entity_id
+      data_type: string
+    - name: ticket_transporteur
+      data_type: string
+    - name: ticket_date
+      data_type: timestamp
+    - name: ticket_order
+      data_type: string
+    - name: sources
+      data_type: string
+    - name: not_shipped
+      data_type: boolean
+    - name: partially_shipped
+      data_type: boolean
+    - name: sources_assignation
+      data_type: string
+    - name: not_assigned
+      data_type: boolean
+    - name: partially_assigned
+      data_type: boolean
+    - name: mp_smtp_email_marketing_synced
+      data_type: boolean
+    - name: mp_smtp_email_marketing_order_created
+      data_type: boolean
+    - name: shipping_codes
+      data_type: string
+    - name: carrier_code
+      data_type: string
+    - name: mirakl_shipping_zone
+      data_type: string
+    - name: mirakl_base_shipping_fee
+      data_type: float
+    - name: mirakl_shipping_fee
+      data_type: float
+    - name: mirakl_base_shipping_excl_tax
+      data_type: float
+    - name: mirakl_shipping_excl_tax
+      data_type: float
+    - name: mirakl_base_shipping_incl_tax
+      data_type: float
+    - name: mirakl_shipping_incl_tax
+      data_type: float
+    - name: mirakl_sent
+      data_type: boolean
+    - name: mirakl_is_offer_incl_tax
+      data_type: boolean
+    - name: mirakl_base_shipping_tax_amount
+      data_type: float
+    - name: mirakl_shipping_tax_amount
+      data_type: float
+    - name: mirakl_base_custom_shipping_tax_amount
+      data_type: float
+    - name: mirakl_custom_shipping_tax_amount
+      data_type: float
+    - name: mirakl_base_shipping_refunded
+      data_type: float
+    - name: mirakl_shipping_refunded
+      data_type: float
+    - name: mirakl_base_shipping_tax_refunded
+      data_type: float
+    - name: mirakl_shipping_tax_refunded
+      data_type: float
+    - name: mirakl_is_shipping_incl_tax
+      data_type: boolean
+  - name: sales_order_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: parent_id
+      data_type: string
+    - name: customer_address_id
+      data_type: string
+    - name: quote_address_id
+      data_type: string
+    - name: region_id
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: fax
+      data_type: string
+    - name: region
+      data_type: string
+    - name: postcode
+      data_type: string
+    - name: lastname
+      data_type: string
+    - name: street
+      data_type: string
+    - name: city
+      data_type: string
+    - name: email
+      data_type: string
+    - name: telephone
+      data_type: string
+    - name: country_id
+      data_type: string
+    - name: firstname
+      data_type: string
+    - name: address_type
+      data_type: string
+    - name: prefix
+      data_type: string
+    - name: middlename
+      data_type: string
+    - name: suffix
+      data_type: string
+    - name: company
+      data_type: string
+    - name: vat_id
+      data_type: string
+    - name: vat_is_valid
+      data_type: boolean
+    - name: vat_request_date
+      data_type: string
+    - name: vat_request_success
+      data_type: boolean
+    - name: old_entity_id
+      data_type: string
+  - name: sales_order_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: item_id
+      data_type: string
+    - name: order_id
+      data_type: string
+    - name: parent_item_id
+      data_type: string
+    - name: quote_item_id
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+    - name: product_id
+      data_type: string
+    - name: product_type
+      data_type: string
+    - name: product_options
+      data_type: string
+    - name: weight
+      data_type: float
+    - name: is_virtual
+      data_type: boolean
+    - name: sku
+      data_type: string
+    - name: name
+      data_type: string
+    - name: description
+      data_type: string
+    - name: applied_rule_ids
+      data_type: string
+    - name: is_qty_decimal
+      data_type: boolean
+    - name: no_discount
+      data_type: boolean
+    - name: qty_backordered
+      data_type: float
+    - name: qty_canceled
+      data_type: float
+    - name: qty_invoiced
+      data_type: float
+    - name: qty_ordered
+      data_type: float
+    - name: qty_refunded
+      data_type: float
+    - name: qty_shipped
+      data_type: float
+    - name: base_cost
+      data_type: float
+    - name: price
+      data_type: float
+    - name: base_price
+      data_type: float
+    - name: original_price
+      data_type: float
+    - name: base_original_price
+      data_type: float
+    - name: tax_percent
+      data_type: float
+    - name: tax_amount
+      data_type: float
+    - name: base_tax_amount
+      data_type: float
+    - name: tax_invoiced
+      data_type: float
+    - name: base_tax_invoiced
+      data_type: float
+    - name: discount_percent
+      data_type: float
+    - name: discount_amount
+      data_type: float
+    - name: base_discount_amount
+      data_type: float
+    - name: discount_invoiced
+      data_type: float
+    - name: base_discount_invoiced
+      data_type: float
+    - name: amount_refunded
+      data_type: float
+    - name: base_amount_refunded
+      data_type: float
+    - name: row_total
+      data_type: float
+    - name: base_row_total
+      data_type: float
+    - name: row_invoiced
+      data_type: float
+    - name: base_row_invoiced
+      data_type: float
+    - name: row_weight
+      data_type: float
+    - name: base_tax_before_discount
+      data_type: float
+    - name: tax_before_discount
+      data_type: float
+    - name: ext_order_item_id
+      data_type: string
+    - name: locked_do_invoice
+      data_type: boolean
+    - name: locked_do_ship
+      data_type: boolean
+    - name: price_incl_tax
+      data_type: float
+    - name: base_price_incl_tax
+      data_type: float
+    - name: row_total_incl_tax
+      data_type: float
+    - name: base_row_total_incl_tax
+      data_type: float
+    - name: discount_tax_compensation_amount
+      data_type: float
+    - name: base_discount_tax_compensation_amount
+      data_type: float
+    - name: discount_tax_compensation_invoiced
+      data_type: float
+    - name: base_discount_tax_compensation_invoiced
+      data_type: float
+    - name: discount_tax_compensation_refunded
+      data_type: float
+    - name: base_discount_tax_compensation_refunded
+      data_type: float
+    - name: tax_canceled
+      data_type: float
+    - name: discount_tax_compensation_canceled
+      data_type: float
+    - name: tax_refunded
+      data_type: float
+    - name: base_tax_refunded
+      data_type: float
+    - name: discount_refunded
+      data_type: float
+    - name: base_discount_refunded
+      data_type: float
+    - name: weee_tax_applied
+      data_type: string
+    - name: weee_tax_applied_amount
+      data_type: float
+    - name: weee_tax_applied_row_amount
+      data_type: float
+    - name: weee_tax_disposition
+      data_type: float
+    - name: weee_tax_row_disposition
+      data_type: float
+    - name: base_weee_tax_applied_amount
+      data_type: float
+    - name: base_weee_tax_applied_row_amnt
+      data_type: float
+    - name: base_weee_tax_disposition
+      data_type: float
+    - name: base_weee_tax_row_disposition
+      data_type: float
+    - name: free_shipping
+      data_type: boolean
+    - name: qty_returned
+      data_type: float
+    - name: old_entity_id
+      data_type: string
+    - name: mirakl_offer_id
+      data_type: string
+    - name: mirakl_shop_id
+      data_type: string
+    - name: mirakl_shop_name
+      data_type: string
+    - name: mirakl_leadtime_to_ship
+      data_type: string
+    - name: mirakl_shipping_type
+      data_type: string
+    - name: mirakl_shipping_type_label
+      data_type: string
+    - name: mirakl_base_shipping_fee
+      data_type: float
+    - name: mirakl_shipping_fee
+      data_type: float
+    - name: mirakl_base_shipping_excl_tax
+      data_type: float
+    - name: mirakl_shipping_excl_tax
+      data_type: float
+    - name: mirakl_base_shipping_incl_tax
+      data_type: float
+    - name: mirakl_shipping_incl_tax
+      data_type: float
+    - name: mirakl_shipping_tax_percent
+      data_type: float
+    - name: mirakl_base_shipping_tax_amount
+      data_type: float
+    - name: mirakl_shipping_tax_amount
+      data_type: float
+    - name: mirakl_shipping_tax_applied
+      data_type: string
+    - name: mirakl_custom_tax_applied
+      data_type: string
+    - name: mirakl_base_custom_shipping_tax_amount
+      data_type: float
+    - name: mirakl_custom_shipping_tax_amount
+      data_type: float
+  - name: sales_order_status
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: status
+      data_type: string
+    - name: label
+      data_type: string
+  - name: sales_order_status_history
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: parent_id
+      data_type: string
+    - name: is_customer_notified
+      data_type: boolean
+    - name: is_visible_on_front
+      data_type: boolean
+    - name: comment
+      data_type: string
+    - name: status
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: entity_name
+      data_type: string
+  - name: sales_shipment_grid
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: increment_id
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: order_increment_id
+      data_type: string
+    - name: order_id
+      data_type: string
+    - name: order_created_at
+      data_type: timestamp
+    - name: payment_method
+      data_type: string
+    - name: shipping_information
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+  - name: sales_shipment_track
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: entity_id
+      data_type: string
+    - name: parent_id
+      data_type: string
+    - name: weight
+      data_type: float
+    - name: qty
+      data_type: float
+    - name: order_id
+      data_type: string
+    - name: track_number
+      data_type: string
+    - name: description
+      data_type: string
+    - name: title
+      data_type: string
+    - name: carrier_code
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp

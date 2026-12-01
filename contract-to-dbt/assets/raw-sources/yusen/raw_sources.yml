@@ -1,0 +1,169 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: yusen
+  database: native_gcp
+  meta:
+    source_system: Yusen
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: yusen_group_icr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DATE
+      data_type: date
+    - name: BANNER NAME
+      data_type: string
+    - name: 3PL
+      data_type: string
+    - name: SHIPMENT ORDER NUMBER (SO)
+      data_type: string
+    - name: SHIPMENT ORDER BOOK DATE (SO)
+      data_type: date
+    - name: CARRIER CONTRACT NUMBER
+      data_type: string
+    - name: PORT OF LOADING (POL)
+      data_type: string
+    - name: PORT OF DESTINATION (POD)
+      data_type: string
+    - name: PORT OF ARRIVAL (POA)
+      data_type: string
+    - name: ORIGIN LOAD TYPE
+      data_type: string
+    - name: DESTINATION LOAD TYPE
+      data_type: string
+    - name: CARRIER CONFIRMED BOOKING DATE
+      data_type: date
+    - name: BOOKING CONFIRMED TO VENDOR
+      data_type: date
+    - name: CONTAINER NUMBER
+      data_type: string
+    - name: CONTAINER SIZE / TYPE
+      data_type: string
+    - name: SUB FOR SIZE
+      data_type: string
+    - name: SUB FOR TYPE
+      data_type: string
+    - name: MOVE TYPE
+      data_type: string
+    - name: CARRIER NAME
+      data_type: string
+    - name: VESSEL NAME
+      data_type: string
+    - name: VOYAGE
+      data_type: string
+    - name: IMO NUMBER
+      data_type: string
+    - name: BILL OF LADING NUMBER (BL)
+      data_type: string
+    - name: CONTAINER SEAL
+      data_type: string
+    - name: FUMIGATION CERTIFICATE Y/N
+      data_type: string
+    - name: LATEST RECEIVED DATE (LRD)
+      data_type: date
+    - name: ESTIMATED CARGO RECEIVED DATE (ECRD)
+      data_type: date
+    - name: ACTUAL CARGO RECEIVED DATE (ACRD)
+      data_type: date
+    - name: CARRIER SI CUT OFF DATE
+      data_type: date
+    - name: CY CUT OFF DATE
+      data_type: date
+    - name: CONTAINER GATE-IN DATE
+      data_type: date
+    - name: FCR NUMBER
+      data_type: string
+    - name: ADVERTISED POL ETD
+      data_type: date
+    - name: POL ETD
+      data_type: date
+    - name: POL ATD
+      data_type: date
+    - name: ORIGINAL POA ETA
+      data_type: date
+    - name: ASN POA ETA
+      data_type: date
+    - name: POA ATA
+      data_type: date
+    - name: CUSTOMS CLEARANCE DATE
+      data_type: date
+    - name: DISCHARGE DATE
+      data_type: date
+    - name: OFF QUAY DATE
+      data_type: date
+    - name: DC ETA
+      data_type: date
+    - name: HAULAGE BOOKING REFERENCE
+      data_type: string
+    - name: BOOKED DELIVERY DATE
+      data_type: date
+    - name: BOOKED DELIVERY TIME
+      data_type: string
+    - name: ACTUAL DC DELIVERY DATE
+      data_type: date
+    - name: ACTUAL DC DELIVERY TIME
+      data_type: string
+    - name: RESTITUTION DATE
+      data_type: date
+    - name: INLAND STORAGE DATE
+      data_type: date
+    - name: OFF DOCK STORAGE LOCATION
+      data_type: string
+    - name: SAP DC
+      data_type: string
+    - name: BOOKED DC
+      data_type: string
+    - name: NETWORK LISTING
+      data_type: string
+    - name: ROUTED DC
+      data_type: string
+    - name: PO NUMBER
+      data_type: string
+    - name: URGENT PO
+      data_type: string
+    - name: PRIORITY
+      data_type: string
+    - name: VENDOR NAME
+      data_type: string
+    - name: EAN
+      data_type: string
+    - name: SAP ARTICLE NO
+      data_type: string
+    - name: SKU DESCRIPTION
+      data_type: string
+    - name: OSO ITEM CAT DESC
+      data_type: string
+    - name: PO Qty
+      data_type: double
+    - name: Booked Qty
+      data_type: double
+    - name: ACTUAL QTY
+      data_type: double
+    - name: ACTUAL CTN
+      data_type: double
+    - name: ACTUAL KG
+      data_type: double
+    - name: ACTUAL CBM
+      data_type: double
+    - name: LOAD SEQUENCE
+      data_type: int
+    - name: LOADING METHOD
+      data_type: string
+    - name: 3PL COMMENT
+      data_type: string
+    - name: TEU
+      data_type: string
+    - name: DANGEROUS/HAZARDOUS GOODS (DG)
+      data_type: string
+    - name: CONTAINER UNIQUE ID
+      data_type: string
+    - name: Carrier Booking Number
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,144 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: coreiq
+  database: native_gcp
+  meta:
+    source_system: CoreIQ
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: coreiq_webapp_tables_sourced
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: coreiq_webapp_data_scopes_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: int
+    - name: email
+      data_type: string
+    - name: banner_id
+      data_type: string
+    - name: group_id
+      data_type: int
+    - name: supplier_id
+      data_type: string
+    - name: brand_id
+      data_type: string
+    - name: entity
+      data_type: string
+    - name: type
+      data_type: string
+    - name: profile
+      data_type: string
+    - name: subscription_started_at
+      data_type: timestamp
+    - name: subscription_ended_at
+      data_type: timestamp
+    - name: export_frequency_for_licence
+      data_type: string
+    - name: package_id
+      data_type: string
+    - name: created_at
+      data_type: string
+    - name: updated_at
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: coreiq_move_data
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TransactionID
+      data_type: string
+    - name: SalesTicketNo
+      data_type: string
+    - name: ChannelCode
+      data_type: int
+    - name: EANCode
+      data_type: string
+    - name: CompanyCode
+      data_type: string
+    - name: BeginDateTime
+      data_type: timestamp
+    - name: CurrencyCode
+      data_type: string
+    - name: ReturnCode
+      data_type: string
+    - name: ReturnLabel
+      data_type: string
+    - name: CashDeskCode
+      data_type: int
+    - name: SaleDateTime
+      data_type: timestamp
+    - name: LoyaltyCardNumber
+      data_type: string
+    - name: HostessCode
+      data_type: string
+    - name: TransactionTypeCode
+      data_type: string
+    - name: ItemLineNumber
+      data_type: int
+    - name: Material
+      data_type: string
+    - name: SiteCode
+      data_type: string
+    - name: VendorCode
+      data_type: string
+    - name: SalesDocNo
+      data_type: string
+    - name: Quantity
+      data_type: decimal
+    - name: SaleValueExcTax
+      data_type: decimal
+    - name: SaleValueIncTax
+      data_type: decimal
+    - name: DiscountValue
+      data_type: decimal
+    - name: TaxPercentage
+      data_type: decimal
+    - name: RegularSalesUnitPrice
+      data_type: decimal
+    - name: GrossMargin
+      data_type: decimal
+    - name: MovingAveragePrice
+      data_type: decimal
+    - name: CustomerId
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: coreiq_webapp_users_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: int
+    - name: name
+      data_type: string
+    - name: email
+      data_type: string
+    - name: is_active
+      data_type: int
+    - name: language
+      data_type: string
+    - name: created_at
+      data_type: timestamp
+    - name: updated_at
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

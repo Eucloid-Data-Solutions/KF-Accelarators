@@ -1,0 +1,123 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: cartegie
+  database: native_gcp
+  meta:
+    source_system: Cartegie
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: rnvpmembershipimport_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DimMembershipCardKey
+      data_type: bigint
+    - name: Address1
+      data_type: string
+    - name: Address2
+      data_type: string
+    - name: Address3
+      data_type: string
+    - name: Address4
+      data_type: string
+    - name: Address5
+      data_type: string
+    - name: Address6
+      data_type: string
+    - name: PostalCode
+      data_type: string
+    - name: CountryIsoCode
+      data_type: string
+    - name: RNVP_Address1
+      data_type: string
+    - name: RNVP_Address2
+      data_type: string
+    - name: RNVP_Address3
+      data_type: string
+    - name: RNVP_Address4
+      data_type: string
+    - name: RNVP_Address5
+      data_type: string
+    - name: RNVP_Address6
+      data_type: string
+    - name: RNVP_PostalCode
+      data_type: string
+    - name: RNVP_CountryIsoCode
+      data_type: string
+    - name: RNVP_SCORING
+      data_type: string
+    - name: LONGITUDE
+      data_type: string
+    - name: LATITUDE
+      data_type: string
+    - name: IRIS
+      data_type: string
+    - name: PG
+      data_type: string
+    - name: RNVP_Date
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: rnvpcustomerimport_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DimCustomerKey
+      data_type: bigint
+    - name: DimCustomerAddressKey
+      data_type: bigint
+    - name: Address1
+      data_type: string
+    - name: Address2
+      data_type: string
+    - name: Address3
+      data_type: string
+    - name: Address4
+      data_type: string
+    - name: Address5
+      data_type: string
+    - name: Address6
+      data_type: string
+    - name: AddressId
+      data_type: string
+    - name: PostalCode
+      data_type: string
+    - name: CountryIsoCode
+      data_type: string
+    - name: RNVP_Address1
+      data_type: string
+    - name: RNVP_Address2
+      data_type: string
+    - name: RNVP_Address3
+      data_type: string
+    - name: RNVP_Address4
+      data_type: string
+    - name: RNVP_Address5
+      data_type: string
+    - name: RNVP_Address6
+      data_type: string
+    - name: RNVP_PostalCode
+      data_type: string
+    - name: RNVP_CountryIsoCode
+      data_type: string
+    - name: RNVP_SCORING
+      data_type: string
+    - name: LONGITUDE
+      data_type: string
+    - name: LATITUDE
+      data_type: string
+    - name: IRIS
+      data_type: string
+    - name: PG
+      data_type: string
+    - name: RNVP_Date
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

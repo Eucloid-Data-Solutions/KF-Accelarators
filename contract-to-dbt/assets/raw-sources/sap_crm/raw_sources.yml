@@ -1,0 +1,479 @@
+# NOT PREDICTED: native pattern is connector-defined or undecided; V1 columns shown as-is.
+version: 2
+sources:
+- name: sap_crm
+  database: native_gcp
+  meta:
+    source_system: SAP_CRM
+    native_pattern: sap_datasphere_publish
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: but000_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: PARTNER
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: BPKIND
+      data_type: string
+    - name: BU_GROUP
+      data_type: string
+    - name: BPEXT
+      data_type: string
+    - name: BU_SORT1
+      data_type: string
+    - name: BU_SORT2
+      data_type: string
+    - name: SOURCE
+      data_type: string
+    - name: TITLE
+      data_type: string
+    - name: XDELE
+      data_type: boolean
+    - name: XBLCK
+      data_type: boolean
+    - name: AUGRP
+      data_type: string
+    - name: TITLE_LET
+      data_type: string
+    - name: BU_LOGSYS
+      data_type: string
+    - name: CONTACT
+      data_type: string
+    - name: NOT_RELEASED
+      data_type: boolean
+    - name: NOT_LG_COMPETENT
+      data_type: boolean
+    - name: PRINT_MODE
+      data_type: string
+    - name: BP_EEW_DUMMY
+      data_type: string
+    - name: ZZJOB_ROLE
+      data_type: string
+    - name: NAME_ORG1
+      data_type: string
+    - name: NAME_ORG2
+      data_type: string
+    - name: NAME_ORG3
+      data_type: string
+    - name: NAME_ORG4
+      data_type: string
+    - name: LEGAL_ENTY
+      data_type: string
+    - name: IND_SECTOR
+      data_type: string
+    - name: LEGAL_ORG
+      data_type: string
+    - name: FOUND_DAT
+      data_type: date
+    - name: LIQUID_DAT
+      data_type: date
+    - name: LOCATION_1
+      data_type: string
+    - name: LOCATION_2
+      data_type: string
+    - name: LOCATION_3
+      data_type: string
+    - name: NAME_LAST
+      data_type: string
+    - name: NAME_FIRST
+      data_type: string
+    - name: NAME_LST2
+      data_type: string
+    - name: NAME_LAST2
+      data_type: string
+    - name: NAMEMIDDLE
+      data_type: string
+    - name: TITLE_ACA1
+      data_type: string
+    - name: TITLE_ACA2
+      data_type: string
+    - name: TITLE_ROYL
+      data_type: string
+    - name: PREFIX1
+      data_type: string
+    - name: PREFIX2
+      data_type: string
+    - name: NAME1_TEXT
+      data_type: string
+    - name: NICKNAME
+      data_type: string
+    - name: INITIALS
+      data_type: string
+    - name: NAMEFORMAT
+      data_type: string
+    - name: NAMCOUNTRY
+      data_type: string
+    - name: LANGU_CORR
+      data_type: string
+    - name: XSEXM
+      data_type: boolean
+    - name: XSEXF
+      data_type: boolean
+    - name: BIRTHPL
+      data_type: string
+    - name: MARST
+      data_type: string
+    - name: EMPLO
+      data_type: string
+    - name: JOBGR
+      data_type: string
+    - name: NATIO
+      data_type: string
+    - name: CNTAX
+      data_type: string
+    - name: CNDSC
+      data_type: string
+    - name: PERSNUMBER
+      data_type: string
+    - name: XSEXU
+      data_type: boolean
+    - name: XUBNAME
+      data_type: string
+    - name: BU_LANGU
+      data_type: string
+    - name: GENDER
+      data_type: string
+    - name: BIRTHDT
+      data_type: date
+    - name: DEATHDT
+      data_type: date
+    - name: PERNO
+      data_type: string
+    - name: CHILDREN
+      data_type: string
+    - name: MEM_HOUSE
+      data_type: int
+    - name: BIRTHDT_STATUS
+      data_type: string
+    - name: PARTGRPTYP
+      data_type: string
+    - name: NAME_GRP1
+      data_type: string
+    - name: NAME_GRP2
+      data_type: string
+    - name: MC_NAME1
+      data_type: string
+    - name: MC_NAME2
+      data_type: string
+    - name: CRUSR
+      data_type: string
+    - name: CRDAT
+      data_type: date
+    - name: CRTIM
+      data_type: timestamp
+    - name: CHUSR
+      data_type: string
+    - name: CHDAT
+      data_type: date
+    - name: CHTIM
+      data_type: timestamp
+    - name: PARTNER_GUID
+      data_type: string
+    - name: ADDRCOMM
+      data_type: string
+    - name: TD_SWITCH
+      data_type: boolean
+    - name: IS_ORG_CENTRE
+      data_type: boolean
+    - name: DB_KEY
+      data_type: bigint
+    - name: VALID_FROM
+      data_type: int
+    - name: VALID_TO
+      data_type: int
+    - name: XPCPT
+      data_type: boolean
+    - name: NATPERS
+      data_type: boolean
+  - name: but0id_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: PARTNER
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: IDNUMBER
+      data_type: string
+    - name: INSTITUTE
+      data_type: string
+    - name: ENTRY_DATE
+      data_type: date
+    - name: VALID_DATE_FROM
+      data_type: date
+    - name: VALID_DATE_TO
+      data_type: date
+    - name: COUNTRY
+      data_type: string
+    - name: REGION
+      data_type: string
+    - name: IDNUMBER_GUID
+      data_type: string
+    - name: BP_EEW_BUT0ID
+      data_type: string
+  - name: crmd_activity_h_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: GUID
+      data_type: string
+    - name: CATEGORY
+      data_type: string
+    - name: PRIORITY
+      data_type: int
+    - name: OBJECTIVE
+      data_type: string
+    - name: DIRECTION
+      data_type: string
+    - name: EXTERN_ACT_ID
+      data_type: string
+    - name: ADDRESS_ID
+      data_type: string
+    - name: PRIVATE_FLAG
+      data_type: boolean
+    - name: COMPLETION
+      data_type: int
+    - name: ACT_LOCATION
+      data_type: string
+    - name: ACTIVITY_H_DUMMY
+      data_type: string
+    - name: ZZGAS_CERT
+      data_type: string
+    - name: ZZELEC_CERT
+      data_type: string
+    - name: ZZWORKS_GUARNTEE
+      data_type: string
+    - name: CALENDAR
+      data_type: boolean
+    - name: TASK
+      data_type: boolean
+    - name: CLASS
+      data_type: string
+  - name: crmd_link_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: GUID_HI
+      data_type: string
+    - name: GUID_SET
+      data_type: string
+    - name: OBJTYPE_HI
+      data_type: string
+    - name: OBJTYPE_SET
+      data_type: string
+  - name: crmd_orderadm_h_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: GUID
+      data_type: string
+    - name: OBJECT_ID
+      data_type: string
+    - name: PROCESS_TYPE
+      data_type: string
+    - name: POSTING_DATE
+      data_type: date
+    - name: DESCRIPTION
+      data_type: string
+    - name: DESCR_LANGUAGE
+      data_type: string
+    - name: LOGICAL_SYSTEM
+      data_type: string
+    - name: CRM_RELEASE
+      data_type: string
+    - name: SCENARIO
+      data_type: string
+    - name: TEMPLATE_TYPE
+      data_type: string
+    - name: CREATED_AT
+      data_type: timestamp
+    - name: CREATED_BY
+      data_type: string
+    - name: CHANGED_AT
+      data_type: timestamp
+    - name: CHANGED_BY
+      data_type: string
+    - name: HEAD_CHANGED_AT
+      data_type: timestamp
+    - name: ORDERADM_H_DUMMY
+      data_type: string
+    - name: ZZERPSALESREF
+      data_type: string
+    - name: ZZ_PROJ_REF_NUM
+      data_type: string
+    - name: ZZFLD00003F
+      data_type: date
+    - name: ZZFLD00003G
+      data_type: string
+    - name: ZZFLD00003J
+      data_type: string
+    - name: ZZFLD00003K
+      data_type: string
+    - name: ZZFLD00003L
+      data_type: string
+    - name: ZZFLD00003M
+      data_type: string
+    - name: ZZFLD00003N
+      data_type: date
+    - name: ZZFLD00003I
+      data_type: string
+    - name: ZZFLD00003P
+      data_type: string
+    - name: ZZFLD000044
+      data_type: string
+    - name: ZZFLD000047
+      data_type: string
+    - name: INPUT_CHANNEL
+      data_type: string
+    - name: BTX_CLASS
+      data_type: string
+    - name: AUTH_SCOPE
+      data_type: string
+    - name: COMP_TX_HEADER
+      data_type: bigint
+    - name: OBJECT_TYPE
+      data_type: string
+    - name: ARCHIVING_FLAG
+      data_type: boolean
+    - name: DESCRIPTION_UC
+      data_type: string
+    - name: OBJECT_ID_OK
+      data_type: boolean
+    - name: VERIFY_DATE
+      data_type: string
+    - name: CRM_CHANGED_AT
+      data_type: timestamp
+    - name: POSTPROCESS_AT
+      data_type: timestamp
+  - name: crmd_partner_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: PARTNER_GUID
+      data_type: string
+    - name: GUID
+      data_type: string
+    - name: COMPRESSED
+      data_type: boolean
+    - name: ATTRIBUTES
+      data_type: boolean
+    - name: KIND_OF_ENTRY
+      data_type: string
+    - name: CUST_ATTR_DB
+      data_type: boolean
+    - name: CUST_REL_DB
+      data_type: boolean
+    - name: PARTNER_FCT
+      data_type: string
+    - name: PARTNER_NO
+      data_type: string
+    - name: DISPLAY_TYPE
+      data_type: string
+    - name: NO_TYPE
+      data_type: string
+    - name: MAINPARTNER
+      data_type: boolean
+    - name: RELATION_PARTNER
+      data_type: string
+    - name: ADDR_NR
+      data_type: string
+    - name: ADDR_NP
+      data_type: string
+    - name: ADDR_TYPE
+      data_type: string
+    - name: ADDR_ORIGIN
+      data_type: string
+    - name: STD_BP_ADDRESS
+      data_type: boolean
+    - name: ADDR_OPERATION
+      data_type: string
+    - name: CALENDAR
+      data_type: boolean
+    - name: DISABLED
+      data_type: boolean
+    - name: ERROR_FLAG
+      data_type: boolean
+    - name: PARTNER_SRC_SYS
+      data_type: string
+    - name: PARTNER_DUMMY
+      data_type: string
+    - name: COMP_PRD_DB
+      data_type: string
+  - name: crmv_activity_st_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: int
+    - name: PROCESS_TYPE
+      data_type: string
+    - name: STSMA
+      data_type: string
+    - name: ESTAT
+      data_type: string
+    - name: SPRAS
+      data_type: string
+    - name: TXT04
+      data_type: string
+    - name: TXT30
+      data_type: string
+  - name: crm_jest_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: int
+    - name: OBJNR
+      data_type: bigint
+    - name: STAT
+      data_type: string
+    - name: INACT
+      data_type: boolean
+    - name: CHGNR
+      data_type: int
+  - name: scapptseg_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: APPT_GUID
+      data_type: string
+    - name: APPL_GUID
+      data_type: string
+    - name: TST_FROM
+      data_type: timestamp
+    - name: ZONE_FROM
+      data_type: string
+    - name: TST_TO
+      data_type: timestamp
+    - name: ZONE_TO
+      data_type: string
+    - name: APPT_TYPE
+      data_type: string
+    - name: TXT_PUB_ID
+      data_type: string
+    - name: ENTRY_BY
+      data_type: string
+    - name: ENTRY_TST
+      data_type: timestamp
+    - name: CHANGE_BY
+      data_type: string
+    - name: CHANGE_TST
+      data_type: timestamp

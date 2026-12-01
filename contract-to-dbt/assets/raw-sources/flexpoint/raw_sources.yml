@@ -1,0 +1,69 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdib_flexpoint
+  database: native_gcp
+  meta:
+    source_system: Flexpoint
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: flexpoint
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ANYO
+      data_type: int
+    - name: ANYOMES
+      data_type: int
+    - name: ANNEE_MOIS_JOUR
+      data_type: date
+    - name: CODE_ETAB
+      data_type: int
+    - name: NUMERO_TICKET
+      data_type: string
+    - name: NUMERO_ORDRE
+      data_type: int
+    - name: NUMERO_CLIENT
+      data_type: string
+    - name: CODE_ARTICLE
+      data_type: string
+    - name: CA_HT_REAL
+      data_type: string
+    - name: CA_TTC_REAL
+      data_type: string
+    - name: MG_REAL
+      data_type: string
+    - name: PRIX_VENTE_APPLIQUE
+      data_type: string
+    - name: QTE_CAISSE
+      data_type: string
+    - name: TAUX_TVA
+      data_type: string
+    - name: RAISON_MODIF_PRIX_VENTE
+      data_type: string
+    - name: CODE_RETOUR
+      data_type: string
+    - name: LIBELLE_RETOUR
+      data_type: string
+    - name: CODE_HOTESSE
+      data_type: int
+    - name: ANNEE_MOIS_JOUR_HEURE
+      data_type: timestamp
+    - name: CODE_CAISSE
+      data_type: string
+    - name: CODE_POSTAL
+      data_type: string
+    - name: CODE_COMUN
+      data_type: string
+    - name: TENDER_TYPE
+      data_type: string
+    - name: INVOICE
+      data_type: string
+    - name: SAP_ARTICLE
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

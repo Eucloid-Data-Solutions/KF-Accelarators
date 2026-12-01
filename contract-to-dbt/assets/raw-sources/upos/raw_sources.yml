@@ -1,0 +1,53 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: upos
+  database: native_gcp
+  meta:
+    source_system: UPOS
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: payments
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Date
+      data_type: string
+    - name: Shop
+      data_type: string
+    - name: POSId
+      data_type: string
+    - name: POSTransactionId
+      data_type: string
+    - name: CashierId
+      data_type: string
+    - name: TransactionType
+      data_type: string
+    - name: MID
+      data_type: string
+    - name: TID
+      data_type: string
+    - name: TerminalId
+      data_type: string
+    - name: DeclineReason
+      data_type: string
+    - name: Amount
+      data_type: string
+    - name: MaskedPAN
+      data_type: string
+    - name: Hash
+      data_type: string
+    - name: CardDateExpiration
+      data_type: string
+    - name: Acquirer
+      data_type: string
+    - name: PAR
+      data_type: string
+    - name: IsVoided
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

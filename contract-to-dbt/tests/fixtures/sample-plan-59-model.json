@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "models": 59,
+  "external_tables": 60,
+  "rows_per_source": 5,
+  "tests": {
+    "not_null": 59,
+    "unique": 59,
+    "relationships": 58
+  }
+}

@@ -1,0 +1,3080 @@
+# NOT PREDICTED: native pattern is connector-defined or undecided; V1 columns shown as-is.
+version: 2
+sources:
+- name: sap_fnr
+  database: native_gcp
+  meta:
+    source_system: SAP_FNR
+    native_pattern: sap_datasphere_publish
+    predicted: false
+    type_basis: connector-defined or undecided
+  tables:
+  - name: dd07t
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: DOMNAME
+      data_type: string
+    - name: DDLANGUAGE
+      data_type: string
+    - name: AS4LOCAL
+      data_type: string
+    - name: VALPOS
+      data_type: string
+    - name: AS4VERS
+      data_type: string
+    - name: DDTEXT
+      data_type: string
+    - name: DOMVAL_LD
+      data_type: string
+    - name: DOMVAL_HD
+      data_type: string
+    - name: DOMVALUE_L
+      data_type: string
+  - name: fda11hdr
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: ORDID
+      data_type: string
+    - name: ORDID
+      data_type: string
+    - name: ORTYPE
+      data_type: string
+    - name: PRTROLEFR
+      data_type: string
+    - name: PRTIDFR
+      data_type: string
+    - name: PRTIDFR
+      data_type: string
+    - name: LOCIDFR
+      data_type: string
+    - name: LOCIDFR
+      data_type: string
+    - name: PRTROLETO
+      data_type: string
+    - name: PRTIDTO
+      data_type: string
+    - name: PRTIDTO
+      data_type: string
+    - name: LOCIDTO
+      data_type: string
+    - name: LOCIDTO
+      data_type: string
+    - name: TSTTYPEFRT
+      data_type: string
+    - name: TZONEFRT
+      data_type: string
+    - name: TSTFRFRT
+      data_type: timestamp
+    - name: TSTTOFRT
+      data_type: timestamp
+    - name: TSTTYPETOT
+      data_type: string
+    - name: TZONETOT
+      data_type: string
+    - name: TSTFRTOT
+      data_type: timestamp
+    - name: TSTTOTOT
+      data_type: timestamp
+    - name: HDRSTATE
+      data_type: string
+    - name: CREUSR
+      data_type: string
+    - name: CRETST
+      data_type: timestamp
+    - name: CHGUSR
+      data_type: string
+    - name: CHGTST
+      data_type: timestamp
+    - name: CHGMODE
+      data_type: string
+  - name: fda12it2
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: ITMID
+      data_type: string
+    - name: ITMID
+      data_type: string
+    - name: ORDID
+      data_type: string
+    - name: ORDID
+      data_type: string
+    - name: ORTYPE
+      data_type: string
+    - name: ITMTYPE
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: TTYPE
+      data_type: string
+    - name: PRTROLETO
+      data_type: string
+    - name: PRTIDTO
+      data_type: string
+    - name: PRTIDTO
+      data_type: string
+    - name: LOCIDTO
+      data_type: string
+    - name: LOCIDTO
+      data_type: string
+    - name: PRTROLEFR
+      data_type: string
+    - name: PRTIDFR
+      data_type: string
+    - name: PRTIDFR
+      data_type: string
+    - name: LOCIDFR
+      data_type: string
+    - name: LOCIDFR
+      data_type: string
+    - name: ITMSTATE
+      data_type: string
+    - name: TSTTYPETOT
+      data_type: string
+    - name: TZONETOT
+      data_type: string
+    - name: TSTFRTOT
+      data_type: timestamp
+    - name: TSTTOTOT
+      data_type: timestamp
+    - name: TSTTYPEFRT
+      data_type: string
+    - name: TZONEFRT
+      data_type: string
+    - name: TSTFRFRT
+      data_type: timestamp
+    - name: TSTTOFRT
+      data_type: timestamp
+    - name: QTY
+      data_type: decimal
+    - name: UOM
+      data_type: string
+    - name: QTYG
+      data_type: decimal
+    - name: UOMG
+      data_type: string
+    - name: CREUSR
+      data_type: string
+    - name: CRETST
+      data_type: timestamp
+    - name: CHGUSR
+      data_type: string
+    - name: CHGTST
+      data_type: timestamp
+    - name: CHGMODE
+      data_type: string
+  - name: fda17mp2
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: ORDID
+      data_type: string
+    - name: ORDID
+      data_type: string
+    - name: ITMID
+      data_type: string
+    - name: ITMID
+      data_type: string
+    - name: PRTID
+      data_type: string
+    - name: PRTID
+      data_type: string
+    - name: BSKEY
+      data_type: string
+    - name: ORTYPE
+      data_type: string
+    - name: ORDNO
+      data_type: string
+    - name: ITMNO
+      data_type: string
+    - name: OWNERFLG
+      data_type: string
+  - name: fda1opi1
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: CLIENT
+      data_type: int
+    - name: ITMID
+      data_type: string
+    - name: ITMID
+      data_type: string
+    - name: ORDID
+      data_type: string
+    - name: ORDID
+      data_type: string
+    - name: ORTYPE
+      data_type: string
+    - name: TRPID
+      data_type: string
+    - name: TRPID
+      data_type: string
+    - name: SLSNR
+      data_type: string
+    - name: MATKL
+      data_type: string
+    - name: RELIND
+      data_type: string
+    - name: RELTST
+      data_type: timestamp
+    - name: ORDERTST
+      data_type: timestamp
+    - name: DELIVTST
+      data_type: timestamp
+    - name: QUANTREACH
+      data_type: timestamp
+    - name: PLANNER_PUR
+      data_type: string
+    - name: NETQUAN
+      data_type: decimal
+    - name: NETQUAN_FIRST
+      data_type: decimal
+    - name: SAFTY
+      data_type: decimal
+    - name: SAFTY_FIRST
+      data_type: decimal
+    - name: BUOM
+      data_type: string
+    - name: DELIVQUAN
+      data_type: decimal
+    - name: DELIVUNIT
+      data_type: string
+    - name: ITMPVAL
+      data_type: decimal
+    - name: ITMSVAL
+      data_type: decimal
+    - name: PLANTST
+      data_type: timestamp
+    - name: PLANTST_FRP
+      data_type: timestamp
+    - name: RFCHANGE
+      data_type: string
+    - name: CHANGE_REASON
+      data_type: string
+    - name: PURCHASE_ORG
+      data_type: string
+    - name: PURCHASE_GRP
+      data_type: string
+    - name: PROCESSING_METH
+      data_type: string
+    - name: CONSIGNMENT
+      data_type: string
+    - name: GENERIC_ATTR
+      data_type: string
+    - name: ROUNDING_INFO
+      data_type: string
+    - name: UNROUNDED_QUAN
+      data_type: decimal
+    - name: UNROUNDED_UNIT
+      data_type: string
+    - name: CONTRACT_HDR
+      data_type: string
+    - name: CONTRACT_ITM
+      data_type: string
+    - name: PRODUCT
+      data_type: string
+    - name: PRODUCT
+      data_type: string
+    - name: CONTRACT_FLAG
+      data_type: string
+    - name: HARDLIMIT_QUAN
+      data_type: decimal
+    - name: HARDLIMIT_TYPE
+      data_type: int
+    - name: SOFTLIMIT_QUAN
+      data_type: decimal
+    - name: SOFTLIMIT_TYPE
+      data_type: int
+    - name: MINTROC_QUAN
+      data_type: decimal
+    - name: PARTIAL_QUAN
+      data_type: decimal
+    - name: MANUAL_DATES
+      data_type: boolean
+    - name: Q_B_RES_MIN
+      data_type: decimal
+    - name: Q_B_EOQ
+      data_type: decimal
+    - name: Q_B_BALANCING
+      data_type: decimal
+    - name: Q_B_RES_ADD
+      data_type: decimal
+    - name: Q_B_RES_TLO
+      data_type: decimal
+    - name: PREALLOC_1ST
+      data_type: decimal
+    - name: PREALLOC
+      data_type: decimal
+    - name: TU
+      data_type: int
+    - name: GI_QUANTITY
+      data_type: decimal
+    - name: GI_QUANT_UNIT
+      data_type: string
+    - name: GI_COMPLETED
+      data_type: string
+    - name: MD_INCOMPLETE
+      data_type: string
+    - name: CREUSR
+      data_type: string
+    - name: CRETST
+      data_type: timestamp
+    - name: CHGUSR
+      data_type: string
+    - name: CHGTST
+      data_type: timestamp
+    - name: CHGMODE
+      data_type: string
+  - name: fre_dif_assign
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: DIFNR
+      data_type: string
+    - name: LOCID
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: LOCGRP
+      data_type: string
+  - name: fre_dif_define
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: DIFID
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: GRANTP
+      data_type: string
+    - name: KPRM
+      data_type: string
+    - name: CUKY
+      data_type: string
+    - name: UNIT
+      data_type: string
+    - name: SCALE
+      data_type: decimal
+    - name: USEREF
+      data_type: string
+    - name: DIFEFFECT_SIGN
+      data_type: string
+    - name: ALEVEL
+      data_type: string
+    - name: FCSTCOR_ALEVEL
+      data_type: string
+    - name: OUTCORR
+      data_type: boolean
+    - name: AUTOCHNG
+      data_type: boolean
+    - name: OVERRULE
+      data_type: string
+    - name: PHORIZON
+      data_type: smallint
+    - name: LEAD_TIME
+      data_type: smallint
+    - name: FOLLOW_UP_TIME
+      data_type: smallint
+    - name: THRESHOLD_VALUE
+      data_type: smallint
+    - name: ANCHOR_OBLIGATOR
+      data_type: boolean
+    - name: NRNR_INT
+      data_type: string
+    - name: NRNR_EXT
+      data_type: string
+    - name: NRASS
+      data_type: string
+    - name: GRPID
+      data_type: string
+    - name: SCHEMAID
+      data_type: string
+    - name: NOT_RELEV_SUI
+      data_type: boolean
+    - name: INACTIVE
+      data_type: boolean
+    - name: RS_RELEVANT
+      data_type: boolean
+    - name: DIF_EFF_SIGN_RS
+      data_type: string
+    - name: FIRSTTIME_FACTOR
+      data_type: decimal
+    - name: NEW_LISTED_ESTIMEQN
+      data_type: boolean
+  - name: fre_dif_occurr
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: DIFNR
+      data_type: string
+    - name: DIFID
+      data_type: string
+    - name: VALID_FROM
+      data_type: date
+    - name: VALID_TO
+      data_type: date
+    - name: RECUR
+      data_type: boolean
+    - name: VALUE
+      data_type: decimal
+    - name: ACTIVE
+      data_type: boolean
+    - name: ASSIGNED
+      data_type: boolean
+    - name: REF_FIELD
+      data_type: string
+    - name: MEMOFLAG
+      data_type: boolean
+    - name: INS_MODE
+      data_type: string
+    - name: INS_UNAME
+      data_type: string
+    - name: INS_TIME
+      data_type: timestamp
+    - name: UPD_UNAME
+      data_type: string
+    - name: UPD_TIME
+      data_type: timestamp
+    - name: WPID
+      data_type: string
+  - name: fre_dif_occ_txt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: DIFNR
+      data_type: string
+    - name: LANGU
+      data_type: string
+    - name: TEXT
+      data_type: string
+  - name: fre_lane
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LOCTO
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: LOCTOTYPE
+      data_type: string
+    - name: LOCFR
+      data_type: string
+    - name: SLSNR
+      data_type: string
+    - name: TDSRC
+      data_type: string
+    - name: EKORG
+      data_type: string
+    - name: CONSI
+      data_type: string
+    - name: EBELN
+      data_type: string
+    - name: EBELP
+      data_type: string
+    - name: VALFR
+      data_type: string
+    - name: VALTO
+      data_type: string
+    - name: TRPID
+      data_type: string
+    - name: SPRIO
+      data_type: string
+    - name: TGIPRT
+      data_type: string
+    - name: MINLS
+      data_type: string
+    - name: MAXLS
+      data_type: string
+    - name: IDNLF
+      data_type: string
+    - name: VARPUOM
+      data_type: string
+    - name: PRORD
+      data_type: string
+    - name: PRORES
+      data_type: string
+    - name: PROCYC
+      data_type: string
+    - name: PLANNER_PUR
+      data_type: string
+    - name: PLIFZ
+      data_type: string
+    - name: OPTIMHOR
+      data_type: string
+    - name: BZQ_ACTIVE
+      data_type: string
+    - name: BSTME
+      data_type: string
+    - name: SPRKZ
+      data_type: string
+    - name: PURTIME
+      data_type: string
+    - name: OPMGROUPINGLEVEL
+      data_type: string
+    - name: MEASGRSUP
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: PROCESSING_METH
+      data_type: string
+    - name: CHGTST
+      data_type: string
+    - name: CHGUSER
+      data_type: string
+    - name: CHGPROCESS
+      data_type: string
+    - name: TD_BLOB_1
+      data_type: string
+    - name: TD_BLOB_2
+      data_type: string
+    - name: TD_BLOB_3
+      data_type: string
+    - name: TD_BLOB_4
+      data_type: string
+    - name: TD_BLOB_5
+      data_type: string
+    - name: TD_BLOB_NN
+      data_type: string
+    - name: PPC_BLOB_1
+      data_type: string
+    - name: PPC_BLOB_2
+      data_type: string
+    - name: PPC_BLOB_3
+      data_type: string
+    - name: PPC_BLOB_4
+      data_type: string
+    - name: PPC_BLOB_5
+      data_type: string
+    - name: PPC_BLOB_NN
+      data_type: string
+  - name: fre_loc_relprof
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LOCTYPE
+      data_type: string
+    - name: LOCID
+      data_type: string
+    - name: SRCLOCTYPE
+      data_type: string
+    - name: SRCLOCID
+      data_type: string
+    - name: SLSNR
+      data_type: string
+    - name: PROOPREL
+      data_type: string
+  - name: fre_matloc_frp
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LOCID
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: LOCNO
+      data_type: string
+    - name: LOCNOFR
+      data_type: string
+    - name: LOCFRTYPE
+      data_type: string
+    - name: MAABC
+      data_type: string
+    - name: SELLCLASS
+      data_type: int
+    - name: SERVICELEVEL
+      data_type: decimal
+    - name: RPSTATUS
+      data_type: string
+    - name: FORECAST_METHOD
+      data_type: string
+    - name: PLANNER_PUR
+      data_type: string
+    - name: MINSTOCK
+      data_type: decimal
+    - name: MEINS
+      data_type: string
+    - name: SLSNR
+      data_type: string
+    - name: PRORD
+      data_type: string
+    - name: PRORES
+      data_type: string
+    - name: OPMGROUPINGLEVEL
+      data_type: string
+    - name: BSTME
+      data_type: string
+    - name: VARPUOM
+      data_type: string
+    - name: MEASGRSUP
+      data_type: string
+    - name: MEASGRBUY
+      data_type: string
+    - name: PCOST
+      data_type: decimal
+    - name: CONSREFMATID
+      data_type: string
+    - name: CONSREFLOCID
+      data_type: string
+    - name: CONSREFVALTO
+      data_type: timestamp
+    - name: CONSREFFAC
+      data_type: decimal
+    - name: CONSREFFCSTBASE
+      data_type: string
+    - name: CONSREFFCSTCONSSALC
+      data_type: boolean
+    - name: CONSINIT
+      data_type: boolean
+    - name: DIFINIT
+      data_type: boolean
+    - name: FCSTBASE
+      data_type: string
+    - name: FCSTCONSSALC
+      data_type: string
+    - name: PROFCST
+      data_type: string
+    - name: PROREPL
+      data_type: string
+    - name: PROSL
+      data_type: string
+    - name: PLANNINGDATE
+      data_type: timestamp
+    - name: LOCFR
+      data_type: string
+    - name: PLANDATE
+      data_type: timestamp
+    - name: RELDATE
+      data_type: timestamp
+    - name: ORDDATE
+      data_type: timestamp
+    - name: GIDATE
+      data_type: timestamp
+    - name: DELIVDATE
+      data_type: timestamp
+    - name: AVAILDATE
+      data_type: timestamp
+    - name: REPLEADTIME
+      data_type: int
+    - name: SCHEDTYPE
+      data_type: string
+    - name: MINCOVR
+      data_type: string
+    - name: MAXCOVR
+      data_type: string
+    - name: END_FIRST_DP
+      data_type: timestamp
+    - name: BLANK_EXC31
+      data_type: boolean
+    - name: BLANK_EXC3
+      data_type: boolean
+    - name: START_LISTING
+      data_type: timestamp
+    - name: FCSTREL
+      data_type: boolean
+    - name: FCSTTP
+      data_type: timestamp
+    - name: FCOUTDAY
+      data_type: string
+    - name: FCOUTWEEK
+      data_type: string
+    - name: ORDERFCSTREL
+      data_type: string
+    - name: GRKEY
+      data_type: string
+    - name: INITBUY_DONE
+      data_type: string
+    - name: CLASSMEAN
+      data_type: decimal
+    - name: PREVDAYACTIVE
+      data_type: boolean
+    - name: CONSWEEKHOR
+      data_type: int
+    - name: PROOQO
+      data_type: string
+    - name: STOCK
+      data_type: decimal
+    - name: FRP_MINSTOCK
+      data_type: decimal
+    - name: REORD
+      data_type: decimal
+    - name: TARGETSTOCK
+      data_type: decimal
+    - name: MINTROC
+      data_type: string
+    - name: MAXTROC
+      data_type: string
+    - name: MAXSTOCK
+      data_type: decimal
+    - name: SHLF_LFE_REQ_MIN
+      data_type: int
+    - name: LISTTO
+      data_type: timestamp
+    - name: MINLS
+      data_type: decimal
+    - name: PROCL
+      data_type: string
+    - name: GROUP_SLS
+      data_type: boolean
+    - name: GROUP_EKORG
+      data_type: boolean
+    - name: GROUP_EKGRP
+      data_type: boolean
+    - name: GROUP_DELIVDATE
+      data_type: boolean
+    - name: GROUP_PROCMETHOD
+      data_type: boolean
+    - name: GROUP_CONSI
+      data_type: boolean
+    - name: GROUP_BADI_OPM_003
+      data_type: boolean
+    - name: EKORG
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: PROCESSING_METH
+      data_type: string
+    - name: CONSI
+      data_type: string
+    - name: PD_LAST_UPDATE
+      data_type: timestamp
+    - name: DISCARDZEROCONS
+      data_type: boolean
+    - name: FCTP_RECALC_FR
+      data_type: timestamp
+    - name: FCTP_RECALC_TO
+      data_type: timestamp
+    - name: FRP_ORDER
+      data_type: string
+    - name: NUMPASTWEEKS
+      data_type: int
+    - name: NUMOUTLIERPEAK
+      data_type: int
+    - name: NUMOUTLIERVALLY
+      data_type: int
+    - name: CURRZEROSTOCK
+      data_type: int
+    - name: NUMZEROSTOCK
+      data_type: int
+    - name: NUMZEROCONS
+      data_type: int
+    - name: MINCONS
+      data_type: decimal
+    - name: MAXCONS
+      data_type: decimal
+    - name: CURRCONS
+      data_type: decimal
+    - name: STDDEV
+      data_type: decimal
+    - name: MEANVAL
+      data_type: decimal
+    - name: SAFETYAMNT_STOCKPERIOD
+      data_type: decimal
+    - name: TRPID
+      data_type: string
+    - name: PROEXCP
+      data_type: string
+    - name: BALREL
+      data_type: string
+    - name: TU_SPLIT
+      data_type: boolean
+    - name: LIMITNEGSTOCKREL
+      data_type: string
+    - name: NEG_STOCK_LIMIT
+      data_type: decimal
+    - name: NG_STCK_LM_INIT
+      data_type: boolean
+    - name: BLOCKING_REASON
+      data_type: string
+    - name: UDF_STATUS
+      data_type: string
+    - name: FCSTHOR
+      data_type: timestamp
+    - name: MINSTOCK_DYN_MEAN
+      data_type: decimal
+    - name: MINSTOCK_DYN_DEV
+      data_type: decimal
+  - name: fre_msg
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDANT
+      data_type: string
+    - name: MSGHDL
+      data_type: string
+    - name: PROBCLASS
+      data_type: string
+    - name: MSGTYPE
+      data_type: string
+    - name: MSGID
+      data_type: string
+    - name: MSGNO
+      data_type: string
+    - name: MSGV1
+      data_type: string
+    - name: MSGV2
+      data_type: string
+    - name: MSGV3
+      data_type: string
+    - name: MSGV4
+      data_type: string
+    - name: MSG_CATEGORY
+      data_type: string
+    - name: HIGH_LEVEL_REF
+      data_type: string
+    - name: IS_ASSIGNED
+      data_type: boolean
+    - name: CREATIONTSTAMP
+      data_type: timestamp
+    - name: USR
+      data_type: string
+    - name: TCODE
+      data_type: string
+    - name: PROG
+      data_type: string
+    - name: MOD
+      data_type: string
+    - name: DELETIONTSTAMP
+      data_type: timestamp
+    - name: STATUS
+      data_type: boolean
+    - name: OPM_FLAG
+      data_type: boolean
+    - name: SUPPRESS_EXTRACT
+      data_type: boolean
+    - name: SUPPRESS_DISPLAY
+      data_type: boolean
+    - name: SUPPRESS_IN_SUI
+      data_type: boolean
+  - name: fre_notes_txt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDANT
+      data_type: string
+    - name: NOTE_KEY_1
+      data_type: string
+    - name: NOTE_KEY_2
+      data_type: string
+    - name: BO_TYPE
+      data_type: string
+    - name: LINE_NO
+      data_type: string
+    - name: TEXT
+      data_type: string
+  - name: fre_procyc
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROCYC
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: STANDVAL
+      data_type: int
+    - name: TIMEPERIOD
+      data_type: string
+    - name: RDAY
+      data_type: string
+    - name: RWEEK
+      data_type: string
+    - name: MONDAY
+      data_type: boolean
+    - name: TUESDAY
+      data_type: boolean
+    - name: WEDNESDAY
+      data_type: boolean
+    - name: THURSDAY
+      data_type: boolean
+    - name: FRIDAY
+      data_type: boolean
+    - name: SATURDAY
+      data_type: boolean
+    - name: SUNDAY
+      data_type: boolean
+    - name: EXCEPTVALMON
+      data_type: int
+    - name: EXCEPTVALTUE
+      data_type: int
+    - name: EXCEPTVALWED
+      data_type: int
+    - name: EXCEPTVALTHU
+      data_type: int
+    - name: EXCEPTVALFRI
+      data_type: int
+    - name: EXCEPTVALSAT
+      data_type: int
+    - name: EXCEPTVALSUN
+      data_type: int
+    - name: CALCPAR
+      data_type: string
+    - name: NEXTPREVIOUS_DEL
+      data_type: string
+    - name: NEXTPREVIOUS_ORD
+      data_type: string
+    - name: VALGICAL_ORD
+      data_type: string
+    - name: VALGICAL
+      data_type: string
+    - name: START_DATE
+      data_type: date
+    - name: START_WEEK
+      data_type: string
+    - name: SDATE
+      data_type: timestamp
+    - name: PLIFZ_STRATEGY
+      data_type: string
+    - name: SCHEDTYPE_MON
+      data_type: string
+    - name: SCHEDTYPE_TUE
+      data_type: string
+    - name: SCHEDTYPE_WED
+      data_type: string
+    - name: SCHEDTYPE_THU
+      data_type: string
+    - name: SCHEDTYPE_FRI
+      data_type: string
+    - name: SCHEDTYPE_SAT
+      data_type: string
+    - name: SCHEDTYPE_SUN
+      data_type: string
+    - name: MINCOVR_MON
+      data_type: string
+    - name: MINCOVR_TUE
+      data_type: string
+    - name: MINCOVR_WED
+      data_type: string
+    - name: MINCOVR_THU
+      data_type: string
+    - name: MINCOVR_FRI
+      data_type: string
+    - name: MINCOVR_SAT
+      data_type: string
+    - name: MINCOVR_SUN
+      data_type: string
+    - name: MAXCOVR_MON
+      data_type: string
+    - name: MAXCOVR_TUE
+      data_type: string
+    - name: MAXCOVR_WED
+      data_type: string
+    - name: MAXCOVR_THU
+      data_type: string
+    - name: MAXCOVR_FRI
+      data_type: string
+    - name: MAXCOVR_SAT
+      data_type: string
+    - name: MAXCOVR_SUN
+      data_type: string
+  - name: fre_proprel_h
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROOPREL
+      data_type: string
+  - name: fre_proprel_i
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROOPREL
+      data_type: string
+    - name: RCONDNO
+      data_type: string
+    - name: RCOBJ
+      data_type: string
+    - name: RCOBJVAL
+      data_type: string
+    - name: RCTYPE
+      data_type: string
+    - name: RCTHRVAL
+      data_type: decimal
+    - name: RCDIM
+      data_type: string
+    - name: RCUNIT
+      data_type: string
+    - name: RCWAERS
+      data_type: string
+    - name: RCPRIO
+      data_type: string
+    - name: VALIDTO
+      data_type: date
+  - name: fre_proprel_txt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROOPREL
+      data_type: string
+    - name: LANGU
+      data_type: string
+    - name: PROOPREL_TXT
+      data_type: string
+  - name: fre_prprealloc
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROPREALLOC
+      data_type: string
+    - name: SOURCE_WEEK
+      data_type: string
+    - name: TARGET_WEEK
+      data_type: string
+    - name: PERCENTAGE
+      data_type: decimal
+    - name: DELTAONLY
+      data_type: boolean
+  - name: fre_prpreal_txt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROPREALLOC
+      data_type: string
+    - name: LANGU
+      data_type: string
+    - name: PROFILETXT
+      data_type: string
+  - name: fre_prrepl
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PROREPL
+      data_type: string
+    - name: XDEFAULT_DC
+      data_type: boolean
+    - name: XDEFAULT_ST
+      data_type: boolean
+    - name: XDEFAULT
+      data_type: string
+    - name: REPLIGNLOSTSALES
+      data_type: boolean
+    - name: IGNLOSTSALES_MIN
+      data_type: boolean
+    - name: REPLROUNDTO1
+      data_type: decimal
+    - name: REPLCONDORDPER
+      data_type: string
+    - name: REPLCLEVELGEN
+      data_type: decimal
+    - name: REPLCLEVELSS1
+      data_type: decimal
+    - name: REPLCLEVELSS2
+      data_type: decimal
+    - name: REPLCLEVELFS1
+      data_type: decimal
+    - name: REPLCLEVELFS2
+      data_type: decimal
+    - name: REPLCLEVELNSS
+      data_type: decimal
+    - name: REPLCLEVELNFS
+      data_type: decimal
+    - name: REPLCLEVELFRESH
+      data_type: decimal
+    - name: REPLCLEVELSTOCK
+      data_type: decimal
+    - name: REPLUSEDYNPS
+      data_type: boolean
+    - name: REPLDYNPSMEANTYP
+      data_type: string
+    - name: REPLDYNPSAVGGEN
+      data_type: decimal
+    - name: REPLDYNPSAVGUSS1
+      data_type: decimal
+    - name: REPLDYNPSAVGUSS2
+      data_type: decimal
+    - name: REPLDYNPSAVGSS1
+      data_type: decimal
+    - name: REPLDYNPSAVGSS2
+      data_type: decimal
+    - name: REPLDYNPSAVGFS1
+      data_type: decimal
+    - name: REPLDYNPSAVGFS2
+      data_type: decimal
+    - name: REPLDYNPSVARGEN
+      data_type: decimal
+    - name: REPLDYNPSVARUSS1
+      data_type: decimal
+    - name: REPLDYNPSVARUSS2
+      data_type: decimal
+    - name: REPLDYNPSVARSS1
+      data_type: decimal
+    - name: REPLDYNPSVARSS2
+      data_type: decimal
+    - name: REPLDYNPSVARFS1
+      data_type: decimal
+    - name: REPLDYNPSVARFS2
+      data_type: decimal
+    - name: REPLDDWTYPE
+      data_type: boolean
+    - name: REPLWEIGHTMO
+      data_type: decimal
+    - name: REPLWEIGHTTU
+      data_type: decimal
+    - name: REPLWEIGHTWE
+      data_type: decimal
+    - name: REPLWEIGHTTH
+      data_type: decimal
+    - name: REPLWEIGHTFR
+      data_type: decimal
+    - name: REPLWEIGHTSA
+      data_type: decimal
+    - name: REPLWEIGHTSU
+      data_type: decimal
+    - name: REPLDDWLIMIT
+      data_type: string
+    - name: REPLDDWSMOOTH
+      data_type: decimal
+    - name: REPLDISTHOL
+      data_type: boolean
+    - name: REPLDISTHOLPRE
+      data_type: int
+    - name: REPLDISTHOLPOST
+      data_type: int
+    - name: REPLTYPEMAXSTOCK
+      data_type: string
+    - name: REPLDEACTTARGST
+      data_type: decimal
+    - name: USEAGGORDERFC
+      data_type: boolean
+    - name: USEAOFTYPE
+      data_type: string
+    - name: AOFNOINIT
+      data_type: boolean
+    - name: OFFSETAGGORDERFC
+      data_type: decimal
+    - name: OFFSETAOF_FS2
+      data_type: decimal
+    - name: OFFSETAOF_FS1
+      data_type: decimal
+    - name: OFFSETAOF_SS2
+      data_type: decimal
+    - name: OFFSETAOF_SS1
+      data_type: decimal
+    - name: OFFSETAOF_USS2
+      data_type: decimal
+    - name: OFFSETAOF_USS1
+      data_type: decimal
+    - name: OFFSETAOF_DP_FS2
+      data_type: string
+    - name: OFFSETAOF_DP_FS1
+      data_type: string
+    - name: OFFSETAOF_DP_SS2
+      data_type: string
+    - name: OFFSETAOF_DP_SS1
+      data_type: string
+    - name: OFFSETAOF_DP_US2
+      data_type: string
+    - name: OFFSETAOF_DP_US1
+      data_type: string
+    - name: AGGOFCHOR_FCHOR
+      data_type: boolean
+    - name: AGGORDFCHOR
+      data_type: string
+    - name: OP_HOR
+      data_type: string
+  - name: fre_prres_head
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PRORES
+      data_type: string
+    - name: RESNETWEIGHT
+      data_type: boolean
+  - name: fre_prres_item
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PRORES
+      data_type: string
+    - name: RESCAT
+      data_type: string
+    - name: RESCOUNT
+      data_type: string
+    - name: RESTYPE
+      data_type: string
+    - name: RESAMOUNTFR
+      data_type: decimal
+    - name: RESAMOUNTTO
+      data_type: decimal
+    - name: MEINH
+      data_type: string
+    - name: RESWAERS
+      data_type: string
+    - name: RESDISCOUNT
+      data_type: decimal
+    - name: RESDISCARD
+      data_type: decimal
+    - name: RESFALLBACK
+      data_type: string
+    - name: TLO_MAX_WGT
+      data_type: decimal
+    - name: TLO_MAX_WGT_UOM
+      data_type: string
+    - name: TLO_MAX_HGT
+      data_type: decimal
+    - name: TLO_MAX_HGT_UOM
+      data_type: string
+    - name: TLO_NUM_PAL_POS
+      data_type: int
+    - name: TLO_STACKABLE
+      data_type: boolean
+    - name: TLO_PAL_UOM
+      data_type: string
+    - name: TLO_QP_UOM
+      data_type: string
+    - name: TLO_LAY_UOM
+      data_type: string
+    - name: TLO_MIN_FIL_VOL
+      data_type: decimal
+    - name: TLO_MIN_FIL_WGT
+      data_type: decimal
+    - name: TLO_PALB_WGT
+      data_type: decimal
+    - name: TLO_PALB_WGT_UOM
+      data_type: string
+    - name: TLO_PALB_HGT
+      data_type: decimal
+    - name: TLO_PALB_HGT_UOM
+      data_type: string
+    - name: TLO_PROFILE
+      data_type: string
+    - name: TLO_ORDER_SPLIT
+      data_type: boolean
+    - name: RESDISCOUNT_ABS
+      data_type: decimal
+    - name: RESDISCOUNT_CURR
+      data_type: string
+    - name: RESDISCOUNT_FLG
+      data_type: boolean
+    - name: TLO_DISABLED
+      data_type: boolean
+    - name: ORIG_RESWAERS
+      data_type: string
+    - name: ORIG_RESDISCOUNT_CURR
+      data_type: string
+  - name: fre_prres_txt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PRORES
+      data_type: string
+    - name: LANGU
+      data_type: string
+    - name: PROFILETEXT
+      data_type: string
+  - name: fre_prsubst_m_t
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SUBST_PROFILE
+      data_type: string
+    - name: LANGU
+      data_type: string
+    - name: PROFILETEXT
+      data_type: string
+  - name: fre_subst_assmt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: SUBST_ASSMT_ID
+      data_type: string
+    - name: SUBST_ASSMT_ID
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: LOCID
+      data_type: string
+    - name: MATIDSUBST
+      data_type: string
+    - name: MATIDSUBST
+      data_type: string
+    - name: LOCTYPE
+      data_type: string
+    - name: SUBST_CTRL
+      data_type: string
+    - name: SUBST_PROFILE
+      data_type: string
+    - name: SW_TST_BEGIN
+      data_type: date
+    - name: SW_TST_END
+      data_type: date
+    - name: QTY_FACTOR_ORIG
+      data_type: int
+    - name: QTY_FACTOR_SUBST
+      data_type: int
+    - name: UOM_ORIG
+      data_type: string
+    - name: UOM_SUBST
+      data_type: string
+    - name: CONSREFFAC_SUB
+      data_type: decimal
+    - name: LVORM
+      data_type: boolean
+  - name: fre_trprod2
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LOCFR
+      data_type: string
+    - name: LOCTO
+      data_type: string
+    - name: LOCTOTYPE
+      data_type: string
+    - name: SLSNR
+      data_type: string
+    - name: TRNAME
+      data_type: string
+    - name: PRORES
+      data_type: string
+    - name: OPMGROUPINGLEVEL
+      data_type: string
+    - name: PROCYC
+      data_type: string
+    - name: PLANNER_PUR
+      data_type: string
+    - name: PLIFZ
+      data_type: int
+    - name: PURTIME
+      data_type: int
+    - name: OPTIMHOR
+      data_type: string
+    - name: TDFIELDS
+      data_type: string
+    - name: BZQ_ACTIVE
+      data_type: boolean
+    - name: SPRIO
+      data_type: decimal
+  - name: forecast_fnr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: PLANT
+      data_type: string
+    - name: MATERIAL
+      data_type: string
+    - name: START_DATE
+      data_type: string
+    - name: BUOM
+      data_type: string
+    - name: CONS_DATA01
+      data_type: string
+    - name: STOCK_TODAY01
+      data_type: string
+    - name: FC_DIF_EFFECT01
+      data_type: string
+    - name: FC_DIF_EFFECT02
+      data_type: string
+    - name: FC_DIF_EFFECT03
+      data_type: string
+    - name: FC_DIF_EFFECT04
+      data_type: string
+    - name: FC_DIF_EFFECT05
+      data_type: string
+    - name: FC_DIF_EFFECT06
+      data_type: string
+    - name: FC_DIF_EFFECT07
+      data_type: string
+    - name: FC_DIF_EFFECT08
+      data_type: string
+    - name: FC_DIF_EFFECT09
+      data_type: string
+    - name: FC_DIF_EFFECT10
+      data_type: string
+    - name: FC_DIF_EFFECT11
+      data_type: string
+    - name: FC_DIF_EFFECT12
+      data_type: string
+    - name: FC_DIF_EFFECT13
+      data_type: string
+    - name: FC_DIF_EFFECT14
+      data_type: string
+    - name: FC_DIF_EFFECT15
+      data_type: string
+    - name: FC_DIF_EFFECT16
+      data_type: string
+    - name: FC_DIF_EFFECT17
+      data_type: string
+    - name: FC_DIF_EFFECT18
+      data_type: string
+    - name: FC_DIF_EFFECT19
+      data_type: string
+    - name: FC_DIF_EFFECT20
+      data_type: string
+    - name: FC_DIF_EFFECT21
+      data_type: string
+    - name: FC_DIF_EFFECT22
+      data_type: string
+    - name: FC_DIF_EFFECT23
+      data_type: string
+    - name: FC_DIF_EFFECT24
+      data_type: string
+    - name: FC_DIF_EFFECT25
+      data_type: string
+    - name: FC_DIF_EFFECT26
+      data_type: string
+    - name: FC_DIF_EFFECT27
+      data_type: string
+    - name: FC_DIF_EFFECT28
+      data_type: string
+    - name: FC_DIF_EFFECT29
+      data_type: string
+    - name: FC_DIF_EFFECT30
+      data_type: string
+    - name: FC_DIF_EFFECT31
+      data_type: string
+    - name: FC_DIF_EFFECT32
+      data_type: string
+    - name: FC_DIF_EFFECT33
+      data_type: string
+    - name: FC_DIF_EFFECT34
+      data_type: string
+    - name: FC_DIF_EFFECT35
+      data_type: string
+    - name: FC_DIF_EFFECT36
+      data_type: string
+    - name: FC_DIF_EFFECT37
+      data_type: string
+    - name: FC_DIF_EFFECT38
+      data_type: string
+    - name: FC_DIF_EFFECT39
+      data_type: string
+    - name: FC_DIF_EFFECT40
+      data_type: string
+    - name: FC_DIF_EFFECT41
+      data_type: string
+    - name: FC_DIF_EFFECT42
+      data_type: string
+    - name: FC_DIF_EFFECT43
+      data_type: string
+    - name: FC_DIF_EFFECT44
+      data_type: string
+    - name: FC_DIF_EFFECT45
+      data_type: string
+    - name: FC_DIF_EFFECT46
+      data_type: string
+    - name: FC_DIF_EFFECT47
+      data_type: string
+    - name: FC_DIF_EFFECT48
+      data_type: string
+    - name: FC_DIF_EFFECT49
+      data_type: string
+    - name: FC_DIF_EFFECT50
+      data_type: string
+    - name: FC_DIF_EFFECT51
+      data_type: string
+    - name: FC_DIF_EFFECT52
+      data_type: string
+    - name: FC_DIF_EFFECT53
+      data_type: string
+    - name: ACTIVE_FC_MEAN01
+      data_type: string
+    - name: ACTIVE_FC_MEAN02
+      data_type: string
+    - name: ACTIVE_FC_MEAN03
+      data_type: string
+    - name: ACTIVE_FC_MEAN04
+      data_type: string
+    - name: ACTIVE_FC_MEAN05
+      data_type: string
+    - name: ACTIVE_FC_MEAN06
+      data_type: string
+    - name: ACTIVE_FC_MEAN07
+      data_type: string
+    - name: ACTIVE_FC_MEAN08
+      data_type: string
+    - name: ACTIVE_FC_MEAN09
+      data_type: string
+    - name: ACTIVE_FC_MEAN10
+      data_type: string
+    - name: ACTIVE_FC_MEAN11
+      data_type: string
+    - name: ACTIVE_FC_MEAN12
+      data_type: string
+    - name: ACTIVE_FC_MEAN13
+      data_type: string
+    - name: ACTIVE_FC_MEAN14
+      data_type: string
+    - name: ACTIVE_FC_MEAN15
+      data_type: string
+    - name: ACTIVE_FC_MEAN16
+      data_type: string
+    - name: ACTIVE_FC_MEAN17
+      data_type: string
+    - name: ACTIVE_FC_MEAN18
+      data_type: string
+    - name: ACTIVE_FC_MEAN19
+      data_type: string
+    - name: ACTIVE_FC_MEAN20
+      data_type: string
+    - name: ACTIVE_FC_MEAN21
+      data_type: string
+    - name: ACTIVE_FC_MEAN22
+      data_type: string
+    - name: ACTIVE_FC_MEAN23
+      data_type: string
+    - name: ACTIVE_FC_MEAN24
+      data_type: string
+    - name: ACTIVE_FC_MEAN25
+      data_type: string
+    - name: ACTIVE_FC_MEAN26
+      data_type: string
+    - name: ACTIVE_FC_MEAN27
+      data_type: string
+    - name: ACTIVE_FC_MEAN28
+      data_type: string
+    - name: ACTIVE_FC_MEAN29
+      data_type: string
+    - name: ACTIVE_FC_MEAN30
+      data_type: string
+    - name: ACTIVE_FC_MEAN31
+      data_type: string
+    - name: ACTIVE_FC_MEAN32
+      data_type: string
+    - name: ACTIVE_FC_MEAN33
+      data_type: string
+    - name: ACTIVE_FC_MEAN34
+      data_type: string
+    - name: ACTIVE_FC_MEAN35
+      data_type: string
+    - name: ACTIVE_FC_MEAN36
+      data_type: string
+    - name: ACTIVE_FC_MEAN37
+      data_type: string
+    - name: ACTIVE_FC_MEAN38
+      data_type: string
+    - name: ACTIVE_FC_MEAN39
+      data_type: string
+    - name: ACTIVE_FC_MEAN40
+      data_type: string
+    - name: ACTIVE_FC_MEAN41
+      data_type: string
+    - name: ACTIVE_FC_MEAN42
+      data_type: string
+    - name: ACTIVE_FC_MEAN43
+      data_type: string
+    - name: ACTIVE_FC_MEAN44
+      data_type: string
+    - name: ACTIVE_FC_MEAN45
+      data_type: string
+    - name: ACTIVE_FC_MEAN46
+      data_type: string
+    - name: ACTIVE_FC_MEAN47
+      data_type: string
+    - name: ACTIVE_FC_MEAN48
+      data_type: string
+    - name: ACTIVE_FC_MEAN49
+      data_type: string
+    - name: ACTIVE_FC_MEAN50
+      data_type: string
+    - name: ACTIVE_FC_MEAN51
+      data_type: string
+    - name: ACTIVE_FC_MEAN52
+      data_type: string
+    - name: ACTIVE_FC_MEAN53
+      data_type: string
+    - name: ORD_FC01
+      data_type: string
+    - name: ORD_FC02
+      data_type: string
+    - name: ORD_FC03
+      data_type: string
+    - name: ORD_FC04
+      data_type: string
+    - name: ORD_FC05
+      data_type: string
+    - name: ORD_FC06
+      data_type: string
+    - name: ORD_FC07
+      data_type: string
+    - name: ORD_FC08
+      data_type: string
+    - name: ORD_FC09
+      data_type: string
+    - name: ORD_FC10
+      data_type: string
+    - name: ORD_FC11
+      data_type: string
+    - name: ORD_FC12
+      data_type: string
+    - name: ORD_FC13
+      data_type: string
+    - name: ORD_FC14
+      data_type: string
+    - name: ORD_FC15
+      data_type: string
+    - name: ORD_FC16
+      data_type: string
+    - name: ORD_FC17
+      data_type: string
+    - name: ORD_FC18
+      data_type: string
+    - name: ORD_FC19
+      data_type: string
+    - name: ORD_FC20
+      data_type: string
+    - name: ORD_FC21
+      data_type: string
+    - name: ORD_FC22
+      data_type: string
+    - name: ORD_FC23
+      data_type: string
+    - name: ORD_FC24
+      data_type: string
+    - name: ORD_FC25
+      data_type: string
+    - name: ORD_FC26
+      data_type: string
+    - name: ORD_FC27
+      data_type: string
+    - name: ORD_FC28
+      data_type: string
+    - name: ORD_FC29
+      data_type: string
+    - name: ORD_FC30
+      data_type: string
+    - name: ORD_FC31
+      data_type: string
+    - name: ORD_FC32
+      data_type: string
+    - name: ORD_FC33
+      data_type: string
+    - name: ORD_FC34
+      data_type: string
+    - name: ORD_FC35
+      data_type: string
+    - name: ORD_FC36
+      data_type: string
+    - name: ORD_FC37
+      data_type: string
+    - name: ORD_FC38
+      data_type: string
+    - name: ORD_FC39
+      data_type: string
+    - name: ORD_FC40
+      data_type: string
+    - name: ORD_FC41
+      data_type: string
+    - name: ORD_FC42
+      data_type: string
+    - name: ORD_FC43
+      data_type: string
+    - name: ORD_FC44
+      data_type: string
+    - name: ORD_FC45
+      data_type: string
+    - name: ORD_FC46
+      data_type: string
+    - name: ORD_FC47
+      data_type: string
+    - name: ORD_FC48
+      data_type: string
+    - name: ORD_FC49
+      data_type: string
+    - name: ORD_FC50
+      data_type: string
+    - name: ORD_FC51
+      data_type: string
+    - name: ORD_FC52
+      data_type: string
+    - name: ORD_FC53
+      data_type: string
+    - name: PLND_GR01
+      data_type: string
+    - name: PLND_GR02
+      data_type: string
+    - name: PLND_GR03
+      data_type: string
+    - name: PLND_GR04
+      data_type: string
+    - name: PLND_GR05
+      data_type: string
+    - name: PLND_GR06
+      data_type: string
+    - name: PLND_GR07
+      data_type: string
+    - name: PLND_GR08
+      data_type: string
+    - name: PLND_GR09
+      data_type: string
+    - name: PLND_GR10
+      data_type: string
+    - name: PLND_GR11
+      data_type: string
+    - name: PLND_GR12
+      data_type: string
+    - name: PLND_GR13
+      data_type: string
+    - name: PLND_GR14
+      data_type: string
+    - name: PLND_GR15
+      data_type: string
+    - name: PLND_GR16
+      data_type: string
+    - name: PLND_GR17
+      data_type: string
+    - name: PLND_GR18
+      data_type: string
+    - name: PLND_GR19
+      data_type: string
+    - name: PLND_GR20
+      data_type: string
+    - name: PLND_GR21
+      data_type: string
+    - name: PLND_GR22
+      data_type: string
+    - name: PLND_GR23
+      data_type: string
+    - name: PLND_GR24
+      data_type: string
+    - name: PLND_GR25
+      data_type: string
+    - name: PLND_GR26
+      data_type: string
+    - name: PLND_GR27
+      data_type: string
+    - name: PLND_GR28
+      data_type: string
+    - name: PLND_GR29
+      data_type: string
+    - name: PLND_GR30
+      data_type: string
+    - name: PLND_GR31
+      data_type: string
+    - name: PLND_GR32
+      data_type: string
+    - name: PLND_GR33
+      data_type: string
+    - name: PLND_GR34
+      data_type: string
+    - name: PLND_GR35
+      data_type: string
+    - name: PLND_GR36
+      data_type: string
+    - name: PLND_GR37
+      data_type: string
+    - name: PLND_GR38
+      data_type: string
+    - name: PLND_GR39
+      data_type: string
+    - name: PLND_GR40
+      data_type: string
+    - name: PLND_GR41
+      data_type: string
+    - name: PLND_GR42
+      data_type: string
+    - name: PLND_GR43
+      data_type: string
+    - name: PLND_GR44
+      data_type: string
+    - name: PLND_GR45
+      data_type: string
+    - name: PLND_GR46
+      data_type: string
+    - name: PLND_GR47
+      data_type: string
+    - name: PLND_GR48
+      data_type: string
+    - name: PLND_GR49
+      data_type: string
+    - name: PLND_GR50
+      data_type: string
+    - name: PLND_GR51
+      data_type: string
+    - name: PLND_GR52
+      data_type: string
+    - name: PLND_GR53
+      data_type: string
+    - name: ACTIVE_FC_MAX01
+      data_type: string
+    - name: ACTIVE_FC_MAX02
+      data_type: string
+    - name: ACTIVE_FC_MAX03
+      data_type: string
+    - name: ACTIVE_FC_MAX04
+      data_type: string
+    - name: ACTIVE_FC_MAX05
+      data_type: string
+    - name: ACTIVE_FC_MAX06
+      data_type: string
+    - name: ACTIVE_FC_MAX07
+      data_type: string
+    - name: ACTIVE_FC_MAX08
+      data_type: string
+    - name: ACTIVE_FC_MAX09
+      data_type: string
+    - name: ACTIVE_FC_MAX10
+      data_type: string
+    - name: ACTIVE_FC_MAX11
+      data_type: string
+    - name: ACTIVE_FC_MAX12
+      data_type: string
+    - name: ACTIVE_FC_MAX13
+      data_type: string
+    - name: ACTIVE_FC_MAX14
+      data_type: string
+    - name: ACTIVE_FC_MAX15
+      data_type: string
+    - name: ACTIVE_FC_MAX16
+      data_type: string
+    - name: ACTIVE_FC_MAX17
+      data_type: string
+    - name: ACTIVE_FC_MAX18
+      data_type: string
+    - name: ACTIVE_FC_MAX19
+      data_type: string
+    - name: ACTIVE_FC_MAX20
+      data_type: string
+    - name: ACTIVE_FC_MAX21
+      data_type: string
+    - name: ACTIVE_FC_MAX22
+      data_type: string
+    - name: ACTIVE_FC_MAX23
+      data_type: string
+    - name: ACTIVE_FC_MAX24
+      data_type: string
+    - name: ACTIVE_FC_MAX25
+      data_type: string
+    - name: ACTIVE_FC_MAX26
+      data_type: string
+    - name: ACTIVE_FC_MAX27
+      data_type: string
+    - name: ACTIVE_FC_MAX28
+      data_type: string
+    - name: ACTIVE_FC_MAX29
+      data_type: string
+    - name: ACTIVE_FC_MAX30
+      data_type: string
+    - name: ACTIVE_FC_MAX31
+      data_type: string
+    - name: ACTIVE_FC_MAX32
+      data_type: string
+    - name: ACTIVE_FC_MAX33
+      data_type: string
+    - name: ACTIVE_FC_MAX34
+      data_type: string
+    - name: ACTIVE_FC_MAX35
+      data_type: string
+    - name: ACTIVE_FC_MAX36
+      data_type: string
+    - name: ACTIVE_FC_MAX37
+      data_type: string
+    - name: ACTIVE_FC_MAX38
+      data_type: string
+    - name: ACTIVE_FC_MAX39
+      data_type: string
+    - name: ACTIVE_FC_MAX40
+      data_type: string
+    - name: ACTIVE_FC_MAX41
+      data_type: string
+    - name: ACTIVE_FC_MAX42
+      data_type: string
+    - name: ACTIVE_FC_MAX43
+      data_type: string
+    - name: ACTIVE_FC_MAX44
+      data_type: string
+    - name: ACTIVE_FC_MAX45
+      data_type: string
+    - name: ACTIVE_FC_MAX46
+      data_type: string
+    - name: ACTIVE_FC_MAX47
+      data_type: string
+    - name: ACTIVE_FC_MAX48
+      data_type: string
+    - name: ACTIVE_FC_MAX49
+      data_type: string
+    - name: ACTIVE_FC_MAX50
+      data_type: string
+    - name: ACTIVE_FC_MAX51
+      data_type: string
+    - name: ACTIVE_FC_MAX52
+      data_type: string
+    - name: ACTIVE_FC_MAX53
+      data_type: string
+    - name: ORD_FC_VRP01
+      data_type: string
+    - name: ORD_FC_VRP02
+      data_type: string
+    - name: ORD_FC_VRP03
+      data_type: string
+    - name: ORD_FC_VRP04
+      data_type: string
+    - name: ORD_FC_VRP05
+      data_type: string
+    - name: ORD_FC_VRP06
+      data_type: string
+    - name: ORD_FC_VRP07
+      data_type: string
+    - name: ORD_FC_VRP08
+      data_type: string
+    - name: ORD_FC_VRP09
+      data_type: string
+    - name: ORD_FC_VRP10
+      data_type: string
+    - name: ORD_FC_VRP11
+      data_type: string
+    - name: ORD_FC_VRP12
+      data_type: string
+    - name: ORD_FC_VRP13
+      data_type: string
+    - name: ORD_FC_VRP14
+      data_type: string
+    - name: ORD_FC_VRP15
+      data_type: string
+    - name: ORD_FC_VRP16
+      data_type: string
+    - name: ORD_FC_VRP17
+      data_type: string
+    - name: ORD_FC_VRP18
+      data_type: string
+    - name: ORD_FC_VRP19
+      data_type: string
+    - name: ORD_FC_VRP20
+      data_type: string
+    - name: ORD_FC_VRP21
+      data_type: string
+    - name: ORD_FC_VRP22
+      data_type: string
+    - name: ORD_FC_VRP23
+      data_type: string
+    - name: ORD_FC_VRP24
+      data_type: string
+    - name: ORD_FC_VRP25
+      data_type: string
+    - name: ORD_FC_VRP26
+      data_type: string
+    - name: ORD_FC_VRP27
+      data_type: string
+    - name: ORD_FC_VRP28
+      data_type: string
+    - name: ORD_FC_VRP29
+      data_type: string
+    - name: ORD_FC_VRP30
+      data_type: string
+    - name: ORD_FC_VRP31
+      data_type: string
+    - name: ORD_FC_VRP32
+      data_type: string
+    - name: ORD_FC_VRP33
+      data_type: string
+    - name: ORD_FC_VRP34
+      data_type: string
+    - name: ORD_FC_VRP35
+      data_type: string
+    - name: ORD_FC_VRP36
+      data_type: string
+    - name: ORD_FC_VRP37
+      data_type: string
+    - name: ORD_FC_VRP38
+      data_type: string
+    - name: ORD_FC_VRP39
+      data_type: string
+    - name: ORD_FC_VRP40
+      data_type: string
+    - name: ORD_FC_VRP41
+      data_type: string
+    - name: ORD_FC_VRP42
+      data_type: string
+    - name: ORD_FC_VRP43
+      data_type: string
+    - name: ORD_FC_VRP44
+      data_type: string
+    - name: ORD_FC_VRP45
+      data_type: string
+    - name: ORD_FC_VRP46
+      data_type: string
+    - name: ORD_FC_VRP47
+      data_type: string
+    - name: ORD_FC_VRP48
+      data_type: string
+    - name: ORD_FC_VRP49
+      data_type: string
+    - name: ORD_FC_VRP50
+      data_type: string
+    - name: ORD_FC_VRP51
+      data_type: string
+    - name: ORD_FC_VRP52
+      data_type: string
+    - name: ORD_FC_VRP53
+      data_type: string
+    - name: PLND_GI01
+      data_type: string
+    - name: PLND_GI02
+      data_type: string
+    - name: PLND_GI03
+      data_type: string
+    - name: PLND_GI04
+      data_type: string
+    - name: PLND_GI05
+      data_type: string
+    - name: PLND_GI06
+      data_type: string
+    - name: PLND_GI07
+      data_type: string
+    - name: PLND_GI08
+      data_type: string
+    - name: PLND_GI09
+      data_type: string
+    - name: PLND_GI10
+      data_type: string
+    - name: PLND_GI11
+      data_type: string
+    - name: PLND_GI12
+      data_type: string
+    - name: PLND_GI13
+      data_type: string
+    - name: PLND_GI14
+      data_type: string
+    - name: PLND_GI15
+      data_type: string
+    - name: PLND_GI16
+      data_type: string
+    - name: PLND_GI17
+      data_type: string
+    - name: PLND_GI18
+      data_type: string
+    - name: PLND_GI19
+      data_type: string
+    - name: PLND_GI20
+      data_type: string
+    - name: PLND_GI21
+      data_type: string
+    - name: PLND_GI22
+      data_type: string
+    - name: PLND_GI23
+      data_type: string
+    - name: PLND_GI24
+      data_type: string
+    - name: PLND_GI25
+      data_type: string
+    - name: PLND_GI26
+      data_type: string
+    - name: PLND_GI27
+      data_type: string
+    - name: PLND_GI28
+      data_type: string
+    - name: PLND_GI29
+      data_type: string
+    - name: PLND_GI30
+      data_type: string
+    - name: PLND_GI31
+      data_type: string
+    - name: PLND_GI32
+      data_type: string
+    - name: PLND_GI33
+      data_type: string
+    - name: PLND_GI34
+      data_type: string
+    - name: PLND_GI35
+      data_type: string
+    - name: PLND_GI36
+      data_type: string
+    - name: PLND_GI37
+      data_type: string
+    - name: PLND_GI38
+      data_type: string
+    - name: PLND_GI39
+      data_type: string
+    - name: PLND_GI40
+      data_type: string
+    - name: PLND_GI41
+      data_type: string
+    - name: PLND_GI42
+      data_type: string
+    - name: PLND_GI43
+      data_type: string
+    - name: PLND_GI44
+      data_type: string
+    - name: PLND_GI45
+      data_type: string
+    - name: PLND_GI46
+      data_type: string
+    - name: PLND_GI47
+      data_type: string
+    - name: PLND_GI48
+      data_type: string
+    - name: PLND_GI49
+      data_type: string
+    - name: PLND_GI50
+      data_type: string
+    - name: PLND_GI51
+      data_type: string
+    - name: PLND_GI52
+      data_type: string
+    - name: PLND_GI53
+      data_type: string
+  - name: locationguidconversion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LOCID
+      data_type: string
+    - name: LOCID_X16
+      data_type: string
+    - name: LOCNO
+      data_type: string
+  - name: materialguidconversion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MATNR
+      data_type: string
+    - name: MAT_ID_APO
+      data_type: string
+    - name: MAT_ID_FRE
+      data_type: string
+    - name: CREATION_DATE
+      data_type: string
+  - name: sapapo_loc
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LOCID
+      data_type: string
+    - name: LOCTYPE
+      data_type: string
+    - name: LOCNO
+      data_type: string
+    - name: GLN
+      data_type: int
+    - name: DUNS4
+      data_type: string
+    - name: UNLOCODE
+      data_type: string
+    - name: IATACODE
+      data_type: string
+    - name: TZONE
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: ADRNUMMER
+      data_type: string
+    - name: SUBLOC
+      data_type: string
+    - name: OSTA_FLAG
+      data_type: string
+    - name: LOC_XBLCK
+      data_type: string
+    - name: ARCH_INPROCESS
+      data_type: string
+    - name: XPOS
+      data_type: decimal
+    - name: YPOS
+      data_type: decimal
+    - name: PRECISID
+      data_type: int
+    - name: SRCID
+      data_type: string
+    - name: ZPOS
+      data_type: decimal
+    - name: PPCAL
+      data_type: string
+    - name: SDCAL
+      data_type: string
+    - name: SHCAL
+      data_type: string
+    - name: STCAL
+      data_type: string
+    - name: RCCAL
+      data_type: string
+    - name: EDI_PARTNER
+      data_type: string
+    - name: PARTNER
+      data_type: string
+    - name: PARTNER_GUID
+      data_type: string
+    - name: SPERM
+      data_type: string
+    - name: HANDL
+      data_type: string
+    - name: HANDL_OUT
+      data_type: string
+    - name: TIME_RES
+      data_type: string
+    - name: TIME_RES_OUT
+      data_type: string
+    - name: STORE
+      data_type: string
+    - name: TPRES_INB
+      data_type: string
+    - name: TPRES_OUT
+      data_type: string
+    - name: RESFLAG
+      data_type: string
+    - name: PRREG
+      data_type: string
+    - name: LPRIO
+      data_type: int
+    - name: LOCPRIO
+      data_type: int
+    - name: STOCG
+      data_type: string
+    - name: ATDDM
+      data_type: string
+    - name: ATDSP
+      data_type: string
+    - name: PUSH_FLG
+      data_type: string
+    - name: STOCK_FLG
+      data_type: string
+    - name: CONSOL_FLG
+      data_type: string
+    - name: COMP_FLG
+      data_type: string
+    - name: TRPCR_TIME
+      data_type: string
+    - name: TRPCR_TIME_UNIT
+      data_type: string
+    - name: COM_TIME
+      data_type: decimal
+    - name: COM_TIME_UNIT
+      data_type: string
+    - name: SETUPKEY
+      data_type: int
+    - name: SCACD
+      data_type: string
+    - name: CONT_MV
+      data_type: string
+    - name: DURAT
+      data_type: int
+    - name: PERF_PCT
+      data_type: decimal
+    - name: FVISIT
+      data_type: string
+    - name: LVISIT
+      data_type: string
+    - name: KOSCH
+      data_type: string
+    - name: SUBCON_PLANT
+      data_type: string
+    - name: SUBCON_SUPPLIER
+      data_type: string
+    - name: PRCIND
+      data_type: string
+    - name: OPTIME
+      data_type: int
+    - name: PROMUP
+      data_type: string
+    - name: PROMDOWN
+      data_type: string
+    - name: COSTMULTUPPROM
+      data_type: decimal
+    - name: COSTMULTDOWNPROM
+      data_type: decimal
+    - name: NIELSEN
+      data_type: string
+    - name: STORCAPA
+      data_type: decimal
+    - name: STORCAPA_UNIT
+      data_type: string
+    - name: DECONS
+      data_type: int
+    - name: ATTLO01
+      data_type: string
+    - name: ATTLO02
+      data_type: string
+    - name: ATTLO03
+      data_type: string
+    - name: ATTLO04
+      data_type: string
+    - name: ATTLO05
+      data_type: string
+    - name: PROTS
+      data_type: string
+    - name: PROBASE
+      data_type: string
+    - name: PROOQO
+      data_type: string
+    - name: PROBEXC
+      data_type: string
+    - name: PROSUIRESP
+      data_type: string
+    - name: TEMPRPBLOCK
+      data_type: string
+    - name: PROBICONS
+      data_type: string
+    - name: TEMPRPFROM
+      data_type: timestamp
+    - name: TEMPRPTO
+      data_type: timestamp
+    - name: DPCAL
+      data_type: string
+    - name: CAPPARM
+      data_type: int
+    - name: CAPPARM_RCV
+      data_type: int
+    - name: LGRAD
+      data_type: int
+    - name: BNTYP
+      data_type: string
+    - name: DISTR
+      data_type: string
+    - name: TRAILER_HANDLING
+      data_type: string
+    - name: SHIPPER_SEC_STS
+      data_type: string
+    - name: SHIPPER_CODE
+      data_type: string
+    - name: SHIPPER_VALIDITY
+      data_type: date
+    - name: CREATEUSER
+      data_type: string
+    - name: CREATEUTC
+      data_type: timestamp
+    - name: CHANGEUSER
+      data_type: string
+    - name: CHANGEUTC
+      data_type: timestamp
+  - name: sapapo_matloc
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATID
+      data_type: string
+    - name: LOCID
+      data_type: string
+    - name: MAXSTOCK
+      data_type: int
+    - name: RPSTATUS
+      data_type: string
+    - name: MINSTOCK
+      data_type: int
+    - name: SELLCLASS
+      data_type: string
+    - name: CONSREFFAC
+      data_type: int
+    - name: STOCKMULTIPLE
+      data_type: int
+    - name: LISTINGSTATUS
+      data_type: string
+    - name: PROFCST
+      data_type: string
+    - name: PROREPL
+      data_type: string
+    - name: PROSL
+      data_type: string
+    - name: BALGR
+      data_type: string
+    - name: PROPREALLOC
+      data_type: string
+    - name: PROOFFRQ
+      data_type: string
+    - name: CONSREFMATID
+      data_type: string
+    - name: LVORM
+      data_type: string
+    - name: DIUOM
+      data_type: string
+    - name: MTVFP
+      data_type: string
+    - name: ATP_CHMOD
+      data_type: string
+    - name: CHKHOR
+      data_type: int
+    - name: CHKHORCAL
+      data_type: string
+    - name: RCRRCPHOR
+      data_type: string
+    - name: PSSFLAG
+      data_type: boolean
+    - name: KOSCH
+      data_type: string
+    - name: KOSCH_GRP
+      data_type: string
+    - name: VMIKOSCH
+      data_type: string
+    - name: VMIKOSCH_GRP
+      data_type: string
+    - name: CUOBJ
+      data_type: int
+    - name: SATID
+      data_type: string
+    - name: KZKFG
+      data_type: boolean
+    - name: GRPRT
+      data_type: int
+    - name: GIPRT
+      data_type: int
+    - name: PLIFZ
+      data_type: int
+    - name: LGRAD
+      data_type: decimal
+    - name: SCOST
+      data_type: decimal
+    - name: BESKZ
+      data_type: string
+    - name: LSZID
+      data_type: string
+    - name: DPRID
+      data_type: string
+    - name: SPRID
+      data_type: string
+    - name: DPLID
+      data_type: string
+    - name: MATSTORE
+      data_type: string
+    - name: SAFTY
+      data_type: decimal
+    - name: STOCK_UID
+      data_type: string
+    - name: SW_SCZPRF
+      data_type: boolean
+    - name: RQMID
+      data_type: string
+    - name: SAFTYC_MAX
+      data_type: decimal
+    - name: SAFTYC_MIN
+      data_type: decimal
+    - name: RELDT
+      data_type: int
+    - name: RRP_TYPE
+      data_type: string
+    - name: ERHOR
+      data_type: int
+    - name: FREIZ
+      data_type: int
+    - name: FIXHZ
+      data_type: int
+    - name: HEUR_ID
+      data_type: string
+    - name: PACKAGE_ID
+      data_type: string
+    - name: PART_OF_PACKAGE
+      data_type: boolean
+    - name: WHATBOM
+      data_type: string
+    - name: EXPLDATE_FINDER
+      data_type: string
+    - name: CONVH
+      data_type: int
+    - name: CTHOR
+      data_type: int
+    - name: AJHOZ
+      data_type: int
+    - name: PACKAGE_TYPE
+      data_type: string
+    - name: INTSRC_PROF
+      data_type: string
+    - name: DPLCHRPRF_ID
+      data_type: string
+    - name: ND_STORDU
+      data_type: decimal
+    - name: ND_MEANPROD_WEEK
+      data_type: decimal
+    - name: NDCOSTWE
+      data_type: float
+    - name: NDCOSTWA
+      data_type: float
+    - name: DTQID
+      data_type: string
+    - name: SELHORZ
+      data_type: int
+    - name: EARLYSHIP
+      data_type: string
+    - name: CRITICAL_COMP
+      data_type: boolean
+    - name: AGGR_CTM_PLNG
+      data_type: boolean
+    - name: PROC_COST
+      data_type: decimal
+    - name: PROD_COST
+      data_type: decimal
+    - name: SSPEN
+      data_type: decimal
+    - name: PRIO
+      data_type: int
+    - name: MSDP_SB_METHOD
+      data_type: string
+    - name: GET_ALERTS
+      data_type: boolean
+    - name: SNPNOFIX
+      data_type: boolean
+    - name: RESNETSTRAT
+      data_type: int
+    - name: RES_NET_ID
+      data_type: string
+    - name: RES_NET_NAME
+      data_type: string
+    - name: CONRESSTRAT
+      data_type: int
+    - name: MIN_PASS_AMOUNT
+      data_type: decimal
+    - name: USE_MIN_PASS_AMT
+      data_type: boolean
+    - name: TPOP
+      data_type: string
+    - name: CCIND
+      data_type: string
+    - name: SCOST_PRCNT
+      data_type: decimal
+    - name: SFT_OVERRIDE
+      data_type: boolean
+    - name: THRUPUT_TIME
+      data_type: int
+    - name: UNS_PRC_SCOST
+      data_type: decimal
+    - name: PPSAFTYSTK
+      data_type: float
+    - name: PPSAFTYSTK_V
+      data_type: float
+    - name: ADDSFTSTK
+      data_type: float
+    - name: MAXSTOR_QTY
+      data_type: float
+    - name: SAFTY_V
+      data_type: float
+    - name: REPSAFTY
+      data_type: float
+    - name: REPSAFTY_V
+      data_type: float
+    - name: MAXSTOCK_V
+      data_type: float
+    - name: REORD_V
+      data_type: float
+    - name: FIXTI
+      data_type: int
+    - name: COSID
+      data_type: string
+    - name: SCOST_PER_DAY
+      data_type: float
+    - name: REORD
+      data_type: float
+    - name: PLANNER_PPS
+      data_type: string
+    - name: PLANNER_SNP
+      data_type: string
+    - name: PLANNER_DEMAND
+      data_type: string
+    - name: PLANNER_TRANS
+      data_type: string
+    - name: PLANNER_PUR
+      data_type: string
+    - name: CONHAP
+      data_type: decimal
+    - name: HUNIT
+      data_type: string
+    - name: CONINP
+      data_type: decimal
+    - name: IUNIT
+      data_type: string
+    - name: KDMATID
+      data_type: string
+    - name: EKGRP
+      data_type: string
+    - name: VEGRP
+      data_type: string
+    - name: CONHAP_OUT
+      data_type: decimal
+    - name: HUNIT_OUT
+      data_type: string
+    - name: LADGR
+      data_type: string
+    - name: CONF_PROPAGATION
+      data_type: int
+    - name: CONF_COMPONENTS
+      data_type: int
+    - name: CONF_DURATION
+      data_type: int
+    - name: CONF_GMSYNC
+      data_type: string
+    - name: PROFID
+      data_type: string
+    - name: FRTME
+      data_type: string
+    - name: FEDEM
+      data_type: decimal
+    - name: FERLD
+      data_type: decimal
+    - name: PIPRT
+      data_type: int
+    - name: TLPRT
+      data_type: int
+    - name: SNPCHKHOR
+      data_type: string
+    - name: RRP_SEL_GROUP
+      data_type: string
+    - name: ATDSP
+      data_type: string
+    - name: ATDDM
+      data_type: string
+    - name: COSTPROF
+      data_type: string
+    - name: MAABC
+      data_type: string
+    - name: MAT_PRTMANAGE
+      data_type: string
+    - name: MANOT
+      data_type: string
+    - name: DIBER
+      data_type: boolean
+    - name: SUBLOCID
+      data_type: string
+    - name: MATLOCID
+      data_type: string
+    - name: AT101
+      data_type: string
+    - name: AT102
+      data_type: string
+    - name: AT103
+      data_type: string
+    - name: AT104
+      data_type: string
+    - name: AT105
+      data_type: string
+    - name: MATVERS_ACTIVE
+      data_type: boolean
+    - name: MATVERS_HPLAN
+      data_type: boolean
+    - name: TDFIELDS
+      data_type: boolean
+    - name: PLANNER_VMI
+      data_type: string
+    - name: PLANNER_SMI
+      data_type: string
+    - name: PRO_ORD
+      data_type: boolean
+    - name: PRO_LTP
+      data_type: boolean
+    - name: OS_LIMIT
+      data_type: decimal
+    - name: DEADPILE
+      data_type: boolean
+    - name: SHIPPING
+      data_type: string
+    - name: ARRIVAL
+      data_type: string
+    - name: ACT_STATUS
+      data_type: string
+    - name: HUGRP
+      data_type: string
+    - name: MAXCOVER
+      data_type: int
+    - name: MAXCOVERUP
+      data_type: string
+    - name: MIXTP
+      data_type: string
+    - name: USETP
+      data_type: boolean
+    - name: PROM_PREDL
+      data_type: boolean
+    - name: SHELF_LIFE_LOC
+      data_type: boolean
+    - name: SHELF_LIFE_DUR
+      data_type: int
+    - name: MATURITY_DUR
+      data_type: int
+    - name: SHLF_LFE_REQ_MIN
+      data_type: int
+    - name: SHLF_LFE_REQ_MAX
+      data_type: int
+    - name: PHYSICAL_MIN
+      data_type: float
+    - name: MEASGRBUY
+      data_type: string
+    - name: PURTIME
+      data_type: int
+    - name: SALESPRICE
+      data_type: decimal
+    - name: BWSCL
+      data_type: string
+    - name: CONSREFLOCID
+      data_type: string
+    - name: CONSREFVALTO
+      data_type: timestamp
+    - name: TARGETSTOCK
+      data_type: float
+    - name: RELTIME
+      data_type: int
+    - name: SEASON
+      data_type: boolean
+    - name: PROEXCP
+      data_type: string
+    - name: PROCL
+      data_type: string
+    - name: LEADTIMESHIFT
+      data_type: string
+    - name: FCHOROP
+      data_type: string
+    - name: FCOUTDAY
+      data_type: string
+    - name: FCOUTWEEK
+      data_type: string
+    - name: PROFCFRQ
+      data_type: string
+    - name: TEMPRPBLOCK
+      data_type: string
+    - name: INITBUY
+      data_type: boolean
+    - name: MINTROC
+      data_type: string
+    - name: MAXTROC
+      data_type: string
+    - name: PROCALIB
+      data_type: string
+    - name: SUBSTLOCK
+      data_type: boolean
+    - name: OFCHOR
+      data_type: string
+    - name: DUMMY2_R
+      data_type: string
+    - name: CREATEUSER
+      data_type: string
+    - name: CREATEUTC
+      data_type: timestamp
+    - name: CHANGEUSER
+      data_type: string
+    - name: CHANGEUTC
+      data_type: timestamp
+  - name: sapapo_tcalpatt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: TSTRID
+      data_type: string
+    - name: DUPRE
+      data_type: int
+    - name: WKNUM
+      data_type: int
+    - name: WKDAY
+      data_type: int
+  - name: sapapo_tcalperi
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: TSTRID
+      data_type: string
+    - name: PPBIS
+      data_type: timestamp
+    - name: PPVON
+      data_type: int
+    - name: PPFIX
+      data_type: boolean
+  - name: t100
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: SPRSL
+      data_type: string
+    - name: ARBGB
+      data_type: string
+    - name: MSGNR
+      data_type: string
+    - name: TEXT
+      data_type: string
+  - name: tfacd
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: IDENT
+      data_type: string
+    - name: VJAHR
+      data_type: int
+    - name: BJAHR
+      data_type: int
+    - name: MOTAG
+      data_type: boolean
+    - name: DITAG
+      data_type: boolean
+    - name: MIWCH
+      data_type: boolean
+    - name: DOTAG
+      data_type: boolean
+    - name: FRTAG
+      data_type: boolean
+    - name: SATAG
+      data_type: boolean
+    - name: SOTAG
+      data_type: boolean
+    - name: FETAG
+      data_type: boolean
+    - name: HOCID
+      data_type: string
+    - name: BASIS
+      data_type: int
+    - name: ABBR
+      data_type: boolean
+    - name: CRUSR
+      data_type: string
+    - name: CRDAT
+      data_type: date
+    - name: INTERV
+      data_type: boolean
+    - name: AKTVJAHR
+      data_type: int
+    - name: AKTBJAHR
+      data_type: int
+  - name: ttstr
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: TSTRTYPE
+      data_type: string
+    - name: TSTREAMID
+      data_type: string
+    - name: CALENDARID
+      data_type: string
+    - name: RELID
+      data_type: string
+    - name: HANDLE
+      data_type: string
+    - name: BUFFEROPT
+      data_type: string
+    - name: CALCOPT
+      data_type: string
+    - name: GENOPT
+      data_type: string
+    - name: FLAGCONTIN
+      data_type: boolean
+    - name: TZONE
+      data_type: string
+    - name: SCOPEGENFW
+      data_type: int
+    - name: SCOPEGENBW
+      data_type: int
+    - name: CALIDGEN
+      data_type: string
+    - name: FBGEN
+      data_type: string
+    - name: TBGEN
+      data_type: string
+    - name: FBDEL
+      data_type: string
+    - name: RUNTRELEAS
+      data_type: string
+    - name: FLAGEXTENT
+      data_type: boolean
+    - name: CREATED
+      data_type: timestamp
+    - name: CREATEDBY
+      data_type: string
+    - name: CHANGED
+      data_type: timestamp
+    - name: CHANGEDBY
+      data_type: string
+    - name: GENERATE
+      data_type: timestamp
+    - name: GENERATEBY
+      data_type: string
+  - name: ttstrt
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: LANGKEY
+      data_type: string
+    - name: TSTRTYPE
+      data_type: string
+    - name: TSTREAMID
+      data_type: string
+    - name: CALENDARID
+      data_type: string
+    - name: TEXT10
+      data_type: string
+    - name: TEXT40
+      data_type: string
+    - name: TEXTOBJECT
+      data_type: string
+    - name: TEXTID
+      data_type: string
+    - name: TEXTOBNAME
+      data_type: string
+    - name: CREATED
+      data_type: timestamp
+    - name: CREATEDBY
+      data_type: string
+    - name: CHANGED
+      data_type: timestamp
+    - name: CHANGEDBY
+      data_type: string
+  - name: zfre_mer
+    meta:
+      v1_columns_removed:
+      - __operation_type
+      - __sequence_number
+      - __timestamp
+    columns:
+    - name: MANDT
+      data_type: string
+    - name: MATNR
+      data_type: string
+    - name: LOCNO_XDOCK
+      data_type: string
+    - name: LOCFR
+      data_type: string
+    - name: SS_LOCFR
+      data_type: decimal
+    - name: CREA_DATE
+      data_type: timestamp
+    - name: UPD_DATE
+      data_type: timestamp
+    - name: SELLCLASS
+      data_type: string
+    - name: OFFSETAOF_DP_CON
+      data_type: string
+    - name: AVAILDATE_SP
+      data_type: timestamp
+    - name: AVAILDATE_FDP
+      data_type: timestamp

@@ -1,0 +1,920 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: capl_zeus
+  database: native_gcp
+  meta:
+    source_system: Zeus
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: dbo_ste_site
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STE_SapId
+      data_type: string
+    - name: STE_HrId
+      data_type: string
+    - name: STE_LegacyId
+      data_type: string
+    - name: STE_Name
+      data_type: string
+    - name: RCK_Id
+      data_type: string
+    - name: CTY_Id
+      data_type: string
+    - name: CRP_Id
+      data_type: string
+    - name: OWN_Id
+      data_type: string
+    - name: STE_Address
+      data_type: string
+    - name: STE_City
+      data_type: string
+    - name: STE_ZipCode
+      data_type: string
+    - name: STE_Phone
+      data_type: string
+    - name: STE_CreatedDateTime
+      data_type: timestamp
+    - name: STE_CreatedBy
+      data_type: string
+    - name: STE_ModifiedDateTime
+      data_type: timestamp
+    - name: STE_ModifiedBy
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: dct_discounttype
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TIK_DiscType
+      data_type: int
+    - name: TIK_DiscTypeName
+      data_type: string
+  - name: dct_transactiontype
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TIK_TransactionType
+      data_type: smallint
+    - name: TIK_TransactionTypeDesc
+      data_type: string
+  - name: loyalty_cards
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: int
+    - name: LOYALTY_TYPE_ID
+      data_type: int
+    - name: GROUP_ID
+      data_type: int
+    - name: NR_CAM
+      data_type: int
+    - name: NR_NAM
+      data_type: int
+    - name: CLIENT_ID
+      data_type: string
+    - name: CLIENT_ID_INT
+      data_type: bigint
+    - name: MASTER_CLIENT_ID
+      data_type: string
+    - name: MASTER_CLIENT_ID_INT
+      data_type: bigint
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: FILE_NAME
+      data_type: string
+    - name: FILE_DATETIME
+      data_type: timestamp
+    - name: DATE_CONFIRMED
+      data_type: timestamp
+    - name: CLIENT_NIP
+      data_type: string
+    - name: CLIENT_NAME
+      data_type: string
+    - name: PHONE_PREFIX
+      data_type: string
+    - name: PHONE_NUMBER
+      data_type: string
+    - name: EMAIL
+      data_type: string
+    - name: LOYALTY_TYPE_NAME
+      data_type: string
+    - name: GROUP_NAME
+      data_type: string
+    - name: DATE_ADD
+      data_type: timestamp
+    - name: ACTIVE
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: POST_CODE
+      data_type: string
+    - name: REGON
+      data_type: string
+    - name: BUILDING_NO
+      data_type: string
+    - name: HOUSE_NO
+      data_type: string
+    - name: COMPANY_NAME
+      data_type: string
+    - name: VOIVODESHIP
+      data_type: string
+    - name: DISTRICT
+      data_type: string
+    - name: COMMUNITY
+      data_type: string
+    - name: CITY
+      data_type: string
+    - name: STREET
+      data_type: string
+    - name: POST_CITY
+      data_type: string
+    - name: DATE_CREATED
+      data_type: timestamp
+    - name: DATE_UPDATE
+      data_type: timestamp
+    - name: STATUS
+      data_type: string
+    - name: PREFFERED_STORE
+      data_type: smallint
+    - name: AGR_PHONE
+      data_type: smallint
+    - name: AGR_EMAIL
+      data_type: smallint
+    - name: TEST_ACCOUNTS
+      data_type: boolean
+    - name: BRANCH_1
+      data_type: string
+    - name: BRANCH_2
+      data_type: string
+    - name: BRANCH_3_OTHER
+      data_type: string
+    - name: DATE_DISABLED
+      data_type: timestamp
+    - name: PRO360
+      data_type: boolean
+    - name: NAZWA_CAM
+      data_type: string
+    - name: NAZWA_NAM
+      data_type: string
+  - name: sap_cor_customer_order_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LOAD_DATE
+      data_type: timestamp
+    - name: REPORT_DATE
+      data_type: timestamp
+    - name: COR_CustomerOrderCode
+      data_type: string
+    - name: COR_CreatedDate
+      data_type: timestamp
+    - name: COR_CreatedTime
+      data_type: string
+    - name: COR_CreadedBy
+      data_type: string
+    - name: COR_CustomerOrderCategory
+      data_type: string
+    - name: COR_TransactionGroup
+      data_type: string
+    - name: COR_CustomerOrderType
+      data_type: string
+    - name: COR_CustomerOrderStatus
+      data_type: string
+    - name: COR_SalesOrganization
+      data_type: string
+    - name: COR_DistributionChannel
+      data_type: string
+    - name: COR_SiteCode
+      data_type: string
+    - name: COR_FromDate
+      data_type: timestamp
+    - name: COR_ToDate
+      data_type: timestamp
+    - name: COR_RequestedDeliveryDate
+      data_type: timestamp
+    - name: COR_IsCompleted
+      data_type: boolean
+    - name: COR_OriginalSystem
+      data_type: string
+    - name: COR_PricingProcedure
+      data_type: string
+    - name: COR_ShippingConditions
+      data_type: string
+    - name: COR_BillingType
+      data_type: string
+    - name: COR_PurchaseOrderNumber
+      data_type: string
+    - name: COR_PurchaseOrderType
+      data_type: string
+    - name: COR_CustomerOrderDate
+      data_type: timestamp
+    - name: COR_CustomerCode
+      data_type: string
+    - name: COR_CostCenter
+      data_type: string
+    - name: COR_EditedDate
+      data_type: timestamp
+    - name: COR_CustomerGroup3
+      data_type: string
+    - name: COR_CreditControlArea
+      data_type: string
+    - name: COR_CustomersAccountNumber
+      data_type: string
+    - name: COR_CustomerCreditGroup
+      data_type: string
+    - name: BANNER
+      data_type: string
+    - name: VBAK_IHREZ
+      data_type: string
+    - name: COR_NetValue
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: sap_cor_customer_order_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LOAD_DATE
+      data_type: timestamp
+    - name: REPORT_DATE
+      data_type: timestamp
+    - name: COR_CustomerOrderCode
+      data_type: string
+    - name: COR_CustomerOrderItem
+      data_type: int
+    - name: MAT_MaterialCode
+      data_type: int
+    - name: MAT_MaterialCode2
+      data_type: int
+    - name: COR_MerchandiseCategory
+      data_type: string
+    - name: COR_ShortText
+      data_type: string
+    - name: COR_CustomerOrderItemCategory
+      data_type: string
+    - name: COR_CustomerOrderItemType
+      data_type: string
+    - name: COR_IsRelevant
+      data_type: string
+    - name: COR_IsRelevantForBilling
+      data_type: string
+    - name: COR_ProductHierarchy
+      data_type: string
+    - name: COR_BUOM
+      data_type: string
+    - name: COR_PurchaseOrderItemNumber
+      data_type: string
+    - name: COR_DeliveryGroup
+      data_type: int
+    - name: COR_BillingBlockForItem
+      data_type: string
+    - name: COR_IsReplacementPart
+      data_type: string
+    - name: COR_SalesOrderCurrency
+      data_type: string
+    - name: COR_IsPartialDelivery
+      data_type: string
+    - name: COR_SalesUOM
+      data_type: string
+    - name: COR_WeightUnit
+      data_type: string
+    - name: COR_VolumeUnit
+      data_type: string
+    - name: COR_OriginatingDocument
+      data_type: string
+    - name: COR_OriginatingDocumentItem
+      data_type: int
+    - name: COR_ReferenceDocument
+      data_type: string
+    - name: COR_ReferenceDocumentItem
+      data_type: int
+    - name: COR_DeliveryPriority
+      data_type: int
+    - name: STE_SiteCode
+      data_type: string
+    - name: COR_StorageLocation
+      data_type: string
+    - name: COR_ShippingPoint
+      data_type: string
+    - name: COR_Route
+      data_type: string
+    - name: COR_CreatedDateItem
+      data_type: timestamp
+    - name: COR_CreatedByItem
+      data_type: string
+    - name: COR_EntryTime
+      data_type: string
+    - name: COR_ConditionPricingUOM
+      data_type: string
+    - name: COR_ReturnsItem
+      data_type: string
+    - name: COR_EditedDateItem
+      data_type: date
+    - name: MAT_EAN
+      data_type: string
+    - name: COR_ProfitCenter
+      data_type: string
+    - name: COR_MerchandiseCategory1
+      data_type: string
+    - name: COR_MerchandiseCategory2
+      data_type: string
+    - name: COR_MerchandiseCategory3
+      data_type: string
+    - name: COR_MerchandiseCategory4
+      data_type: string
+    - name: COR_MerchandiseCategory5
+      data_type: string
+    - name: COR_OrderNumber
+      data_type: string
+    - name: VBAK_VKORG
+      data_type: string
+    - name: VBUP_LFSTA
+      data_type: string
+    - name: COR_CreatedDate
+      data_type: timestamp
+    - name: COR_EditedDate
+      data_type: timestamp
+    - name: COR_ConversionNumeratorBUOM
+      data_type: string
+    - name: COR_ConversionDenominatorBUOM
+      data_type: string
+    - name: COR_Rounding
+      data_type: string
+    - name: COR_NetValue
+      data_type: string
+    - name: COR_CumulativeOrderQuantityInSalesUnits
+      data_type: string
+    - name: COR_CumulativeRequiredDeliveryQty
+      data_type: string
+    - name: COR_CumulativeConfirmedQuantityInSalesUnit
+      data_type: string
+    - name: COR_CumulativeConfirmedQuantityInBaseUnit
+      data_type: string
+    - name: COR_ConversionNumerator
+      data_type: string
+    - name: COR_ConversionDenominator
+      data_type: string
+    - name: COR_GrossWeight
+      data_type: string
+    - name: COR_NetWeight
+      data_type: string
+    - name: COR_Volume
+      data_type: string
+    - name: COR_NetPrice
+      data_type: string
+    - name: COR_ConditionPricing
+      data_type: string
+    - name: BANNER
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: sap_mst_article_transco_poland
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: LOAD_DATE
+      data_type: date
+    - name: OPCO_ID
+      data_type: string
+    - name: EAN_CODE
+      data_type: string
+    - name: PMM_ARTICLE_ID
+      data_type: string
+    - name: PMM_UOM_CODE
+      data_type: string
+    - name: PMM_EAN_PRIMARY
+      data_type: string
+    - name: ECC_ARTICLE_ID
+      data_type: string
+    - name: CREATED_DT
+      data_type: timestamp
+    - name: MODIFIED_DT
+      data_type: timestamp
+    - name: ECC_EAN_CODE
+      data_type: string
+    - name: ECC_EAN_PRIMARY
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: scenario_schema
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: int
+    - name: GROUP_ID
+      data_type: int
+    - name: LOYALTY_TYPE_ID
+      data_type: int
+    - name: SITE_CODE
+      data_type: int
+    - name: LEGACY_CODE
+      data_type: int
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: FILE_NAME
+      data_type: string
+    - name: GROUP_NAME
+      data_type: string
+    - name: LOYALTY_TYPE_NAME
+      data_type: string
+    - name: DATE_START
+      data_type: timestamp
+  - name: tik_discount
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STE_SiteCode
+      data_type: string
+    - name: TIK_Date
+      data_type: date
+    - name: TIK_PosId
+      data_type: smallint
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: TIK_DiscountLine
+      data_type: smallint
+    - name: STE_StoreCode
+      data_type: smallint
+    - name: TIK_DiscType
+      data_type: int
+    - name: TIK_DiscCode
+      data_type: smallint
+    - name: TIK_TransactionItemId
+      data_type: bigint
+    - name: LOAD_ID
+      data_type: bigint
+    - name: TRY_DATETIME
+      data_type: timestamp
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: TIK_TransactionHeaderId
+      data_type: bigint
+    - name: TIK_DateTime
+      data_type: timestamp
+    - name: TIK_RegistrationDateTime
+      data_type: timestamp
+    - name: TIK_ItemLine
+      data_type: smallint
+    - name: TIK_ItemCode
+      data_type: string
+    - name: TIK_DiscAmmount
+      data_type: string
+    - name: TIK_EditDateTime
+      data_type: timestamp
+    - name: TIK_PriceChangeReason
+      data_type: int
+  - name: tik_item
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STE_SiteCode
+      data_type: string
+    - name: TIK_Date
+      data_type: date
+    - name: TIK_PosId
+      data_type: smallint
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: STE_StoreCode
+      data_type: smallint
+    - name: TIK_TransactionHeaderId
+      data_type: bigint
+    - name: MAT_MaterialCode
+      data_type: int
+    - name: MAT_EAN
+      data_type: bigint
+    - name: TIK_SKU
+      data_type: int
+    - name: COR_CustomerCode
+      data_type: string
+    - name: COR_CustomerOrderCode
+      data_type: string
+    - name: COR_Route
+      data_type: string
+    - name: COR_CustomerOrderType
+      data_type: string
+    - name: COR_CustomerOrderItemCategory
+      data_type: string
+    - name: COR_DistributionChannel
+      data_type: string
+    - name: COR_PurchaseOrderType
+      data_type: string
+    - name: TIK_LoyaltyGroupId
+      data_type: int
+    - name: TIK_LoyaltyTypeId
+      data_type: int
+    - name: TIK_ProjectCode
+      data_type: smallint
+    - name: VND_VendorCode
+      data_type: string
+    - name: MAT_MaterialStatus
+      data_type: string
+    - name: BRK_BrickCode
+      data_type: string
+    - name: MAT_AssortmentGrade
+      data_type: string
+    - name: MAT_BrandId
+      data_type: string
+    - name: MAT_RouteProfile
+      data_type: string
+    - name: TIK_TransactionType
+      data_type: smallint
+    - name: COR_OpportunityNumber
+      data_type: string
+    - name: COR_QuotationNumber
+      data_type: string
+    - name: TIK_TransactionItemId
+      data_type: bigint
+    - name: TIK_AdvanceNumber
+      data_type: string
+    - name: COR_OrderSiteCode
+      data_type: string
+    - name: COR_SupplyChannel
+      data_type: string
+    - name: TSY_EstymateNumber
+      data_type: int
+    - name: TIK_Loyalty360Flag
+      data_type: boolean
+    - name: TIK_LoyaltyCAMNo
+      data_type: int
+    - name: TIK_LoyaltyNAMNo
+      data_type: int
+    - name: TIK_RegistrationDateTime
+      data_type: timestamp
+    - name: TIK_ItemLine
+      data_type: smallint
+    - name: TIK_LoyaltyFlag
+      data_type: smallint
+    - name: TIK_IsPosSCO
+      data_type: boolean
+    - name: MAT_SourceOfSupply
+      data_type: string
+    - name: MAT_NationalPrice
+      data_type: string
+    - name: MAT_SitePirce
+      data_type: string
+    - name: TIK_LoyaltyCardNo
+      data_type: bigint
+    - name: TIK_LoyaltyMasterCardNo
+      data_type: bigint
+    - name: TIK_ClientNIP
+      data_type: string
+    - name: TIK_DateTime
+      data_type: timestamp
+    - name: LOAD_ID
+      data_type: bigint
+    - name: TRY_DATETIME
+      data_type: timestamp
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: TIK_ItemName
+      data_type: string
+    - name: TIK_Quantity
+      data_type: string
+    - name: MAT_QuantityInSalesUOM
+      data_type: string
+    - name: MAT_QuantityInEA
+      data_type: string
+    - name: TIK_TurnoverGross
+      data_type: string
+    - name: TIK_TurnoverNet
+      data_type: string
+    - name: TIK_Margin
+      data_type: string
+    - name: TIK_VatRate
+      data_type: string
+    - name: TIK_VatValue
+      data_type: string
+    - name: TIK_UnitName
+      data_type: string
+    - name: TIK_PKWiU
+      data_type: string
+    - name: TIK_CN
+      data_type: string
+    - name: INV_Date
+      data_type: date
+    - name: INV_No
+      data_type: string
+    - name: INV_IsSimple
+      data_type: boolean
+    - name: TIK_LoyaltyCashBackFlag
+      data_type: boolean
+    - name: TIK_EditDateTime
+      data_type: timestamp
+    - name: TIK_LowTaxFlag
+      data_type: int
+    - name: TIK_BasePrice
+      data_type: string
+    - name: TIK_PosPriceChangeReasonId
+      data_type: smallint
+    - name: TIK_SapBasePrice
+      data_type: string
+    - name: TIK_ConsolePriceChangeReasonId
+      data_type: smallint
+    - name: TIK_CrmCardId
+      data_type: bigint
+    - name: TIK_CrmClientId
+      data_type: bigint
+  - name: upos_dct_payment_type
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TIK_InternalPayCode
+      data_type: int
+    - name: TIK_PaymentTypeName
+      data_type: string
+    - name: TIK_PaymentTypeNameLong
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: upos_dct_transaction_type
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TIK_TransactionType
+      data_type: int
+    - name: TIK_TransactionTypeDesc
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: upos_dct_unitcode
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: I_UNIT_ID
+      data_type: int
+    - name: C_NAME
+      data_type: string
+    - name: I_SCALE
+      data_type: int
+    - name: I_OUT_ID
+      data_type: int
+    - name: I_EXT_POS_ID
+      data_type: int
+    - name: BannerCode
+      data_type: string
+  - name: upos_dct_vat_code
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: I_VAT_ID
+      data_type: int
+    - name: C_NAME
+      data_type: string
+    - name: D_PERCENTAGE
+      data_type: string
+    - name: B_FREE
+      data_type: boolean
+    - name: B_NONVAT
+      data_type: boolean
+    - name: I_GOLD_VAT_ID
+      data_type: int
+    - name: I_EXT_POS_ID
+      data_type: int
+    - name: C_PRINTER_CODE
+      data_type: string
+    - name: B_ACTIVE
+      data_type: boolean
+    - name: BannerCode
+      data_type: string
+  - name: upos_org_discount
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTION_HEADER_ID
+      data_type: bigint
+    - name: LOAD_ID
+      data_type: bigint
+    - name: TRY_DATETIME
+      data_type: timestamp
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: STE_StoreCode
+      data_type: int
+    - name: TIK_DateTime
+      data_type: timestamp
+    - name: TIK_PosId
+      data_type: int
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: TIK_RegistrationDateTime
+      data_type: timestamp
+    - name: TIK_DiscountLine
+      data_type: int
+    - name: TIK_ItemLine
+      data_type: int
+    - name: TIK_ItemCode
+      data_type: string
+    - name: TIK_DiscType
+      data_type: int
+    - name: TIK_DiscCode
+      data_type: int
+    - name: TIK_DiscAmmount
+      data_type: decimal
+    - name: BannerCode
+      data_type: string
+  - name: upos_org_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTION_HEADER_ID
+      data_type: bigint
+    - name: LOAD_ID
+      data_type: bigint
+    - name: TRY_DATETIME
+      data_type: timestamp
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: STE_StoreCode
+      data_type: int
+    - name: TIK_DateTime
+      data_type: timestamp
+    - name: TIK_PosId
+      data_type: int
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: TIK_RegistrationDateTime
+      data_type: timestamp
+    - name: TIK_TransactionBarcode
+      data_type: string
+    - name: TIK_CashierId
+      data_type: int
+    - name: TIK_TransactionType
+      data_type: int
+    - name: REF_StoreCode
+      data_type: string
+    - name: REF_DateTime
+      data_type: string
+    - name: REF_PosId
+      data_type: string
+    - name: REF_PosTransactionId
+      data_type: string
+    - name: REF_TransactionBarcode
+      data_type: string
+    - name: TIK_InstallmentCard
+      data_type: string
+    - name: TIK_ZipCode
+      data_type: string
+    - name: TIK_B2BCardFlag
+      data_type: string
+    - name: TIK_AdvanceNumber
+      data_type: string
+    - name: TIK_ClientNIP
+      data_type: string
+    - name: TIK_CustomerId
+      data_type: string
+    - name: TIK_FiscalPrinterNo
+      data_type: string
+    - name: TIK_FiscalTicketNo
+      data_type: int
+    - name: TIK_FiscalDayNo
+      data_type: string
+    - name: TIK_PrintoutNo
+      data_type: string
+    - name: TIK_PurchaseNo
+      data_type: string
+    - name: TIK_FullfilmentGroupId
+      data_type: string
+    - name: TIK_DeliveryGroupCode
+      data_type: string
+    - name: TIK_SimpleInvoiceNo
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: upos_org_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTION_HEADER_ID
+      data_type: bigint
+    - name: LOAD_ID
+      data_type: bigint
+    - name: TRY_DATETIME
+      data_type: timestamp
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: STE_StoreCode
+      data_type: int
+    - name: TIK_DateTime
+      data_type: timestamp
+    - name: TIK_PosId
+      data_type: int
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: TIK_RegistrationDateTime
+      data_type: timestamp
+    - name: TIK_ItemLine
+      data_type: int
+    - name: TIK_ItemCode
+      data_type: string
+    - name: TIK_ItemName
+      data_type: string
+    - name: TIK_Quantity
+      data_type: string
+    - name: TIK_UnitPrice
+      data_type: string
+    - name: TIK_SellPrice
+      data_type: string
+    - name: TIK_IsFiscal
+      data_type: boolean
+    - name: TIK_VatCode
+      data_type: int
+    - name: TIK_Barcode
+      data_type: string
+    - name: TIK_UnitCode
+      data_type: int
+    - name: TIK_PKWiU
+      data_type: string
+    - name: TIK_CN
+      data_type: string
+    - name: BannerCode
+      data_type: string
+  - name: upos_org_payment
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TRANSACTION_HEADER_ID
+      data_type: bigint
+    - name: LOAD_ID
+      data_type: bigint
+    - name: TRY_DATETIME
+      data_type: timestamp
+    - name: LOAD_DATETIME
+      data_type: timestamp
+    - name: STE_StoreCode
+      data_type: int
+    - name: TIK_DateTime
+      data_type: timestamp
+    - name: TIK_PosId
+      data_type: int
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: TIK_RegistrationDateTime
+      data_type: timestamp
+    - name: TIK_InternalPayCode
+      data_type: int
+    - name: TIK_PaymentCode
+      data_type: int
+    - name: TIK_PaymentAmount
+      data_type: decimal
+    - name: TIK_CurrencyAmount
+      data_type: decimal
+    - name: TIK_CurrencyRate
+      data_type: decimal
+    - name: TIK_CurrencySymbol
+      data_type: string
+    - name: TIK_ChangeAmount
+      data_type: decimal
+    - name: BannerCode
+      data_type: string
+  - name: upos_tik_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TIK_Datetime
+      data_type: timestamp
+    - name: STE_SiteCode
+      data_type: string
+    - name: TIK_PosId
+      data_type: int
+    - name: TIK_PosTransactionId
+      data_type: int
+    - name: COR_PurchaseOrderType
+      data_type: string
+    - name: TIK_LoyaltyCardNo
+      data_type: string
+    - name: BannerCode
+      data_type: string
+- name: zeus
+  database: native_gcp
+  meta:
+    source_system: Zeus
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: tik_discount_beta
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: tik_item_beta
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: upos_org_item
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []

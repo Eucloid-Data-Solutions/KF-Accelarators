@@ -1,0 +1,563 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: cev
+  database: native_gcp
+  meta:
+    source_system: CEV
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: cev_enrichment_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Type Enregistrement
+      data_type: int
+    - name: p_numero_de_carte
+      data_type: string
+    - name: p_type_client
+      data_type: int
+    - name: p_type_de_carte
+      data_type: int
+    - name: p_email
+      data_type: string
+    - name: p_civilite
+      data_type: int
+    - name: p_prenom
+      data_type: string
+    - name: p_nom
+      data_type: string
+    - name: p_raison
+      data_type: string
+    - name: p_numero_de_fixe
+      data_type: string
+    - name: p_numero_de_portable
+      data_type: string
+    - name: p_date_naissance
+      data_type: date
+    - name: p_optin_castorama
+      data_type: int
+    - name: p_timestamp_optin_castorama
+      data_type: timestamp
+    - name: p_timestamp_optout_castorama
+      data_type: timestamp
+    - name: p_optin_sms
+      data_type: int
+    - name: p_timestamp_optin_sms
+      data_type: timestamp
+    - name: p_timestamp_optout_sms
+      data_type: timestamp
+    - name: p_optin_courrier_castorama
+      data_type: int
+    - name: p_timestamp_optin_courrier_castorama
+      data_type: timestamp
+    - name: p_timestamp_optout_courrier_castorama
+      data_type: timestamp
+    - name: p_optin_partenaires
+      data_type: int
+    - name: p_timestamp_optin_partenaires
+      data_type: timestamp
+    - name: p_timestamp_optout_partenaires
+      data_type: timestamp
+    - name: p_optin_sms_mms_partenaire
+      data_type: int
+    - name: p_timestamp_optin_sms_mms_partenaire
+      data_type: timestamp
+    - name: p_timestamp_optout_sms_mms_partenaire
+      data_type: timestamp
+    - name: p_optin_courrier_partenaire
+      data_type: int
+    - name: p_timestamp_optin_courrier_partenaire
+      data_type: timestamp
+    - name: p_timestamp_optout_courrier_partenaire
+      data_type: timestamp
+    - name: p_residence_principale
+      data_type: int
+    - name: p_habite_maison
+      data_type: string
+    - name: p_exterieur
+      data_type: string
+    - name: p_date_emmenagement_residence_principale
+      data_type: date
+    - name: p_residence_secondaire
+      data_type: int
+    - name: p_type_habitat_secondaire
+      data_type: string
+    - name: p_exterieur_secondaire
+      data_type: string
+    - name: p_date_emmenagement_residence_secondaire
+      data_type: date
+    - name: p_date_modification_habitat
+      data_type: date
+    - name: p_date_creation_carte
+      data_type: date
+    - name: p_date_paiement_cotisation
+      data_type: date
+    - name: p_date_echeance_cotisation
+      data_type: date
+    - name: p_duree_de_cotisation
+      data_type: int
+    - name: p_statutcarte
+      data_type: int
+    - name: p_code_du_magasin_de_rattachement
+      data_type: int
+    - name: p_adresse_1
+      data_type: string
+    - name: p_adresse_2
+      data_type: string
+    - name: p_adresse_3
+      data_type: string
+    - name: p_adresse_4
+      data_type: string
+    - name: p_code_postal
+      data_type: string
+    - name: p_ville
+      data_type: string
+    - name: p_code_pays
+      data_type: string
+    - name: p_abo_regal
+      data_type: int
+    - name: p_abo_maison_creative
+      data_type: int
+    - name: p_abo_detente_et_jardin
+      data_type: int
+    - name: _corrupt_record
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cheque_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TypeEnregistrement
+      data_type: int
+    - name: NoDeCarte
+      data_type: bigint
+    - name: TypeDeCarte
+      data_type: int
+    - name: AdresseEmail
+      data_type: string
+    - name: VoucherCode
+      data_type: bigint
+    - name: DeviseMontant
+      data_type: int
+    - name: DateDeFinDeValidite
+      data_type: date
+    - name: DateUtilisation
+      data_type: date
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cheque_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TypeEnregistrement
+      data_type: int
+    - name: NoDeCarte
+      data_type: string
+    - name: TypeDeCarte
+      data_type: int
+    - name: AdresseEmail
+      data_type: string
+    - name: VoucherCode
+      data_type: bigint
+    - name: DeviseMontant
+      data_type: int
+    - name: DateDeFinDeValidite
+      data_type: date
+    - name: DateUtilisation
+      data_type: date
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: clients_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TypeEnregistrement
+      data_type: int
+    - name: NoDeCarte
+      data_type: bigint
+    - name: TypologieClient
+      data_type: int
+    - name: TypeDeCarte
+      data_type: int
+    - name: AdresseEmail
+      data_type: string
+    - name: Civilite
+      data_type: int
+    - name: Prenom
+      data_type: string
+    - name: Nom
+      data_type: string
+    - name: RaisonSociale
+      data_type: string
+    - name: NoTelephoneFixe
+      data_type: string
+    - name: NoDeTelephonePortable
+      data_type: string
+    - name: DateDeNaissance
+      data_type: date
+    - name: OptinEMAILCastorama
+      data_type: int
+    - name: TimestampOptinEMAILCastorama
+      data_type: timestamp
+    - name: TimestampOptoutEMAILCastorama
+      data_type: timestamp
+    - name: OptinSMSMMSCastorama
+      data_type: int
+    - name: TimestampOptinSMSMMSCastorama
+      data_type: timestamp
+    - name: TimestampOptoutSMSMMSCastorama
+      data_type: timestamp
+    - name: OptinCOURRIERCastorama
+      data_type: int
+    - name: TimestampOptinCOURRIERCastorama
+      data_type: timestamp
+    - name: TimestampOptoutCOURRIERCastorama
+      data_type: timestamp
+    - name: OptinEMAILPartenaire
+      data_type: int
+    - name: TimestampOptinEMAILPartenaire
+      data_type: timestamp
+    - name: TimestampOptoutEMAILPartenaire
+      data_type: timestamp
+    - name: OptinSMSMMSPartenaire
+      data_type: int
+    - name: TimestampOptinSMSMMSPartenaire
+      data_type: timestamp
+    - name: TimestampOptoutSMSMMSPartenaire
+      data_type: timestamp
+    - name: OptinCOURRIERPartenaire
+      data_type: int
+    - name: TimestampOptinCOURRIERPartenaire
+      data_type: timestamp
+    - name: TimestampOptoutCOURRIERPartenaire
+      data_type: timestamp
+    - name: ResidencePrincipale
+      data_type: int
+    - name: TypeHabitat
+      data_type: string
+    - name: Exterieur
+      data_type: string
+    - name: DateEmmenagementResidencePrincipale
+      data_type: date
+    - name: ResidenceSecondaire
+      data_type: int
+    - name: TypeHabitatSecondaire
+      data_type: string
+    - name: ExterieurSecondaire
+      data_type: string
+    - name: DateEmmenagementResidenceSecondaire
+      data_type: date
+    - name: DateModificationHabitat
+      data_type: date
+    - name: Projet1
+      data_type: int
+    - name: DateProjet1
+      data_type: date
+    - name: Projet2
+      data_type: int
+    - name: DateProjet2
+      data_type: date
+    - name: Projet3
+      data_type: int
+    - name: DateProjet3
+      data_type: date
+    - name: Projet4
+      data_type: int
+    - name: DateProjet4
+      data_type: date
+    - name: Projet5
+      data_type: int
+    - name: DateProjet5
+      data_type: date
+    - name: Projet6
+      data_type: int
+    - name: DateProjet6
+      data_type: date
+    - name: Projet7
+      data_type: int
+    - name: DateProjet7
+      data_type: date
+    - name: Projet8
+      data_type: int
+    - name: DateProjet8
+      data_type: date
+    - name: Projet9
+      data_type: int
+    - name: DateProjet9
+      data_type: date
+    - name: Projet10
+      data_type: int
+    - name: DateProjet10
+      data_type: date
+    - name: Projet11
+      data_type: int
+    - name: DateProjet11
+      data_type: date
+    - name: Projet12
+      data_type: int
+    - name: DateProjet12
+      data_type: date
+    - name: Projet13
+      data_type: int
+    - name: DateProjet13
+      data_type: date
+    - name: DateModificationProjet
+      data_type: date
+    - name: DateCreationCarte
+      data_type: date
+    - name: DatePaiementCotisation
+      data_type: date
+    - name: DateDecheanceCotisation
+      data_type: date
+    - name: DureeDeCotisation
+      data_type: int
+    - name: StatutCarte
+      data_type: int
+    - name: MagasinDeRattachement
+      data_type: int
+    - name: Adresse1
+      data_type: string
+    - name: Adresse2
+      data_type: string
+    - name: Adresse3
+      data_type: string
+    - name: CodePostalClient
+      data_type: string
+    - name: VilleClient
+      data_type: string
+    - name: PaysClient
+      data_type: string
+    - name: AboRegal
+      data_type: int
+    - name: AboMaisonCreative
+      data_type: int
+    - name: AboDetenteEtJardin
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: clients_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TypeEnregistrement
+      data_type: int
+    - name: NoDeCarte
+      data_type: string
+    - name: TypologieClient
+      data_type: int
+    - name: TypeDeCarte
+      data_type: int
+    - name: AdresseEmail
+      data_type: string
+    - name: Civilite
+      data_type: int
+    - name: Prenom
+      data_type: string
+    - name: Nom
+      data_type: string
+    - name: RaisonSociale
+      data_type: string
+    - name: NoTelephoneFixe
+      data_type: string
+    - name: NoDeTelephonePortable
+      data_type: string
+    - name: DateDeNaissance
+      data_type: date
+    - name: OptinEMAILCastorama
+      data_type: int
+    - name: TimestampOptinEMAILCastorama
+      data_type: timestamp
+    - name: TimestampOptoutEMAILCastorama
+      data_type: timestamp
+    - name: OptinSMSMMSCastorama
+      data_type: int
+    - name: TimestampOptinSMSMMSCastorama
+      data_type: timestamp
+    - name: TimestampOptoutSMSMMSCastorama
+      data_type: timestamp
+    - name: OptinCOURRIERCastorama
+      data_type: int
+    - name: TimestampOptinCOURRIERCastorama
+      data_type: timestamp
+    - name: TimestampOptoutCOURRIERCastorama
+      data_type: timestamp
+    - name: OptinEMAILPartenaire
+      data_type: int
+    - name: TimestampOptinEMAILPartenaire
+      data_type: timestamp
+    - name: TimestampOptoutEMAILPartenaire
+      data_type: timestamp
+    - name: OptinSMSMMSPartenaire
+      data_type: int
+    - name: TimestampOptinSMSMMSPartenaire
+      data_type: timestamp
+    - name: TimestampOptoutSMSMMSPartenaire
+      data_type: timestamp
+    - name: OptinCOURRIERPartenaire
+      data_type: int
+    - name: TimestampOptinCOURRIERPartenaire
+      data_type: timestamp
+    - name: TimestampOptoutCOURRIERPartenaire
+      data_type: timestamp
+    - name: ResidencePrincipale
+      data_type: int
+    - name: TypeHabitat
+      data_type: string
+    - name: Exterieur
+      data_type: string
+    - name: DateEmmenagementResidencePrincipale
+      data_type: date
+    - name: ResidenceSecondaire
+      data_type: int
+    - name: TypeHabitatSecondaire
+      data_type: string
+    - name: ExterieurSecondaire
+      data_type: string
+    - name: DateEmmenagementResidenceSecondaire
+      data_type: date
+    - name: DateModificationHabitat
+      data_type: date
+    - name: Projet1
+      data_type: int
+    - name: DateProjet1
+      data_type: date
+    - name: Projet2
+      data_type: int
+    - name: DateProjet2
+      data_type: date
+    - name: Projet3
+      data_type: int
+    - name: DateProjet3
+      data_type: date
+    - name: Projet4
+      data_type: int
+    - name: DateProjet4
+      data_type: date
+    - name: Projet5
+      data_type: int
+    - name: DateProjet5
+      data_type: date
+    - name: Projet6
+      data_type: int
+    - name: DateProjet6
+      data_type: date
+    - name: Projet7
+      data_type: int
+    - name: DateProjet7
+      data_type: date
+    - name: Projet8
+      data_type: int
+    - name: DateProjet8
+      data_type: date
+    - name: Projet9
+      data_type: int
+    - name: DateProjet9
+      data_type: date
+    - name: Projet10
+      data_type: int
+    - name: DateProjet10
+      data_type: date
+    - name: Projet11
+      data_type: int
+    - name: DateProjet11
+      data_type: date
+    - name: Projet12
+      data_type: int
+    - name: DateProjet12
+      data_type: date
+    - name: Projet13
+      data_type: int
+    - name: DateProjet13
+      data_type: date
+    - name: DateModificationProjet
+      data_type: date
+    - name: DateCreationCarte
+      data_type: date
+    - name: DatePaiementCotisation
+      data_type: date
+    - name: DateDecheanceCotisation
+      data_type: date
+    - name: DureeDeCotisation
+      data_type: int
+    - name: StatutCarte
+      data_type: int
+    - name: MagasinDeRattachement
+      data_type: int
+    - name: Adresse1
+      data_type: string
+    - name: Adresse2
+      data_type: string
+    - name: Adresse3
+      data_type: string
+    - name: CodePostalClient
+      data_type: string
+    - name: VilleClient
+      data_type: string
+    - name: PaysClient
+      data_type: string
+    - name: AboRegal
+      data_type: int
+    - name: AboMaisonCreative
+      data_type: int
+    - name: AboDetenteEtJardin
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cumul_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TypeEnregistrement
+      data_type: int
+    - name: NoDeCarte
+      data_type: bigint
+    - name: TypeDeCarte
+      data_type: int
+    - name: AdresseEmail
+      data_type: string
+    - name: CumulDachat
+      data_type: int
+    - name: DeviseMontant
+      data_type: int
+    - name: DateDeMiseAJour
+      data_type: date
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cumul_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: TypeEnregistrement
+      data_type: int
+    - name: NoDeCarte
+      data_type: string
+    - name: TypeDeCarte
+      data_type: int
+    - name: AdresseEmail
+      data_type: string
+    - name: CumulDachat
+      data_type: int
+    - name: DeviseMontant
+      data_type: int
+    - name: DateDeMiseAJour
+      data_type: date
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

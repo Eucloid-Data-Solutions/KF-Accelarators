@@ -1,0 +1,54 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: osc_bi
+  database: native_gcp
+  meta:
+    source_system: OSC_BI
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: tbl_he_brand_cleansing
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Brand In Database
+      data_type: string
+    - name: Cleansed Brand Name
+      data_type: string
+  - name: tbl_he_brand_sub_type_oeb
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Brand Sub Type
+      data_type: string
+    - name: Cleansed Brand Name
+      data_type: string
+  - name: tbl_he_brand_sub_type_other
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Cleansed Brand Name
+      data_type: string
+    - name: Brand Type
+      data_type: string
+    - name: Brand Sub Type
+      data_type: string
+    - name: Calendar Month
+      data_type: string
+  - name: vw_vendor_entities
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Source System
+      data_type: string
+    - name: Dim_Vendor_Code
+      data_type: string
+    - name: Vendor_Entity
+      data_type: string
+    - name: Parent_Vendor_Entity
+      data_type: string
+    - name: VAMA_PSM_LOCATION
+      data_type: string

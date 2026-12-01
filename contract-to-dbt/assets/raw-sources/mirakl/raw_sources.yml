@@ -1,0 +1,1564 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdib_mirakl
+  database: native_gcp
+  meta:
+    source_system: Mirakl
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: of51_bdib
+    meta:
+      v1_columns_removed:
+      - Meta_DataProviderKey
+      - Meta_SourceSlotId
+      - Meta_SourceSubmissionId
+    columns:
+    - name: offer-id
+      data_type: string
+    - name: product-sku
+      data_type: string
+    - name: min-shipping-price
+      data_type: string
+    - name: min-shipping-price-additional
+      data_type: string
+    - name: min-shipping-zone
+      data_type: string
+    - name: min-shipping-type
+      data_type: string
+    - name: price
+      data_type: string
+    - name: total-price
+      data_type: string
+    - name: price-additional-info
+      data_type: string
+    - name: quantity
+      data_type: int
+    - name: description
+      data_type: string
+    - name: state-code
+      data_type: int
+    - name: shop-id
+      data_type: int
+    - name: shop-name
+      data_type: string
+    - name: professional
+      data_type: boolean
+    - name: premium
+      data_type: boolean
+    - name: logistic-class
+      data_type: string
+    - name: active
+      data_type: boolean
+    - name: favorite-rank
+      data_type: int
+    - name: channels
+      data_type: string
+    - name: deleted
+      data_type: boolean
+    - name: origin-price
+      data_type: string
+    - name: discount-start-date
+      data_type: timestamp
+    - name: discount-end-date
+      data_type: timestamp
+    - name: available-start-date
+      data_type: timestamp
+    - name: available-end-date
+      data_type: timestamp
+    - name: discount-price
+      data_type: string
+    - name: currency-iso-code
+      data_type: string
+    - name: discount-ranges
+      data_type: string
+    - name: leadtime-to-ship
+      data_type: int
+    - name: allow-quote-requests
+      data_type: boolean
+    - name: price-ranges
+      data_type: string
+    - name: fulfillment-center-code
+      data_type: string
+    - name: shop-sku
+      data_type: string
+    - name: measurement-units
+      data_type: string
+    - name: shipping-price[zone=ES_Baleares,method=sm_home-delivery]
+      data_type: decimal
+    - name: delivery-time-earliest-days[zone=ES_Baleares,method=sm_home-delivery]
+      data_type: int
+    - name: delivery-time-latest-days[zone=ES_Baleares,method=sm_home-delivery]
+      data_type: int
+    - name: shipping-price[zone=ES_Mainland,method=sm_home-delivery]
+      data_type: decimal
+    - name: delivery-time-earliest-days[zone=ES_Mainland,method=sm_home-delivery]
+      data_type: int
+    - name: delivery-time-latest-days[zone=ES_Mainland,method=sm_home-delivery]
+      data_type: int
+    - name: shipping-price[zone=PT_mainland,method=sm_home-delivery]
+      data_type: decimal
+    - name: delivery-time-earliest-days[zone=PT_mainland,method=sm_home-delivery]
+      data_type: int
+    - name: delivery-time-latest-days[zone=PT_mainland,method=sm_home-delivery]
+      data_type: int
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: bquk_mirakl
+  database: native_gcp
+  meta:
+    source_system: Mirakl
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: of51_bquk
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: of51_bquk_temp
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: cafr_mirakl
+  database: native_gcp
+  meta:
+    source_system: Mirakl
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: of51_cafr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: offer-id
+      data_type: int
+    - name: product-sku
+      data_type: string
+    - name: min-shipping-price
+      data_type: string
+    - name: min-shipping-price-additional
+      data_type: string
+    - name: min-shipping-zone
+      data_type: string
+    - name: min-shipping-type
+      data_type: string
+    - name: price
+      data_type: string
+    - name: total-price
+      data_type: string
+    - name: price-additional-info
+      data_type: string
+    - name: quantity
+      data_type: int
+    - name: description
+      data_type: string
+    - name: state-code
+      data_type: int
+    - name: shop-id
+      data_type: int
+    - name: shop-name
+      data_type: string
+    - name: professional
+      data_type: boolean
+    - name: premium
+      data_type: boolean
+    - name: logistic-class
+      data_type: string
+    - name: active
+      data_type: boolean
+    - name: favorite-rank
+      data_type: int
+    - name: channels
+      data_type: string
+    - name: deleted
+      data_type: boolean
+    - name: origin-price
+      data_type: string
+    - name: discount-start-date
+      data_type: timestamp
+    - name: discount-end-date
+      data_type: timestamp
+    - name: available-start-date
+      data_type: timestamp
+    - name: available-end-date
+      data_type: timestamp
+    - name: discount-price
+      data_type: string
+    - name: currency-iso-code
+      data_type: string
+    - name: discount-ranges
+      data_type: string
+    - name: leadtime-to-ship
+      data_type: int
+    - name: allow-quote-requests
+      data_type: boolean
+    - name: price-ranges
+      data_type: string
+    - name: fulfillment-center-code
+      data_type: string
+    - name: shop-sku
+      data_type: string
+    - name: was-price
+      data_type: string
+    - name: price-establishment
+      data_type: timestamp
+    - name: was-price-expiry
+      data_type: timestamp
+    - name: measurement-units
+      data_type: string
+    - name: eco-contribution-amount[FR-ASL]
+      data_type: string
+    - name: producer-id[FR-ASL]
+      data_type: string
+    - name: eco-contribution-amount[FR-DDS]
+      data_type: string
+    - name: producer-id[FR-DDS]
+      data_type: string
+    - name: eco-contribution-amount[FR-DEA]
+      data_type: string
+    - name: producer-id[FR-DEA]
+      data_type: string
+    - name: eco-contribution-amount[FR-DEEE]
+      data_type: string
+    - name: producer-id[FR-DEEE]
+      data_type: string
+    - name: eco-contribution-amount[FR-DIY]
+      data_type: string
+    - name: producer-id[FR-DIY]
+      data_type: string
+    - name: eco-contribution-amount[FR-EMBM]
+      data_type: string
+    - name: producer-id[FR-EMBM]
+      data_type: string
+    - name: eco-contribution-amount[FR-JOUETS]
+      data_type: string
+    - name: producer-id[FR-JOUETS]
+      data_type: string
+    - name: eco-contribution-amount[FR-LUB]
+      data_type: string
+    - name: producer-id[FR-LUB]
+      data_type: string
+    - name: eco-contribution-amount[FR-PA]
+      data_type: string
+    - name: producer-id[FR-PA]
+      data_type: string
+    - name: eco-contribution-amount[FR-PAP]
+      data_type: string
+    - name: producer-id[FR-PAP]
+      data_type: string
+    - name: eco-contribution-amount[FR-PMCB]
+      data_type: string
+    - name: producer-id[FR-PMCB]
+      data_type: string
+    - name: eco-contribution-amount[FR-TLC]
+      data_type: string
+    - name: producer-id[FR-TLC]
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: capl_mirakl
+  database: native_gcp
+  meta:
+    source_system: Mirakl
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: of51_capl
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: offer-id
+      data_type: int
+    - name: product-sku
+      data_type: string
+    - name: min-shipping-price
+      data_type: string
+    - name: min-shipping-price-additional
+      data_type: string
+    - name: min-shipping-zone
+      data_type: string
+    - name: min-shipping-type
+      data_type: string
+    - name: price
+      data_type: string
+    - name: total-price
+      data_type: string
+    - name: price-additional-info
+      data_type: string
+    - name: quantity
+      data_type: int
+    - name: description
+      data_type: string
+    - name: state-code
+      data_type: int
+    - name: shop-id
+      data_type: int
+    - name: shop-name
+      data_type: string
+    - name: professional
+      data_type: boolean
+    - name: premium
+      data_type: boolean
+    - name: logistic-class
+      data_type: string
+    - name: active
+      data_type: boolean
+    - name: favorite-rank
+      data_type: int
+    - name: channels
+      data_type: string
+    - name: deleted
+      data_type: boolean
+    - name: origin-price
+      data_type: string
+    - name: discount-start-date
+      data_type: timestamp
+    - name: discount-end-date
+      data_type: timestamp
+    - name: available-start-date
+      data_type: timestamp
+    - name: available-end-date
+      data_type: timestamp
+    - name: discount-price
+      data_type: string
+    - name: currency-iso-code
+      data_type: string
+    - name: discount-ranges
+      data_type: string
+    - name: leadtime-to-ship
+      data_type: int
+    - name: allow-quote-requests
+      data_type: boolean
+    - name: price-ranges
+      data_type: string
+    - name: fulfillment-center-code
+      data_type: string
+    - name: shop-sku
+      data_type: string
+    - name: was-price
+      data_type: string
+    - name: price-establishment
+      data_type: timestamp
+    - name: was-price-expiry
+      data_type: timestamp
+    - name: measurement-units
+      data_type: string
+    - name: eco-contribution-amount[FR-ASL]
+      data_type: string
+    - name: producer-id[FR-ASL]
+      data_type: string
+    - name: eco-contribution-amount[FR-DDS]
+      data_type: string
+    - name: producer-id[FR-DDS]
+      data_type: string
+    - name: eco-contribution-amount[FR-DEA]
+      data_type: string
+    - name: producer-id[FR-DEA]
+      data_type: string
+    - name: eco-contribution-amount[FR-DEEE]
+      data_type: string
+    - name: producer-id[FR-DEEE]
+      data_type: string
+    - name: eco-contribution-amount[FR-DIY]
+      data_type: string
+    - name: producer-id[FR-DIY]
+      data_type: string
+    - name: eco-contribution-amount[FR-EMBM]
+      data_type: string
+    - name: producer-id[FR-EMBM]
+      data_type: string
+    - name: eco-contribution-amount[FR-JOUETS]
+      data_type: string
+    - name: producer-id[FR-JOUETS]
+      data_type: string
+    - name: eco-contribution-amount[FR-LUB]
+      data_type: string
+    - name: producer-id[FR-LUB]
+      data_type: string
+    - name: eco-contribution-amount[FR-PA]
+      data_type: string
+    - name: producer-id[FR-PA]
+      data_type: string
+    - name: eco-contribution-amount[FR-PAP]
+      data_type: string
+    - name: producer-id[FR-PAP]
+      data_type: string
+    - name: eco-contribution-amount[FR-PMCB]
+      data_type: string
+    - name: producer-id[FR-PMCB]
+      data_type: string
+    - name: eco-contribution-amount[FR-TLC]
+      data_type: string
+    - name: producer-id[FR-TLC]
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: mirakl
+  database: native_gcp
+  meta:
+    source_system: Mirakl
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: bi01_sourced
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: commercial_id
+      data_type: string
+    - name: order_id
+      data_type: string
+    - name: order_line_id
+      data_type: string
+    - name: order_line_state
+      data_type: string
+    - name: date_created
+      data_type: timestamp
+    - name: date_waiting_acceptance
+      data_type: timestamp
+    - name: date_waiting_debit
+      data_type: timestamp
+    - name: date_waiting_debit_payment
+      data_type: timestamp
+    - name: date_shipping
+      data_type: timestamp
+    - name: date_shipped
+      data_type: timestamp
+    - name: date_received
+      data_type: timestamp
+    - name: date_paid
+      data_type: timestamp
+    - name: debit_transaction_date
+      data_type: timestamp
+    - name: debit_transaction_number
+      data_type: string
+    - name: date_incident_open
+      data_type: timestamp
+    - name: date_incident_close
+      data_type: timestamp
+    - name: incident_reason_code
+      data_type: string
+    - name: incident_reason_label
+      data_type: string
+    - name: date_waiting_refund
+      data_type: timestamp
+    - name: date_waiting_refund_payment
+      data_type: timestamp
+    - name: date_refunded
+      data_type: timestamp
+    - name: refund_reason_code
+      data_type: string
+    - name: refund_reason_label
+      data_type: string
+    - name: refund_transaction_date
+      data_type: timestamp
+    - name: refund_transaction_number
+      data_type: string
+    - name: quantity
+      data_type: int
+    - name: price_unit
+      data_type: decimal
+    - name: price
+      data_type: decimal
+    - name: shipping_price
+      data_type: decimal
+    - name: commission_fee
+      data_type: decimal
+    - name: commission_vat
+      data_type: decimal
+    - name: commission_rate_vat
+      data_type: decimal
+    - name: total_commission
+      data_type: decimal
+    - name: commission_grid_label
+      data_type: string
+    - name: commission_grid_code
+      data_type: string
+    - name: commission_rule_label
+      data_type: string
+    - name: commission_rule_type
+      data_type: string
+    - name: commission_rule_start_date
+      data_type: string
+    - name: commission_rule_end_date
+      data_type: string
+    - name: commission_rule_fee_type
+      data_type: string
+    - name: commission_rule_fee_thresholds
+      data_type: string
+    - name: commission_rule_configuration_types
+      data_type: string
+    - name: payment_type
+      data_type: string
+    - name: shipping_type_code
+      data_type: string
+    - name: shipping_type_label
+      data_type: string
+    - name: shipping_zone_code
+      data_type: string
+    - name: shipping_zone_label
+      data_type: string
+    - name: shop_id
+      data_type: string
+    - name: shop_operator_internal_id
+      data_type: string
+    - name: shop_name
+      data_type: string
+    - name: shop_is_professional
+      data_type: string
+    - name: shop_reward
+      data_type: string
+    - name: product_sku
+      data_type: string
+    - name: product_title
+      data_type: string
+    - name: category_code
+      data_type: string
+    - name: category_label
+      data_type: string
+    - name: offer_id
+      data_type: string
+    - name: offer_sku
+      data_type: string
+    - name: offer_state_code
+      data_type: string
+    - name: offer_state_label
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: customer_lastname
+      data_type: string
+    - name: customer_firstname
+      data_type: string
+    - name: customer_civility
+      data_type: string
+    - name: customer_email
+      data_type: string
+    - name: customer_shipping_civility
+      data_type: string
+    - name: customer_shipping_lastname
+      data_type: string
+    - name: customer_shipping_firstname
+      data_type: string
+    - name: customer_shipping_company
+      data_type: string
+    - name: customer_shipping_company2
+      data_type: string
+    - name: customer_shipping_street1
+      data_type: string
+    - name: customer_shipping_street2
+      data_type: string
+    - name: customer_shipping_complementary
+      data_type: string
+    - name: customer_shipping_zip_code
+      data_type: string
+    - name: customer_shipping_state
+      data_type: string
+    - name: customer_shipping_city
+      data_type: string
+    - name: customer_shipping_country
+      data_type: string
+    - name: customer_shipping_phone
+      data_type: string
+    - name: customer_shipping_phone_secondary
+      data_type: string
+    - name: customer_shipping_additional_info
+      data_type: string
+    - name: customer_shipping_internal_additional_info
+      data_type: string
+    - name: customer_billing_civility
+      data_type: string
+    - name: customer_billing_lastname
+      data_type: string
+    - name: customer_billing_firstname
+      data_type: string
+    - name: customer_billing_company
+      data_type: string
+    - name: customer_billing_company2
+      data_type: string
+    - name: customer_billing_street1
+      data_type: string
+    - name: customer_billing_street2
+      data_type: string
+    - name: customer_billing_complementary
+      data_type: string
+    - name: customer_billing_zip_code
+      data_type: string
+    - name: customer_billing_state
+      data_type: string
+    - name: customer_billing_city
+      data_type: string
+    - name: customer_billing_country
+      data_type: string
+    - name: customer_billing_phone
+      data_type: string
+    - name: customer_billing_phone_secondary
+      data_type: string
+    - name: payment_state_code
+      data_type: string
+    - name: invoice_number
+      data_type: string
+    - name: additional_fields
+      data_type: string
+    - name: order_additional_fields
+      data_type: string
+    - name: refunds
+      data_type: string
+    - name: price_taxes
+      data_type: string
+    - name: shipping_price_taxes
+      data_type: string
+    - name: order_line_fees
+      data_type: string
+    - name: currency_iso_code
+      data_type: string
+    - name: commission_taxes
+      data_type: string
+    - name: customer_locale
+      data_type: string
+    - name: carrier_code
+      data_type: string
+    - name: carrier_standard_code
+      data_type: string
+    - name: carrier_name
+      data_type: string
+    - name: tracking_url
+      data_type: string
+    - name: tracking_number
+      data_type: string
+    - name: order_channel_code
+      data_type: string
+    - name: order_channel_label
+      data_type: string
+    - name: order_payment_workflow
+      data_type: string
+    - name: order_customer_debited_date
+      data_type: timestamp
+    - name: brand
+      data_type: string
+    - name: cancelations
+      data_type: string
+    - name: quote_id
+      data_type: string
+    - name: promotions
+      data_type: string
+    - name: payment_duration
+      data_type: string
+    - name: product_shop_sku
+      data_type: string
+    - name: original_offer_leadtime_to_ship
+      data_type: string
+    - name: order_leadtime_to_ship
+      data_type: int
+    - name: order_shipping_deadline
+      data_type: timestamp
+    - name: order_reference_for_customer
+      data_type: string
+    - name: order_reference_for_seller
+      data_type: string
+    - name: shipping_from
+      data_type: string
+    - name: excluded_from_quality_control
+      data_type: string
+    - name: incident_closed_reason_code
+      data_type: string
+    - name: incident_closed_reason_label
+      data_type: string
+    - name: _corrupt_record
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: bi01_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: additional_fields
+      data_type: string
+    - name: banner
+      data_type: string
+    - name: brand
+      data_type: string
+    - name: cancelations
+      data_type: string
+    - name: cancelations_amount
+      data_type: decimal
+    - name: cancelations_commission_amount
+      data_type: decimal
+    - name: cancelations_commission_taxes_amount
+      data_type: decimal
+    - name: cancelations_commission_vat_amount
+      data_type: decimal
+    - name: cancelations_price_taxes_amount
+      data_type: decimal
+    - name: cancelations_quantity
+      data_type: int
+    - name: cancelations_shipping_amount
+      data_type: decimal
+    - name: customer_locale
+      data_type: string
+    - name: carrier_code
+      data_type: string
+    - name: carrier_standard_code
+      data_type: string
+    - name: carrier_name
+      data_type: string
+    - name: category_code
+      data_type: string
+    - name: category_label
+      data_type: string
+    - name: commercial_id
+      data_type: string
+    - name: commission_fee
+      data_type: decimal
+    - name: commission_grid_label
+      data_type: string
+    - name: commission_rate_vat
+      data_type: decimal
+    - name: commission_taxes
+      data_type: string
+    - name: commission_vat
+      data_type: decimal
+    - name: commissionTaxes_amount
+      data_type: decimal
+    - name: currency_iso_code
+      data_type: string
+    - name: date_created
+      data_type: timestamp
+    - name: date_incident_close
+      data_type: timestamp
+    - name: date_incident_open
+      data_type: timestamp
+    - name: date_paid
+      data_type: timestamp
+    - name: date_received
+      data_type: timestamp
+    - name: date_refunded
+      data_type: timestamp
+    - name: date_shipped
+      data_type: timestamp
+    - name: date_shipping
+      data_type: timestamp
+    - name: date_waiting_acceptance
+      data_type: timestamp
+    - name: date_waiting_debit
+      data_type: timestamp
+    - name: date_waiting_debit_payment
+      data_type: timestamp
+    - name: date_waiting_refund
+      data_type: timestamp
+    - name: date_waiting_refund_payment
+      data_type: timestamp
+    - name: debit_transaction_date
+      data_type: timestamp
+    - name: debit_transaction_number
+      data_type: string
+    - name: excluded_from_quality_control
+      data_type: string
+    - name: incident_closed_reason_code
+      data_type: string
+    - name: incident_closed_reason_label
+      data_type: string
+    - name: incident_reason_code
+      data_type: string
+    - name: incident_reason_label
+      data_type: string
+    - name: invoice_number
+      data_type: string
+    - name: offer_id
+      data_type: string
+    - name: offer_sku
+      data_type: string
+    - name: offer_state_code
+      data_type: string
+    - name: offer_state_label
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: customer_lastname
+      data_type: string
+    - name: customer_firstname
+      data_type: string
+    - name: customer_civility
+      data_type: string
+    - name: customer_email
+      data_type: string
+    - name: customer_shipping_civility
+      data_type: string
+    - name: customer_shipping_zip_code
+      data_type: string
+    - name: customer_shipping_state
+      data_type: string
+    - name: customer_shipping_city
+      data_type: string
+    - name: customer_shipping_country
+      data_type: string
+    - name: customer_billing_civility
+      data_type: string
+    - name: customer_billing_zip_code
+      data_type: string
+    - name: customer_billing_city
+      data_type: string
+    - name: customer_billing_country
+      data_type: string
+    - name: order_additional_fields
+      data_type: string
+    - name: order_additional_fields_ecotax
+      data_type: decimal
+    - name: order_channel_code
+      data_type: string
+    - name: order_channel_label
+      data_type: string
+    - name: order_customer_debited_date
+      data_type: timestamp
+    - name: order_id
+      data_type: string
+    - name: order_leadtime_to_ship
+      data_type: int
+    - name: order_line_id
+      data_type: string
+    - name: order_line_state
+      data_type: string
+    - name: order_payment_workflow
+      data_type: string
+    - name: order_shipping_deadline
+      data_type: timestamp
+    - name: order_reference_for_customer
+      data_type: string
+    - name: order_reference_for_seller
+      data_type: string
+    - name: original_offer_leadtime_to_ship
+      data_type: int
+    - name: payment_duration
+      data_type: int
+    - name: payment_state_code
+      data_type: string
+    - name: payment_type
+      data_type: string
+    - name: price
+      data_type: decimal
+    - name: price_taxes
+      data_type: string
+    - name: price_unit
+      data_type: decimal
+    - name: pricesTax_amount
+      data_type: decimal
+    - name: product_shop_sku
+      data_type: string
+    - name: product_sku
+      data_type: string
+    - name: product_title
+      data_type: string
+    - name: promotions
+      data_type: string
+    - name: promotions_amountoff
+      data_type: decimal
+    - name: promotions_deducedamount
+      data_type: decimal
+    - name: promotions_percentageoff
+      data_type: decimal
+    - name: quantity
+      data_type: int
+    - name: quote_id
+      data_type: string
+    - name: refund_reason_code
+      data_type: string
+    - name: refund_reason_label
+      data_type: string
+    - name: refund_transaction_date
+      data_type: date
+    - name: refund_transaction_number
+      data_type: string
+    - name: refunds
+      data_type: string
+    - name: refunds_amount
+      data_type: decimal
+    - name: refunds_commission_amount
+      data_type: decimal
+    - name: refunds_commission_taxes_amount
+      data_type: decimal
+    - name: refunds_commission_vat_amount
+      data_type: decimal
+    - name: refunds_price_taxes
+      data_type: decimal
+    - name: refunds_quantity
+      data_type: int
+    - name: refunds_shipping_amount
+      data_type: decimal
+    - name: refunds_shipping_price_taxes
+      data_type: decimal
+    - name: shipping_from
+      data_type: string
+    - name: shipping_price
+      data_type: decimal
+    - name: shipping_price_taxes
+      data_type: string
+    - name: shipping_type_code
+      data_type: string
+    - name: shipping_type_label
+      data_type: string
+    - name: shipping_zone_code
+      data_type: string
+    - name: shipping_zone_label
+      data_type: string
+    - name: shippingprice_taxes_amount
+      data_type: decimal
+    - name: shop_id
+      data_type: bigint
+    - name: shop_operator_internal_id
+      data_type: int
+    - name: shop_is_professional
+      data_type: boolean
+    - name: shop_name
+      data_type: string
+    - name: shop_reward
+      data_type: decimal
+    - name: total_commission
+      data_type: decimal
+    - name: slot
+      data_type: int
+    - name: tracking_url
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: bi01_cleansed_beta
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: additional_fields
+      data_type: string
+    - name: banner
+      data_type: string
+    - name: brand
+      data_type: string
+    - name: cancelations
+      data_type: string
+    - name: cancelations_amount
+      data_type: decimal
+    - name: cancelations_commission_amount
+      data_type: decimal
+    - name: cancelations_commission_taxes_amount
+      data_type: decimal
+    - name: cancelations_commission_vat_amount
+      data_type: decimal
+    - name: cancelations_price_taxes_amount
+      data_type: decimal
+    - name: cancelations_quantity
+      data_type: int
+    - name: cancelations_shipping_amount
+      data_type: decimal
+    - name: customer_locale
+      data_type: string
+    - name: carrier_code
+      data_type: string
+    - name: carrier_standard_code
+      data_type: string
+    - name: carrier_name
+      data_type: string
+    - name: category_code
+      data_type: string
+    - name: category_label
+      data_type: string
+    - name: commercial_id
+      data_type: string
+    - name: commission_fee
+      data_type: decimal
+    - name: commission_grid_label
+      data_type: string
+    - name: commission_rate_vat
+      data_type: decimal
+    - name: commission_taxes
+      data_type: string
+    - name: commission_vat
+      data_type: decimal
+    - name: commissionTaxes_amount
+      data_type: decimal
+    - name: currency_iso_code
+      data_type: string
+    - name: date_created
+      data_type: timestamp
+    - name: date_incident_close
+      data_type: timestamp
+    - name: date_incident_open
+      data_type: timestamp
+    - name: date_paid
+      data_type: timestamp
+    - name: date_received
+      data_type: timestamp
+    - name: date_refunded
+      data_type: timestamp
+    - name: date_shipped
+      data_type: timestamp
+    - name: date_shipping
+      data_type: timestamp
+    - name: date_waiting_acceptance
+      data_type: timestamp
+    - name: date_waiting_debit
+      data_type: timestamp
+    - name: date_waiting_debit_payment
+      data_type: timestamp
+    - name: date_waiting_refund
+      data_type: timestamp
+    - name: date_waiting_refund_payment
+      data_type: timestamp
+    - name: debit_transaction_date
+      data_type: timestamp
+    - name: debit_transaction_number
+      data_type: string
+    - name: excluded_from_quality_control
+      data_type: string
+    - name: incident_closed_reason_code
+      data_type: string
+    - name: incident_closed_reason_label
+      data_type: string
+    - name: incident_reason_code
+      data_type: string
+    - name: incident_reason_label
+      data_type: string
+    - name: invoice_number
+      data_type: string
+    - name: offer_id
+      data_type: string
+    - name: offer_sku
+      data_type: string
+    - name: offer_state_code
+      data_type: string
+    - name: offer_state_label
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: customer_lastname
+      data_type: string
+    - name: customer_firstname
+      data_type: string
+    - name: customer_civility
+      data_type: string
+    - name: customer_email
+      data_type: string
+    - name: customer_shipping_civility
+      data_type: string
+    - name: customer_shipping_zip_code
+      data_type: string
+    - name: customer_shipping_state
+      data_type: string
+    - name: customer_shipping_city
+      data_type: string
+    - name: customer_shipping_country
+      data_type: string
+    - name: customer_billing_civility
+      data_type: string
+    - name: customer_billing_zip_code
+      data_type: string
+    - name: customer_billing_city
+      data_type: string
+    - name: customer_billing_country
+      data_type: string
+    - name: order_additional_fields
+      data_type: string
+    - name: order_additional_fields_ecotax
+      data_type: decimal
+    - name: order_channel_code
+      data_type: string
+    - name: order_channel_label
+      data_type: string
+    - name: order_customer_debited_date
+      data_type: timestamp
+    - name: order_id
+      data_type: string
+    - name: order_leadtime_to_ship
+      data_type: int
+    - name: order_line_id
+      data_type: string
+    - name: order_line_state
+      data_type: string
+    - name: order_payment_workflow
+      data_type: string
+    - name: order_shipping_deadline
+      data_type: timestamp
+    - name: order_reference_for_customer
+      data_type: string
+    - name: order_reference_for_seller
+      data_type: string
+    - name: original_offer_leadtime_to_ship
+      data_type: int
+    - name: payment_duration
+      data_type: int
+    - name: payment_state_code
+      data_type: string
+    - name: payment_type
+      data_type: string
+    - name: price
+      data_type: decimal
+    - name: price_taxes
+      data_type: string
+    - name: price_unit
+      data_type: decimal
+    - name: pricesTax_amount
+      data_type: decimal
+    - name: product_shop_sku
+      data_type: string
+    - name: product_sku
+      data_type: string
+    - name: product_title
+      data_type: string
+    - name: promotions
+      data_type: string
+    - name: promotions_amountoff
+      data_type: decimal
+    - name: promotions_deducedamount
+      data_type: decimal
+    - name: promotions_percentageoff
+      data_type: decimal
+    - name: quantity
+      data_type: int
+    - name: quote_id
+      data_type: string
+    - name: refund_reason_code
+      data_type: string
+    - name: refund_reason_label
+      data_type: string
+    - name: refund_transaction_date
+      data_type: date
+    - name: refund_transaction_number
+      data_type: string
+    - name: refunds
+      data_type: string
+    - name: refunds_amount
+      data_type: decimal
+    - name: refunds_commission_amount
+      data_type: decimal
+    - name: refunds_commission_taxes_amount
+      data_type: decimal
+    - name: refunds_commission_vat_amount
+      data_type: decimal
+    - name: refunds_price_taxes
+      data_type: decimal
+    - name: refunds_quantity
+      data_type: int
+    - name: refunds_shipping_amount
+      data_type: decimal
+    - name: refunds_shipping_price_taxes
+      data_type: decimal
+    - name: shipping_from
+      data_type: string
+    - name: shipping_price
+      data_type: decimal
+    - name: shipping_price_taxes
+      data_type: string
+    - name: shipping_type_code
+      data_type: string
+    - name: shipping_type_label
+      data_type: string
+    - name: shipping_zone_code
+      data_type: string
+    - name: shipping_zone_label
+      data_type: string
+    - name: shippingprice_taxes_amount
+      data_type: decimal
+    - name: shop_id
+      data_type: bigint
+    - name: shop_operator_internal_id
+      data_type: int
+    - name: shop_is_professional
+      data_type: boolean
+    - name: shop_name
+      data_type: string
+    - name: shop_reward
+      data_type: decimal
+    - name: total_commission
+      data_type: decimal
+    - name: slot
+      data_type: int
+    - name: tracking_url
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: bi01_promotions_cleansed
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: additional_fields
+      data_type: string
+    - name: banner
+      data_type: string
+    - name: brand
+      data_type: string
+    - name: cancelations
+      data_type: string
+    - name: cancelations_amount
+      data_type: decimal
+    - name: cancelations_commission_amount
+      data_type: decimal
+    - name: cancelations_commission_taxes_amount
+      data_type: decimal
+    - name: cancelations_commission_vat_amount
+      data_type: decimal
+    - name: cancelations_price_taxes_amount
+      data_type: decimal
+    - name: cancelations_quantity
+      data_type: int
+    - name: cancelations_shipping_amount
+      data_type: decimal
+    - name: customer_locale
+      data_type: string
+    - name: carrier_code
+      data_type: string
+    - name: carrier_standard_code
+      data_type: string
+    - name: carrier_name
+      data_type: string
+    - name: category_code
+      data_type: string
+    - name: category_label
+      data_type: string
+    - name: commercial_id
+      data_type: string
+    - name: commission_fee
+      data_type: decimal
+    - name: commission_grid_label
+      data_type: string
+    - name: commission_rate_vat
+      data_type: decimal
+    - name: commission_taxes
+      data_type: string
+    - name: commission_vat
+      data_type: decimal
+    - name: commissionTaxes_amount
+      data_type: decimal
+    - name: currency_iso_code
+      data_type: string
+    - name: date_created
+      data_type: timestamp
+    - name: date_incident_close
+      data_type: timestamp
+    - name: date_incident_open
+      data_type: timestamp
+    - name: date_paid
+      data_type: timestamp
+    - name: date_received
+      data_type: timestamp
+    - name: date_refunded
+      data_type: timestamp
+    - name: date_shipped
+      data_type: timestamp
+    - name: date_shipping
+      data_type: timestamp
+    - name: date_waiting_acceptance
+      data_type: timestamp
+    - name: date_waiting_debit
+      data_type: timestamp
+    - name: date_waiting_debit_payment
+      data_type: timestamp
+    - name: date_waiting_refund
+      data_type: timestamp
+    - name: date_waiting_refund_payment
+      data_type: timestamp
+    - name: debit_transaction_date
+      data_type: timestamp
+    - name: debit_transaction_number
+      data_type: string
+    - name: excluded_from_quality_control
+      data_type: string
+    - name: incident_closed_reason_code
+      data_type: string
+    - name: incident_closed_reason_label
+      data_type: string
+    - name: incident_reason_code
+      data_type: string
+    - name: incident_reason_label
+      data_type: string
+    - name: invoice_number
+      data_type: string
+    - name: offer_id
+      data_type: string
+    - name: offer_sku
+      data_type: string
+    - name: offer_state_code
+      data_type: string
+    - name: offer_state_label
+      data_type: string
+    - name: customer_id
+      data_type: string
+    - name: customer_lastname
+      data_type: string
+    - name: customer_firstname
+      data_type: string
+    - name: customer_civility
+      data_type: string
+    - name: customer_email
+      data_type: string
+    - name: customer_shipping_civility
+      data_type: string
+    - name: customer_shipping_zip_code
+      data_type: string
+    - name: customer_shipping_state
+      data_type: string
+    - name: customer_shipping_city
+      data_type: string
+    - name: customer_shipping_country
+      data_type: string
+    - name: customer_billing_civility
+      data_type: string
+    - name: customer_billing_zip_code
+      data_type: string
+    - name: customer_billing_city
+      data_type: string
+    - name: customer_billing_country
+      data_type: string
+    - name: order_additional_fields
+      data_type: string
+    - name: order_additional_fields_ecotax
+      data_type: decimal
+    - name: order_channel_code
+      data_type: string
+    - name: order_channel_label
+      data_type: string
+    - name: order_customer_debited_date
+      data_type: timestamp
+    - name: order_id
+      data_type: string
+    - name: order_leadtime_to_ship
+      data_type: int
+    - name: order_line_id
+      data_type: string
+    - name: order_line_state
+      data_type: string
+    - name: order_payment_workflow
+      data_type: string
+    - name: order_shipping_deadline
+      data_type: timestamp
+    - name: order_reference_for_customer
+      data_type: string
+    - name: order_reference_for_seller
+      data_type: string
+    - name: original_offer_leadtime_to_ship
+      data_type: int
+    - name: payment_duration
+      data_type: int
+    - name: payment_state_code
+      data_type: string
+    - name: payment_type
+      data_type: string
+    - name: price
+      data_type: decimal
+    - name: price_taxes
+      data_type: string
+    - name: price_unit
+      data_type: decimal
+    - name: pricesTax_amount
+      data_type: decimal
+    - name: product_shop_sku
+      data_type: string
+    - name: product_sku
+      data_type: string
+    - name: product_title
+      data_type: string
+    - name: promotions
+      data_type: string
+    - name: promotions_amountoff
+      data_type: decimal
+    - name: promotions_deducedamount
+      data_type: decimal
+    - name: promotions_percentageoff
+      data_type: decimal
+    - name: quantity
+      data_type: int
+    - name: quote_id
+      data_type: string
+    - name: refund_reason_code
+      data_type: string
+    - name: refund_reason_label
+      data_type: string
+    - name: refund_transaction_date
+      data_type: date
+    - name: refund_transaction_number
+      data_type: string
+    - name: refunds
+      data_type: string
+    - name: refunds_amount
+      data_type: decimal
+    - name: refunds_commission_amount
+      data_type: decimal
+    - name: refunds_commission_taxes_amount
+      data_type: decimal
+    - name: refunds_commission_vat_amount
+      data_type: decimal
+    - name: refunds_price_taxes
+      data_type: decimal
+    - name: refunds_quantity
+      data_type: int
+    - name: refunds_shipping_amount
+      data_type: decimal
+    - name: refunds_shipping_price_taxes
+      data_type: decimal
+    - name: shipping_from
+      data_type: string
+    - name: shipping_price
+      data_type: decimal
+    - name: shipping_price_taxes
+      data_type: string
+    - name: shipping_type_code
+      data_type: string
+    - name: shipping_type_label
+      data_type: string
+    - name: shipping_zone_code
+      data_type: string
+    - name: shipping_zone_label
+      data_type: string
+    - name: shippingprice_taxes_amount
+      data_type: decimal
+    - name: shop_id
+      data_type: bigint
+    - name: shop_operator_internal_id
+      data_type: int
+    - name: shop_is_professional
+      data_type: boolean
+    - name: shop_name
+      data_type: string
+    - name: shop_reward
+      data_type: decimal
+    - name: total_commission
+      data_type: decimal
+    - name: slot
+      data_type: int
+    - name: tracking_url
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: cm54
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: m11
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: of54
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pm11
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: pr01_cleansed
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: re01
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: s20
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: s20_temp
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: st11
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: tl02
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: tl02_beta
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: vl11
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

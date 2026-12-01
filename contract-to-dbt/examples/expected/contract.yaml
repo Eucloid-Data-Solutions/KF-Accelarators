@@ -1,0 +1,90 @@
+apiVersion: v3.1.0
+kind: DataContract
+version: 1.0.0
+status: draft
+schema:
+- name: bronze_demo.sales.orders_v1
+  logicalType: object
+  physicalType: table
+  properties:
+  - name: order_id
+    physicalType: BIGINT
+    required: true
+    customProperties:
+    - property: x-source-field
+      value: id
+  - name: customer_id
+    physicalType: BIGINT
+    required: true
+    customProperties:
+    - property: x-source-field
+      value: cust.id
+  - name: order_ts
+    physicalType: TIMESTAMP
+    required: true
+    customProperties:
+    - property: x-transform
+      value: timestamp_millis(EventDateTime)
+    - property: x-source-field
+      value: ts
+  - name: amount
+    physicalType: DOUBLE
+    customProperties:
+    - property: x-source-field
+      value: amt
+  - name: status
+    physicalType: STRING
+    customProperties:
+    - property: x-transform
+      value: empty string -> NULL
+    - property: x-source-field
+      value: status
+  - name: Meta_ValidFromDateTime
+    physicalType: TIMESTAMP
+    required: true
+  - name: Meta_ValidToDateTime
+    physicalType: TIMESTAMP
+  - name: Meta_IsCurrent
+    physicalType: BOOLEAN
+    required: true
+  quality:
+  - type: sql
+    description: order_id IS NOT NULL
+    query: SELECT COUNT(*) FROM {object} WHERE NOT (order_id IS NOT NULL)
+    mustBe: 0
+  - type: sql
+    description: customer_id IS NOT NULL
+    query: SELECT COUNT(*) FROM {object} WHERE NOT (customer_id IS NOT NULL)
+    mustBe: 0
+  - type: sql
+    description: order_ts IS NOT NULL
+    query: SELECT COUNT(*) FROM {object} WHERE NOT (order_ts IS NOT NULL)
+    mustBe: 0
+  - type: sql
+    description: Meta_ValidFromDateTime IS NOT NULL
+    query: SELECT COUNT(*) FROM {object} WHERE NOT (Meta_ValidFromDateTime IS NOT
+      NULL)
+    mustBe: 0
+  - type: sql
+    description: Meta_IsCurrent IS NOT NULL
+    query: SELECT COUNT(*) FROM {object} WHERE NOT (Meta_IsCurrent IS NOT NULL)
+    mustBe: 0
+customProperties:
+- property: x-conversion-target
+  value: dbt
+- property: x-provenance
+  value: authored
+- property: x-materialization
+  value:
+    mode: scd2
+    keys:
+    - order_id
+    - order_ts
+    compare:
+    - customer_id
+    - amount
+    - status
+    valid_from: Meta_ValidFromDateTime
+    valid_to: Meta_ValidToDateTime
+    current_flag: Meta_IsCurrent
+    provenance: authored

@@ -1,0 +1,131 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: dhl
+  database: native_gcp
+  meta:
+    source_system: DHL
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: dhl_group_icr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SO#
+      data_type: string
+    - name: Opco Name
+      data_type: string
+    - name: PO#
+      data_type: string
+    - name: Est Del Dt (eCRD)
+      data_type: string
+    - name: Act Deli Dt (ACRD)
+      data_type: string
+    - name: POL ETD
+      data_type: string
+    - name: TM POL
+      data_type: string
+    - name: POL ATD
+      data_type: string
+    - name: Carrier
+      data_type: string
+    - name: Cntr#
+      data_type: string
+    - name: Cntr Size
+      data_type: string
+    - name: Load Type
+      data_type: string
+    - name: Deli Type
+      data_type: string
+    - name: Cbm
+      data_type: string
+    - name: Kgs
+      data_type: string
+    - name: Equipment Substitution
+      data_type: string
+    - name: PO ETA DC
+      data_type: string
+    - name: PO DC Name
+      data_type: string
+    - name: TM POA
+      data_type: string
+    - name: POA ETA
+      data_type: string
+    - name: POA ATA
+      data_type: string
+    - name: Creation Time
+      data_type: string
+    - name: Contract
+      data_type: string
+    - name: Port of Discharge City
+      data_type: string
+    - name: Total TEUs(SP)
+      data_type: string
+    - name: Mode
+      data_type: string
+    - name: Vessel
+      data_type: string
+    - name: Voyage
+      data_type: string
+    - name: BL/AWB
+      data_type: string
+    - name: 'Seal #'
+      data_type: string
+    - name: FCR Number
+      data_type: string
+    - name: Full In Gate at Origin Date
+      data_type: string
+    - name: Full Outgate - Discharge Port Date
+      data_type: string
+    - name: Full Outgate - Interim Port Date
+      data_type: string
+    - name: Empty Return
+      data_type: string
+    - name: Order Priority
+      data_type: string
+    - name: Vendor Name
+      data_type: string
+    - name: ETD POL Date
+      data_type: string
+    - name: Discharged Date
+      data_type: string
+    - name: Delivered Date
+      data_type: string
+    - name: Booked to DC Date Date
+      data_type: string
+    - name: Shipped Quantity
+      data_type: string
+    - name: Order Qty
+      data_type: string
+    - name: Name
+      data_type: string
+    - name: Code
+      data_type: string
+    - name: ITEM CAT DESC
+      data_type: string
+    - name: OPCO DEPT
+      data_type: string
+    - name: OPCO ITEM CAT
+      data_type: string
+    - name: Final Destination (Order)
+      data_type: string
+    - name: Loaded Cartons
+      data_type: string
+    - name: APEX ORDER NO
+      data_type: string
+    - name: EXPECT LRD
+      data_type: string
+    - name: REVISED LRD
+      data_type: string
+    - name: Fumigation
+      data_type: string
+    - name: Dangerous Goods
+      data_type: string
+    - name: SO Order Qty
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

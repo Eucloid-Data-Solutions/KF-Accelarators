@@ -1,0 +1,20 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: sedex
+  database: native_gcp
+  meta:
+    source_system: Sedex
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: site_status
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,5 @@
+version: 2
+models:
+  - name: <model_name>
+    columns:
+      - name: <column_from_contract>

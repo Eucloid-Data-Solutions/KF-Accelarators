@@ -1,0 +1,2769 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: redpoint
+  database: native_gcp
+  meta:
+    source_system: Redpoint
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: redpoint_bq_bandq_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_address_id
+      data_type: bigint
+    - name: std_hash
+      data_type: string
+    - name: std_organization
+      data_type: string
+    - name: std_organizationname
+      data_type: string
+    - name: std_address
+      data_type: string
+    - name: std_address1
+      data_type: string
+    - name: std_address2
+      data_type: string
+    - name: std_address3
+      data_type: string
+    - name: std_address4
+      data_type: string
+    - name: std_address5
+      data_type: string
+    - name: std_address6
+      data_type: string
+    - name: std_address7
+      data_type: string
+    - name: std_postbox
+      data_type: string
+    - name: std_postboxnumber
+      data_type: string
+    - name: std_postboxtype
+      data_type: string
+    - name: std_administrativearea
+      data_type: string
+    - name: std_superadministrativearea
+      data_type: string
+    - name: std_subadministrativearea
+      data_type: string
+    - name: std_avc
+      data_type: string
+    - name: std_countryname
+      data_type: string
+    - name: std_latitude
+      data_type: string
+    - name: std_longitude
+      data_type: string
+    - name: std_deliveryaddress
+      data_type: string
+    - name: std_deliveryaddress1
+      data_type: string
+    - name: std_deliveryaddress2
+      data_type: string
+    - name: std_deliveryaddress3
+      data_type: string
+    - name: std_deliveryaddress4
+      data_type: string
+    - name: std_deliveryaddress5
+      data_type: string
+    - name: std_deliveryaddress6
+      data_type: string
+    - name: std_deliveryaddress7
+      data_type: string
+    - name: std_deliveryaddress8
+      data_type: string
+    - name: std_deliveryaddress9
+      data_type: string
+    - name: std_deliveryaddress10
+      data_type: string
+    - name: std_deliveryaddress11
+      data_type: string
+    - name: std_deliveryaddress12
+      data_type: string
+    - name: std_iso3166_2
+      data_type: string
+    - name: std_iso3166_3
+      data_type: string
+    - name: std_iso3166_n
+      data_type: string
+    - name: std_locality
+      data_type: string
+    - name: std_localityextra
+      data_type: string
+    - name: std_dependentlocality
+      data_type: string
+    - name: std_doubledependentlocality
+      data_type: string
+    - name: std_building
+      data_type: string
+    - name: std_buildingname
+      data_type: string
+    - name: std_buildingleadingtype
+      data_type: string
+    - name: std_buildingtrailingtype
+      data_type: string
+    - name: std_subbuilding
+      data_type: string
+    - name: std_subbuildingtype
+      data_type: string
+    - name: std_subbuildingnumber
+      data_type: string
+    - name: std_subbuildingname
+      data_type: string
+    - name: std_postalcode
+      data_type: string
+    - name: std_postalcodeprimary
+      data_type: string
+    - name: std_postalcodesecondary
+      data_type: string
+    - name: std_premise
+      data_type: string
+    - name: std_premisetype
+      data_type: string
+    - name: std_premisenumber
+      data_type: string
+    - name: std_thoroughfare
+      data_type: string
+    - name: std_thoroughfarename
+      data_type: string
+    - name: std_thoroughfarepredirection
+      data_type: string
+    - name: std_thoroughfareleadingtype
+      data_type: string
+    - name: std_thoroughfaretrailingtype
+      data_type: string
+    - name: std_thoroughfarepostdirection
+      data_type: string
+    - name: std_dependentthoroughfare
+      data_type: string
+    - name: std_dependentthoroughfarename
+      data_type: string
+    - name: std_dependentthoroughfarepredirection
+      data_type: string
+    - name: std_dependentthoroughfareleadingtype
+      data_type: string
+    - name: std_dependentthoroughfaretrailingtype
+      data_type: string
+    - name: std_dependentthoroughfarepostdirection
+      data_type: string
+    - name: std_unmatched
+      data_type: string
+    - name: loqate_result_type
+      data_type: string
+    - name: is_store_address
+      data_type: boolean
+    - name: is_obscenity_flag
+      data_type: boolean
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_agg_account_gr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_person_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: rp_atg_id
+      data_type: bigint
+    - name: brand
+      data_type: string
+    - name: title
+      data_type: string
+    - name: givenname
+      data_type: string
+    - name: familyname
+      data_type: string
+    - name: gendercode
+      data_type: string
+    - name: birthdate
+      data_type: string
+    - name: organisation_id
+      data_type: string
+    - name: is_obscenity_title_flag
+      data_type: boolean
+    - name: is_obscenity_given_name_flag
+      data_type: boolean
+    - name: is_obscenity_family_name_flag
+      data_type: boolean
+    - name: is_obscenity_name_flag
+      data_type: boolean
+    - name: rp_address_id
+      data_type: bigint
+    - name: rp_raw_address_id
+      data_type: bigint
+    - name: address_verification_code
+      data_type: string
+    - name: countryname
+      data_type: string
+    - name: postcode
+      data_type: string
+    - name: postal_district
+      data_type: string
+    - name: postal_sector
+      data_type: string
+    - name: rp_email_address_id
+      data_type: bigint
+    - name: email_address
+      data_type: string
+    - name: email_address_is_valid
+      data_type: boolean
+    - name: is_obscenity_email_address_flag
+      data_type: boolean
+    - name: customer_token
+      data_type: string
+    - name: primary_rp_phone_number_id
+      data_type: bigint
+    - name: primary_phone_number
+      data_type: string
+    - name: primary_phone_is_valid
+      data_type: boolean
+    - name: primary_phone_is_mobile
+      data_type: boolean
+    - name: rp_mobile_phone_id
+      data_type: bigint
+    - name: mobile_phone_number
+      data_type: string
+    - name: mobile_phone_is_valid
+      data_type: boolean
+    - name: mobile_phone_is_mobile
+      data_type: boolean
+    - name: rp_day_phone_number_id
+      data_type: bigint
+    - name: day_phone_number
+      data_type: string
+    - name: day_phone_is_valid
+      data_type: boolean
+    - name: day_phone_is_mobile
+      data_type: boolean
+    - name: rp_eve_phone_number_id
+      data_type: bigint
+    - name: eve_phone_number
+      data_type: string
+    - name: eve_phone_is_valid
+      data_type: boolean
+    - name: eve_phone_is_mobile
+      data_type: boolean
+    - name: allow_mail
+      data_type: boolean
+    - name: allow_email
+      data_type: boolean
+    - name: allow_sms
+      data_type: boolean
+    - name: allow_phone
+      data_type: boolean
+    - name: allow_mail_permission_submit_dt
+      data_type: timestamp
+    - name: allow_email_permission_submit_dt
+      data_type: timestamp
+    - name: allow_sms_permission_submit_dt
+      data_type: timestamp
+    - name: allow_phone_permission_submit_dt
+      data_type: timestamp
+    - name: account_registration_date
+      data_type: timestamp
+    - name: account_update_dt
+      data_type: timestamp
+    - name: account_create_dt
+      data_type: timestamp
+    - name: account_preferred_store_id
+      data_type: string
+    - name: discountcard
+      data_type: string
+    - name: discountcard_registration_date
+      data_type: timestamp
+    - name: discountcard_card_signup_date
+      data_type: timestamp
+    - name: discountcard_card_submarket
+      data_type: string
+    - name: discountcard_customer_expertise
+      data_type: string
+    - name: membershipcard
+      data_type: string
+    - name: membershipcard_registration_date
+      data_type: timestamp
+    - name: membershipcard_expirydate
+      data_type: timestamp
+    - name: account_update_recency
+      data_type: int
+    - name: account_recency_dt
+      data_type: date
+    - name: account_days_since_opened
+      data_type: int
+    - name: gr_createdatetime
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_braze
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: eventid
+      data_type: string
+    - name: braze_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: braze_datetime
+      data_type: timestamp
+    - name: user_timezone
+      data_type: string
+    - name: user_external_user_id
+      data_type: string
+    - name: udo_braze_account_number
+      data_type: string
+    - name: rp_person_id
+      data_type: bigint
+    - name: properties_channel
+      data_type: string
+    - name: properties_action
+      data_type: string
+    - name: properties_category
+      data_type: string
+    - name: properties_app_id
+      data_type: string
+    - name: user_device_id
+      data_type: string
+    - name: properties_dispatch_id
+      data_type: string
+    - name: properties_email_address
+      data_type: string
+    - name: properties_user_agent
+      data_type: string
+    - name: properties_content_card_id
+      data_type: string
+    - name: properties_platform
+      data_type: string
+    - name: properties_device_model
+      data_type: string
+    - name: properties_os_version
+      data_type: string
+    - name: properties_bounce_reason
+      data_type: string
+    - name: properties_campaign_id
+      data_type: string
+    - name: properties_message_variation_id
+      data_type: string
+    - name: properties_message_variation_name
+      data_type: string
+    - name: properties_canvas_id
+      data_type: string
+    - name: properties_canvas_name
+      data_type: string
+    - name: properties_canvas_variation_id
+      data_type: string
+    - name: properties_canvas_variation_name
+      data_type: string
+    - name: properties_canvas_step_id
+      data_type: string
+    - name: properties_canvas_step_name
+      data_type: string
+    - name: properties_subscription_group_id
+      data_type: string
+    - name: properties_subscription_status
+      data_type: string
+    - name: properties_url
+      data_type: string
+    - name: properties_esp
+      data_type: string
+    - name: properties_message_body
+      data_type: string
+    - name: properties_to_phone_number
+      data_type: string
+    - name: properties_in_control_group
+      data_type: boolean
+    - name: rp_order_id
+      data_type: bigint
+    - name: order_id
+      data_type: string
+    - name: order_type
+      data_type: string
+    - name: order_create_date
+      data_type: string
+    - name: order_submit_date
+      data_type: string
+    - name: s3_filename
+      data_type: string
+    - name: s3_loaddate
+      data_type: string
+    - name: s3_jsonrec
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sales_order_detail
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_salesorderdetail_id
+      data_type: bigint
+    - name: rp_linenumber
+      data_type: string
+    - name: rp_salesorder_id
+      data_type: bigint
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: salesorder_type
+      data_type: string
+    - name: brand_code
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: date_load
+      data_type: date
+    - name: linenumber_schemename
+      data_type: string
+    - name: linenumber
+      data_type: bigint
+    - name: receiver_id
+      data_type: string
+    - name: receiver_description
+      data_type: string
+    - name: sales_order_status_code
+      data_type: string
+    - name: sales_order_status_description
+      data_type: string
+    - name: original_line_number
+      data_type: string
+    - name: status_code
+      data_type: string
+    - name: status_description
+      data_type: string
+    - name: status_reasoncode
+      data_type: string
+    - name: status_reason
+      data_type: string
+    - name: status_type
+      data_type: string
+    - name: status_type_name
+      data_type: string
+    - name: status_type_listname
+      data_type: string
+    - name: description
+      data_type: string
+    - name: documentref_type
+      data_type: string
+    - name: documentref_datetime
+      data_type: timestamp
+    - name: manualkeyingindicator
+      data_type: string
+    - name: return_reasoncode
+      data_type: string
+    - name: return_reason
+      data_type: string
+    - name: void_code
+      data_type: string
+    - name: void_effectivedatetime
+      data_type: string
+    - name: productitem_itemid_id
+      data_type: string
+    - name: productitem_upcid
+      data_type: string
+    - name: productitem_uomcode
+      data_type: string
+    - name: productitem_shippinggroupcategorycode
+      data_type: string
+    - name: productitem_name
+      data_type: string
+    - name: productitem_type
+      data_type: string
+    - name: productitem_selingrestriction
+      data_type: string
+    - name: productitem_merchandisinghierarchy_id
+      data_type: string
+    - name: productitem_merchandisinghierarchy_type
+      data_type: string
+    - name: quantity
+      data_type: string
+    - name: quantity_unitcode
+      data_type: string
+    - name: priceoverriddenindicator
+      data_type: string
+    - name: overriddenunitprice
+      data_type: string
+    - name: overriddenunitprice_code
+      data_type: string
+    - name: unitprice_amount
+      data_type: string
+    - name: unitprice_amount_currencyid
+      data_type: string
+    - name: unitprice_perquantity
+      data_type: string
+    - name: qualifiedunitprice
+      data_type: string
+    - name: qualifiedunitprice_currencyid
+      data_type: string
+    - name: discountedunitprice
+      data_type: string
+    - name: discountedunitprice_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: totaltaxableamount
+      data_type: string
+    - name: totaltaxableamount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: qualifiedamount
+      data_type: string
+    - name: qualifiedamount_currencyid
+      data_type: string
+    - name: requireddeliverydatetime
+      data_type: timestamp
+    - name: tax_type
+      data_type: string
+    - name: tax_calculation_ratenumeric
+      data_type: string
+    - name: tax_producttaxclassificationcode
+      data_type: string
+    - name: tax_basisamount
+      data_type: string
+    - name: tax_basisamount_currencyid
+      data_type: string
+    - name: tax_code
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: promisedshipdatetime
+      data_type: timestamp
+    - name: promiseddeliverydatetime
+      data_type: timestamp
+    - name: fulfilmentsiteid
+      data_type: string
+    - name: salesorderschedule_linenumber
+      data_type: string
+    - name: salesorderschedule_deliveryblockindicator
+      data_type: string
+    - name: categorycodes_code
+      data_type: string
+    - name: categorycodes_code_listname
+      data_type: string
+    - name: deliverygroupcode
+      data_type: string
+    - name: createbydatetime
+      data_type: timestamp
+    - name: deliverytype
+      data_type: string
+    - name: deliveryprioritycode
+      data_type: string
+    - name: routetype
+      data_type: string
+    - name: routetype_listname
+      data_type: string
+    - name: routestop_type
+      data_type: string
+    - name: routestop_stopdetail_billofladingreference_facility_ids_id
+      data_type: string
+    - name: actioncodes_code
+      data_type: string
+    - name: actioncodes_code_listname
+      data_type: string
+    - name: reason
+      data_type: string
+    - name: fulfilmentsourcetype
+      data_type: string
+    - name: carrierparty_partyids_id
+      data_type: string
+    - name: carrierparty_name
+      data_type: string
+    - name: shippingmethodsource
+      data_type: string
+    - name: cutoffexpirationindicator
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sales_order_epos_detail
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_eposorderdetail_id
+      data_type: bigint
+    - name: rp_eposlinenumber
+      data_type: bigint
+    - name: rp_eposorder_id
+      data_type: bigint
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: salesorder_type
+      data_type: string
+    - name: brand_code
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: transaction_id
+      data_type: string
+    - name: transaction_epos_id
+      data_type: string
+    - name: transaction_type
+      data_type: string
+    - name: date_load
+      data_type: date
+    - name: transaction_sequence
+      data_type: string
+    - name: linenumber_schemename
+      data_type: string
+    - name: linenumber
+      data_type: int
+    - name: original_sap_order_id
+      data_type: string
+    - name: original_sap_system_name
+      data_type: string
+    - name: original_transaction_store_id
+      data_type: string
+    - name: original_transaction_datetime
+      data_type: timestamp
+    - name: original_reference_provided
+      data_type: string
+    - name: original_reference_found
+      data_type: string
+    - name: original_manualkeyingindicator
+      data_type: string
+    - name: original_unitprice
+      data_type: string
+    - name: original_unitprice_currency
+      data_type: string
+    - name: original_type
+      data_type: string
+    - name: original_neareststoreid
+      data_type: string
+    - name: original_operatorid
+      data_type: string
+    - name: original_transaction_tillid
+      data_type: string
+    - name: original_transaction_sequence
+      data_type: string
+    - name: original_line_number
+      data_type: string
+    - name: original_transaction_epos_id
+      data_type: string
+    - name: original_transaction_epos_lineno
+      data_type: string
+    - name: status_code
+      data_type: string
+    - name: status_description
+      data_type: string
+    - name: status_reasoncode
+      data_type: string
+    - name: status_reason
+      data_type: string
+    - name: status_type
+      data_type: string
+    - name: status_type_name
+      data_type: string
+    - name: status_type_listname
+      data_type: string
+    - name: description
+      data_type: string
+    - name: documentref_type
+      data_type: string
+    - name: documentref_datetime
+      data_type: timestamp
+    - name: manualkeyingindicator
+      data_type: string
+    - name: return_reasoncode
+      data_type: string
+    - name: return_reason
+      data_type: string
+    - name: void_code
+      data_type: string
+    - name: void_effectivedatetime
+      data_type: string
+    - name: productitem_itemid_id
+      data_type: string
+    - name: productitem_upcid
+      data_type: string
+    - name: productitem_uomcode
+      data_type: string
+    - name: productitem_shippinggroupcategorycode
+      data_type: string
+    - name: productitem_name
+      data_type: string
+    - name: productitem_type
+      data_type: string
+    - name: productitem_selingrestriction
+      data_type: string
+    - name: productitem_merchandisinghierarchy_id
+      data_type: string
+    - name: productitem_merchandisinghierarchy_type
+      data_type: string
+    - name: quantity
+      data_type: string
+    - name: quantity_unitcode
+      data_type: string
+    - name: priceoverriddenindicator
+      data_type: string
+    - name: overriddenunitprice
+      data_type: string
+    - name: overriddenunitprice_code
+      data_type: string
+    - name: unitprice_amount
+      data_type: string
+    - name: unitprice_amount_currencyid
+      data_type: string
+    - name: unitprice_perquantity
+      data_type: string
+    - name: qualifiedunitprice
+      data_type: string
+    - name: qualifiedunitprice_currencyid
+      data_type: string
+    - name: discountedunitprice
+      data_type: string
+    - name: discountedunitprice_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: totaltaxableamount
+      data_type: string
+    - name: totaltaxableamount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: qualifiedamount
+      data_type: string
+    - name: qualifiedamount_currencyid
+      data_type: string
+    - name: requireddeliverydatetime
+      data_type: timestamp
+    - name: tax_type
+      data_type: string
+    - name: tax_calculation_ratenumeric
+      data_type: string
+    - name: tax_producttaxclassificationcode
+      data_type: string
+    - name: tax_basisamount
+      data_type: string
+    - name: tax_basisamount_currencyid
+      data_type: string
+    - name: tax_code
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: promisedshipdatetime
+      data_type: timestamp
+    - name: promiseddeliverydatetime
+      data_type: timestamp
+    - name: fulfilmentsiteid
+      data_type: string
+    - name: salesorderschedule_linenumber
+      data_type: string
+    - name: salesorderschedule_deliveryblockindicator
+      data_type: string
+    - name: categorycodes_code
+      data_type: string
+    - name: categorycodes_code_listname
+      data_type: string
+    - name: deliverygroupcode
+      data_type: string
+    - name: createbydatetime
+      data_type: timestamp
+    - name: deliverytype
+      data_type: string
+    - name: deliveryprioritycode
+      data_type: string
+    - name: routetype
+      data_type: string
+    - name: routetype_listname
+      data_type: string
+    - name: routestop_type
+      data_type: string
+    - name: routestop_stopdetail_billofladingreference_facility_ids_id
+      data_type: string
+    - name: actioncodes_code
+      data_type: string
+    - name: actioncodes_code_listname
+      data_type: string
+    - name: reason
+      data_type: string
+    - name: fulfilmentsourcetype
+      data_type: string
+    - name: carrierparty_partyids_id
+      data_type: string
+    - name: carrierparty_name
+      data_type: string
+    - name: shippingmethodsource
+      data_type: string
+    - name: cutoffexpirationindicator
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sales_order_epos_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_eposorder_id
+      data_type: bigint
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: salesorder_type
+      data_type: string
+    - name: order_type
+      data_type: string
+    - name: date_load
+      data_type: date
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: brand_code
+      data_type: string
+    - name: channel_code
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: marketing_postalcode
+      data_type: string
+    - name: sap_system_name
+      data_type: string
+    - name: atg_system_name
+      data_type: string
+    - name: documentdatetime
+      data_type: date
+    - name: note
+      data_type: string
+    - name: transaction_store_id
+      data_type: string
+    - name: transaction_schema
+      data_type: string
+    - name: neareststoreid
+      data_type: string
+    - name: transaction_id
+      data_type: string
+    - name: transaction_epos_id
+      data_type: string
+    - name: transaction_type
+      data_type: string
+    - name: transaction_start_datetime
+      data_type: timestamp
+    - name: transaction_end_datetime
+      data_type: timestamp
+    - name: transaction_workstationid
+      data_type: string
+    - name: transaction_operatorid
+      data_type: string
+    - name: transaction_completingoperatorid
+      data_type: string
+    - name: transaction_fulloperatorid
+      data_type: string
+    - name: transaction_completingtillid
+      data_type: string
+    - name: transaction_lastmodificationdatetime
+      data_type: timestamp
+    - name: transaction_tradesaleindicator
+      data_type: string
+    - name: transaction_reserveandcollectindicator
+      data_type: string
+    - name: transaction_currencycode
+      data_type: string
+    - name: transaction_suspendedtransactionindicator
+      data_type: string
+    - name: transaction_businessday_id
+      data_type: string
+    - name: transaction_tillid
+      data_type: string
+    - name: transaction_sequence
+      data_type: string
+    - name: transaction_status
+      data_type: string
+    - name: original_sap_order_id
+      data_type: string
+    - name: original_sap_system_name
+      data_type: string
+    - name: original_transaction_store_id
+      data_type: string
+    - name: original_transaction_datetime
+      data_type: timestamp
+    - name: original_reference_provided
+      data_type: string
+    - name: original_reference_found
+      data_type: string
+    - name: original_manualkeyingindicator
+      data_type: string
+    - name: original_unitprice
+      data_type: string
+    - name: original_unitprice_currency
+      data_type: string
+    - name: original_type
+      data_type: string
+    - name: original_neareststoreid
+      data_type: string
+    - name: original_operatorid
+      data_type: string
+    - name: original_transaction_tillid
+      data_type: string
+    - name: original_transaction_sequence
+      data_type: string
+    - name: original_line_number
+      data_type: string
+    - name: original_transaction_epos_id
+      data_type: string
+    - name: original_transaction_epos_lineno
+      data_type: string
+    - name: documentreference_id
+      data_type: string
+    - name: documentreference_idscheme
+      data_type: string
+    - name: manifestversion
+      data_type: string
+    - name: purchaseorderreference
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: pricesegmentgroup
+      data_type: string
+    - name: installationmanagedorderindicator
+      data_type: boolean
+    - name: charge_details
+      data_type: string
+    - name: charge_type
+      data_type: string
+    - name: charge_type_name
+      data_type: string
+    - name: charge_basisamount
+      data_type: string
+    - name: charge_basisamount_currencyid
+      data_type: string
+    - name: settlementrequiredindicator
+      data_type: boolean
+    - name: useraccount_accountid
+      data_type: string
+    - name: useraccount_accounttype
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: messageid
+      data_type: string
+    - name: sqs_queue_name
+      data_type: string
+    - name: message_archived_path
+      data_type: string
+    - name: bodid
+      data_type: string
+    - name: xml_creationdatetime
+      data_type: timestamp
+    - name: logicalid
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: transaction_status_code
+      data_type: string
+    - name: transaction_status_description
+      data_type: string
+    - name: transaction_status_effectivedatetime
+      data_type: timestamp
+    - name: matching_source
+      data_type: string
+    - name: business_model
+      data_type: string
+    - name: membershipcard
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sales_order_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_salesorder_id
+      data_type: bigint
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: salesorder_type
+      data_type: string
+    - name: order_type
+      data_type: string
+    - name: date_load
+      data_type: date
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: brand_code
+      data_type: string
+    - name: channel_code
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: sap_id_order_id
+      data_type: string
+    - name: sap_system_name
+      data_type: string
+    - name: atg_system_name
+      data_type: string
+    - name: documentdatetime
+      data_type: date
+    - name: note
+      data_type: string
+    - name: transaction_store_id
+      data_type: string
+    - name: transaction_schema
+      data_type: string
+    - name: neareststoreid
+      data_type: string
+    - name: documentreference_id
+      data_type: string
+    - name: documentreference_idscheme
+      data_type: string
+    - name: manifestversion
+      data_type: string
+    - name: purchaseorderreference
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: pricesegmentgroup
+      data_type: string
+    - name: installationmanagedorderindicator
+      data_type: boolean
+    - name: charge_details
+      data_type: string
+    - name: charge_type
+      data_type: string
+    - name: charge_type_name
+      data_type: string
+    - name: charge_basisamount
+      data_type: string
+    - name: charge_basisamount_currencyid
+      data_type: string
+    - name: settlementrequiredindicator
+      data_type: boolean
+    - name: useraccount_accountid
+      data_type: string
+    - name: useraccount_accounttype
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: shipto_title
+      data_type: string
+    - name: shipto_givenname
+      data_type: string
+    - name: shipto_familyname
+      data_type: string
+    - name: shipto_name
+      data_type: string
+    - name: shipto_buildingname
+      data_type: string
+    - name: shipto_buildingnumber
+      data_type: string
+    - name: shipto_streetname
+      data_type: string
+    - name: shipto_cityname
+      data_type: string
+    - name: shipto_countrycode
+      data_type: string
+    - name: shipto_countrysubdivisioncode
+      data_type: string
+    - name: shipto_postalcode
+      data_type: string
+    - name: billto_title
+      data_type: string
+    - name: billto_givenname
+      data_type: string
+    - name: billto_familyname
+      data_type: string
+    - name: billto_name
+      data_type: string
+    - name: billto_buildingname
+      data_type: string
+    - name: billto_buildingnumber
+      data_type: string
+    - name: billto_streetname
+      data_type: string
+    - name: billto_cityname
+      data_type: string
+    - name: billto_countrycode
+      data_type: string
+    - name: billto_countrysubdivisioncode
+      data_type: string
+    - name: billto_postalcode
+      data_type: string
+    - name: collectionparty_name
+      data_type: string
+    - name: collectionparty_buildingname
+      data_type: string
+    - name: collectionparty_streetname
+      data_type: string
+    - name: collectionparty_cityname
+      data_type: string
+    - name: collectionparty_countrysubdivisioncode
+      data_type: string
+    - name: collectionparty_countrycode
+      data_type: string
+    - name: collectionparty_postalcode
+      data_type: string
+    - name: guest_checkout
+      data_type: boolean
+    - name: messageid
+      data_type: string
+    - name: sqs_queue_name
+      data_type: string
+    - name: message_archived_path
+      data_type: string
+    - name: bodid
+      data_type: string
+    - name: xml_creationdatetime
+      data_type: timestamp
+    - name: logicalid
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: online_status
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_combined_promo_table
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: tx_id
+      data_type: string
+    - name: tx_id_excl_returns
+      data_type: string
+    - name: tx_id_returns
+      data_type: string
+    - name: tx_date
+      data_type: date
+    - name: promo
+      data_type: string
+    - name: discount_amount
+      data_type: string
+    - name: brand
+      data_type: string
+    - name: transaction_type
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: sap_id
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_vouchers_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: promoid
+      data_type: string
+    - name: description
+      data_type: string
+    - name: name
+      data_type: string
+    - name: online_code
+      data_type: string
+    - name: redemptionfrom
+      data_type: timestamp
+    - name: redemptionto
+      data_type: timestamp
+    - name: export_time
+      data_type: timestamp
+    - name: action_rp
+      data_type: string
+    - name: issuance_to
+      data_type: timestamp
+    - name: issuance_from
+      data_type: timestamp
+    - name: barcode
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_club_event_calendar
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: campaign
+      data_type: string
+    - name: start_date
+      data_type: date
+    - name: end_date
+      data_type: date
+    - name: club_event
+      data_type: boolean
+    - name: trade_event
+      data_type: boolean
+    - name: offer
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_ecrebo_vouchers
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: issuance_redemption
+      data_type: string
+    - name: transaction_uuid
+      data_type: string
+    - name: receipt_id
+      data_type: string
+    - name: txdatetime
+      data_type: date
+    - name: campaign_uuid
+      data_type: string
+    - name: campaign_type
+      data_type: string
+    - name: campaign_name
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: voucher_code
+      data_type: string
+    - name: tags
+      data_type: string
+    - name: filename
+      data_type: string
+    - name: date_loaded
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_vouchers_assigned_codes
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: atg_id
+      data_type: string
+    - name: code
+      data_type: string
+    - name: promoid
+      data_type: string
+    - name: name
+      data_type: string
+    - name: redemptionfrom
+      data_type: timestamp
+    - name: redemptionto
+      data_type: timestamp
+    - name: export_time
+      data_type: timestamp
+    - name: sap_id
+      data_type: string
+    - name: cardnumber
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_vouchers_codes
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: code
+      data_type: string
+    - name: promoid
+      data_type: string
+    - name: export_time
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_vouchers_codes_archive
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: code
+      data_type: string
+    - name: promoid
+      data_type: string
+    - name: export_time
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_bandq_sandbox_vouchers_promotions_overview
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: promoid
+      data_type: string
+    - name: name
+      data_type: string
+    - name: redemptionfrom
+      data_type: timestamp
+    - name: redemptionto
+      data_type: timestamp
+    - name: online_code
+      data_type: string
+    - name: codes_remaining
+      data_type: bigint
+    - name: assigned_30days
+      data_type: bigint
+    - name: assigned_7days
+      data_type: bigint
+    - name: assigned_1days
+      data_type: bigint
+    - name: codes_for_testing
+      data_type: string
+    - name: export_time
+      data_type: timestamp
+    - name: issuance_to
+      data_type: timestamp
+    - name: issuance_from
+      data_type: timestamp
+    - name: barcode
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_braze_bq_cust_exp_hist
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: atg_id
+      data_type: string
+    - name: sap_id
+      data_type: string
+    - name: first_name
+      data_type: string
+    - name: email_deliverability_status
+      data_type: string
+    - name: allow_email
+      data_type: boolean
+    - name: allow_sms
+      data_type: boolean
+    - name: email_address
+      data_type: string
+    - name: mobile_number
+      data_type: string
+    - name: account_create_dt
+      data_type: timestamp
+    - name: organisation_id
+      data_type: string
+    - name: club_flag
+      data_type: string
+    - name: club_card_type
+      data_type: string
+    - name: club_membership_number
+      data_type: string
+    - name: postcode
+      data_type: string
+    - name: gdpr_inclusion
+      data_type: string
+    - name: onboarding_exclusion_flag
+      data_type: string
+    - name: club_signup_date
+      data_type: timestamp
+    - name: most_recent_activity_date
+      data_type: timestamp
+    - name: check_field
+      data_type: string
+    - name: date_loaded
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_address_id
+      data_type: bigint
+    - name: std_hash
+      data_type: string
+    - name: std_organization
+      data_type: string
+    - name: std_organizationname
+      data_type: string
+    - name: std_address
+      data_type: string
+    - name: std_address1
+      data_type: string
+    - name: std_address2
+      data_type: string
+    - name: std_address3
+      data_type: string
+    - name: std_address4
+      data_type: string
+    - name: std_address5
+      data_type: string
+    - name: std_address6
+      data_type: string
+    - name: std_address7
+      data_type: string
+    - name: std_postbox
+      data_type: string
+    - name: std_postboxnumber
+      data_type: string
+    - name: std_postboxtype
+      data_type: string
+    - name: std_administrativearea
+      data_type: string
+    - name: std_superadministrativearea
+      data_type: string
+    - name: std_subadministrativearea
+      data_type: string
+    - name: std_avc
+      data_type: string
+    - name: std_countryname
+      data_type: string
+    - name: std_latitude
+      data_type: string
+    - name: std_longitude
+      data_type: string
+    - name: std_deliveryaddress
+      data_type: string
+    - name: std_deliveryaddress1
+      data_type: string
+    - name: std_deliveryaddress2
+      data_type: string
+    - name: std_deliveryaddress3
+      data_type: string
+    - name: std_deliveryaddress4
+      data_type: string
+    - name: std_deliveryaddress5
+      data_type: string
+    - name: std_deliveryaddress6
+      data_type: string
+    - name: std_deliveryaddress7
+      data_type: string
+    - name: std_deliveryaddress8
+      data_type: string
+    - name: std_deliveryaddress9
+      data_type: string
+    - name: std_deliveryaddress10
+      data_type: string
+    - name: std_deliveryaddress11
+      data_type: string
+    - name: std_deliveryaddress12
+      data_type: string
+    - name: std_iso3166_2
+      data_type: string
+    - name: std_iso3166_3
+      data_type: string
+    - name: std_iso3166_n
+      data_type: string
+    - name: std_locality
+      data_type: string
+    - name: std_localityextra
+      data_type: string
+    - name: std_dependentlocality
+      data_type: string
+    - name: std_doubledependentlocality
+      data_type: string
+    - name: std_building
+      data_type: string
+    - name: std_buildingname
+      data_type: string
+    - name: std_buildingleadingtype
+      data_type: string
+    - name: std_buildingtrailingtype
+      data_type: string
+    - name: std_subbuilding
+      data_type: string
+    - name: std_subbuildingtype
+      data_type: string
+    - name: std_subbuildingnumber
+      data_type: string
+    - name: std_subbuildingname
+      data_type: string
+    - name: std_postalcode
+      data_type: string
+    - name: std_postalcodeprimary
+      data_type: string
+    - name: std_postalcodesecondary
+      data_type: string
+    - name: std_premise
+      data_type: string
+    - name: std_premisetype
+      data_type: string
+    - name: std_premisenumber
+      data_type: string
+    - name: std_thoroughfare
+      data_type: string
+    - name: std_thoroughfarename
+      data_type: string
+    - name: std_thoroughfarepredirection
+      data_type: string
+    - name: std_thoroughfareleadingtype
+      data_type: string
+    - name: std_thoroughfaretrailingtype
+      data_type: string
+    - name: std_thoroughfarepostdirection
+      data_type: string
+    - name: std_dependentthoroughfare
+      data_type: string
+    - name: std_dependentthoroughfarename
+      data_type: string
+    - name: std_dependentthoroughfarepredirection
+      data_type: string
+    - name: std_dependentthoroughfareleadingtype
+      data_type: string
+    - name: std_dependentthoroughfaretrailingtype
+      data_type: string
+    - name: std_dependentthoroughfarepostdirection
+      data_type: string
+    - name: std_unmatched
+      data_type: string
+    - name: loqate_result_type
+      data_type: string
+    - name: is_store_address
+      data_type: boolean
+    - name: is_obscenity_flag
+      data_type: boolean
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_agg_account_gr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_person_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: rp_atg_id
+      data_type: bigint
+    - name: brand
+      data_type: string
+    - name: title
+      data_type: string
+    - name: givenname
+      data_type: string
+    - name: familyname
+      data_type: string
+    - name: gendercode
+      data_type: string
+    - name: birthdate
+      data_type: string
+    - name: organisation_id
+      data_type: string
+    - name: is_obscenity_title_flag
+      data_type: boolean
+    - name: is_obscenity_given_name_flag
+      data_type: boolean
+    - name: is_obscenity_family_name_flag
+      data_type: boolean
+    - name: is_obscenity_name_flag
+      data_type: boolean
+    - name: rp_address_id
+      data_type: bigint
+    - name: rp_raw_address_id
+      data_type: bigint
+    - name: address_verification_code
+      data_type: string
+    - name: countryname
+      data_type: string
+    - name: postcode
+      data_type: string
+    - name: postal_district
+      data_type: string
+    - name: postal_sector
+      data_type: string
+    - name: rp_email_address_id
+      data_type: bigint
+    - name: email_address
+      data_type: string
+    - name: email_address_is_valid
+      data_type: boolean
+    - name: is_obscenity_email_address_flag
+      data_type: boolean
+    - name: customer_token
+      data_type: string
+    - name: primary_rp_phone_number_id
+      data_type: bigint
+    - name: primary_phone_number
+      data_type: string
+    - name: primary_phone_is_valid
+      data_type: boolean
+    - name: primary_phone_is_mobile
+      data_type: boolean
+    - name: rp_mobile_phone_id
+      data_type: bigint
+    - name: mobile_phone_number
+      data_type: string
+    - name: mobile_phone_is_valid
+      data_type: boolean
+    - name: mobile_phone_is_mobile
+      data_type: boolean
+    - name: rp_day_phone_number_id
+      data_type: bigint
+    - name: day_phone_number
+      data_type: string
+    - name: day_phone_is_valid
+      data_type: boolean
+    - name: day_phone_is_mobile
+      data_type: boolean
+    - name: rp_eve_phone_number_id
+      data_type: bigint
+    - name: eve_phone_number
+      data_type: string
+    - name: eve_phone_is_valid
+      data_type: boolean
+    - name: eve_phone_is_mobile
+      data_type: boolean
+    - name: allow_mail
+      data_type: boolean
+    - name: allow_email
+      data_type: boolean
+    - name: allow_sms
+      data_type: boolean
+    - name: allow_phone
+      data_type: boolean
+    - name: allow_mail_permission_submit_dt
+      data_type: timestamp
+    - name: allow_email_permission_submit_dt
+      data_type: timestamp
+    - name: allow_sms_permission_submit_dt
+      data_type: timestamp
+    - name: allow_phone_permission_submit_dt
+      data_type: timestamp
+    - name: account_registration_date
+      data_type: timestamp
+    - name: account_update_dt
+      data_type: timestamp
+    - name: account_create_dt
+      data_type: timestamp
+    - name: account_preferred_store_id
+      data_type: string
+    - name: discountcard
+      data_type: string
+    - name: discountcard_registration_date
+      data_type: timestamp
+    - name: discountcard_card_signup_date
+      data_type: timestamp
+    - name: discountcard_card_submarket
+      data_type: string
+    - name: discountcard_customer_expertise
+      data_type: string
+    - name: membershipcard
+      data_type: string
+    - name: membershipcard_registration_date
+      data_type: timestamp
+    - name: membershipcard_expirydate
+      data_type: timestamp
+    - name: account_update_recency
+      data_type: int
+    - name: account_recency_dt
+      data_type: date
+    - name: account_days_since_opened
+      data_type: int
+    - name: gr_createdatetime
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_braze
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: eventid
+      data_type: string
+    - name: braze_id
+      data_type: string
+    - name: event_type
+      data_type: string
+    - name: braze_datetime
+      data_type: timestamp
+    - name: user_timezone
+      data_type: string
+    - name: user_external_user_id
+      data_type: string
+    - name: udo_braze_account_number
+      data_type: string
+    - name: rp_person_id
+      data_type: bigint
+    - name: properties_channel
+      data_type: string
+    - name: properties_action
+      data_type: string
+    - name: properties_category
+      data_type: string
+    - name: properties_app_id
+      data_type: string
+    - name: user_device_id
+      data_type: string
+    - name: properties_dispatch_id
+      data_type: string
+    - name: properties_email_address
+      data_type: string
+    - name: properties_user_agent
+      data_type: string
+    - name: properties_content_card_id
+      data_type: string
+    - name: properties_platform
+      data_type: string
+    - name: properties_device_model
+      data_type: string
+    - name: properties_os_version
+      data_type: string
+    - name: properties_bounce_reason
+      data_type: string
+    - name: properties_campaign_id
+      data_type: string
+    - name: properties_message_variation_id
+      data_type: string
+    - name: properties_message_variation_name
+      data_type: string
+    - name: properties_canvas_id
+      data_type: string
+    - name: properties_canvas_name
+      data_type: string
+    - name: properties_canvas_variation_id
+      data_type: string
+    - name: properties_canvas_variation_name
+      data_type: string
+    - name: properties_canvas_step_id
+      data_type: string
+    - name: properties_canvas_step_name
+      data_type: string
+    - name: properties_subscription_group_id
+      data_type: string
+    - name: properties_subscription_status
+      data_type: string
+    - name: properties_url
+      data_type: string
+    - name: properties_esp
+      data_type: string
+    - name: properties_message_body
+      data_type: string
+    - name: properties_to_phone_number
+      data_type: string
+    - name: properties_in_control_group
+      data_type: boolean
+    - name: rp_order_id
+      data_type: bigint
+    - name: order_id
+      data_type: string
+    - name: order_type
+      data_type: string
+    - name: order_create_date
+      data_type: string
+    - name: order_submit_date
+      data_type: string
+    - name: s3_filename
+      data_type: string
+    - name: s3_loaddate
+      data_type: string
+    - name: s3_jsonrec
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_sales_order_detail
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_salesorderdetail_id
+      data_type: bigint
+    - name: rp_linenumber
+      data_type: string
+    - name: rp_salesorder_id
+      data_type: bigint
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: salesorder_type
+      data_type: string
+    - name: brand_code
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: date_load
+      data_type: date
+    - name: linenumber_schemename
+      data_type: string
+    - name: linenumber
+      data_type: bigint
+    - name: receiver_id
+      data_type: string
+    - name: receiver_description
+      data_type: string
+    - name: sales_order_status_code
+      data_type: string
+    - name: sales_order_status_description
+      data_type: string
+    - name: original_line_number
+      data_type: string
+    - name: status_code
+      data_type: string
+    - name: status_description
+      data_type: string
+    - name: status_reasoncode
+      data_type: string
+    - name: status_reason
+      data_type: string
+    - name: status_type
+      data_type: string
+    - name: status_type_name
+      data_type: string
+    - name: status_type_listname
+      data_type: string
+    - name: description
+      data_type: string
+    - name: documentref_type
+      data_type: string
+    - name: documentref_datetime
+      data_type: timestamp
+    - name: manualkeyingindicator
+      data_type: string
+    - name: return_reasoncode
+      data_type: string
+    - name: return_reason
+      data_type: string
+    - name: void_code
+      data_type: string
+    - name: void_effectivedatetime
+      data_type: string
+    - name: productitem_itemid_id
+      data_type: string
+    - name: productitem_upcid
+      data_type: string
+    - name: productitem_uomcode
+      data_type: string
+    - name: productitem_shippinggroupcategorycode
+      data_type: string
+    - name: productitem_name
+      data_type: string
+    - name: productitem_type
+      data_type: string
+    - name: productitem_selingrestriction
+      data_type: string
+    - name: productitem_merchandisinghierarchy_id
+      data_type: string
+    - name: productitem_merchandisinghierarchy_type
+      data_type: string
+    - name: quantity
+      data_type: string
+    - name: quantity_unitcode
+      data_type: string
+    - name: priceoverriddenindicator
+      data_type: string
+    - name: overriddenunitprice
+      data_type: string
+    - name: overriddenunitprice_code
+      data_type: string
+    - name: unitprice_amount
+      data_type: string
+    - name: unitprice_amount_currencyid
+      data_type: string
+    - name: unitprice_perquantity
+      data_type: string
+    - name: qualifiedunitprice
+      data_type: string
+    - name: qualifiedunitprice_currencyid
+      data_type: string
+    - name: discountedunitprice
+      data_type: string
+    - name: discountedunitprice_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: totaltaxableamount
+      data_type: string
+    - name: totaltaxableamount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: qualifiedamount
+      data_type: string
+    - name: qualifiedamount_currencyid
+      data_type: string
+    - name: requireddeliverydatetime
+      data_type: timestamp
+    - name: tax_type
+      data_type: string
+    - name: tax_calculation_ratenumeric
+      data_type: string
+    - name: tax_producttaxclassificationcode
+      data_type: string
+    - name: tax_basisamount
+      data_type: string
+    - name: tax_basisamount_currencyid
+      data_type: string
+    - name: tax_code
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: promisedshipdatetime
+      data_type: timestamp
+    - name: promiseddeliverydatetime
+      data_type: timestamp
+    - name: fulfilmentsiteid
+      data_type: string
+    - name: salesorderschedule_linenumber
+      data_type: string
+    - name: salesorderschedule_deliveryblockindicator
+      data_type: string
+    - name: categorycodes_code
+      data_type: string
+    - name: categorycodes_code_listname
+      data_type: string
+    - name: deliverygroupcode
+      data_type: string
+    - name: createbydatetime
+      data_type: timestamp
+    - name: deliverytype
+      data_type: string
+    - name: deliveryprioritycode
+      data_type: string
+    - name: routetype
+      data_type: string
+    - name: routetype_listname
+      data_type: string
+    - name: routestop_type
+      data_type: string
+    - name: routestop_stopdetail_billofladingreference_facility_ids_id
+      data_type: string
+    - name: actioncodes_code
+      data_type: string
+    - name: actioncodes_code_listname
+      data_type: string
+    - name: reason
+      data_type: string
+    - name: fulfilmentsourcetype
+      data_type: string
+    - name: carrierparty_partyids_id
+      data_type: string
+    - name: carrierparty_name
+      data_type: string
+    - name: shippingmethodsource
+      data_type: string
+    - name: cutoffexpirationindicator
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_sales_order_epos_detail
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_eposorderdetail_id
+      data_type: bigint
+    - name: rp_eposlinenumber
+      data_type: bigint
+    - name: rp_eposorder_id
+      data_type: bigint
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: salesorder_type
+      data_type: string
+    - name: brand_code
+      data_type: string
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: transaction_id
+      data_type: string
+    - name: transaction_epos_id
+      data_type: string
+    - name: transaction_type
+      data_type: string
+    - name: date_load
+      data_type: date
+    - name: transaction_sequence
+      data_type: string
+    - name: linenumber_schemename
+      data_type: string
+    - name: linenumber
+      data_type: int
+    - name: original_sap_order_id
+      data_type: string
+    - name: original_sap_system_name
+      data_type: string
+    - name: original_transaction_store_id
+      data_type: string
+    - name: original_transaction_datetime
+      data_type: timestamp
+    - name: original_reference_provided
+      data_type: string
+    - name: original_reference_found
+      data_type: string
+    - name: original_manualkeyingindicator
+      data_type: string
+    - name: original_unitprice
+      data_type: string
+    - name: original_unitprice_currency
+      data_type: string
+    - name: original_type
+      data_type: string
+    - name: original_neareststoreid
+      data_type: string
+    - name: original_operatorid
+      data_type: string
+    - name: original_transaction_tillid
+      data_type: string
+    - name: original_transaction_sequence
+      data_type: string
+    - name: original_line_number
+      data_type: string
+    - name: original_transaction_epos_id
+      data_type: string
+    - name: original_transaction_epos_lineno
+      data_type: string
+    - name: status_code
+      data_type: string
+    - name: status_description
+      data_type: string
+    - name: status_reasoncode
+      data_type: string
+    - name: status_reason
+      data_type: string
+    - name: status_type
+      data_type: string
+    - name: status_type_name
+      data_type: string
+    - name: status_type_listname
+      data_type: string
+    - name: description
+      data_type: string
+    - name: documentref_type
+      data_type: string
+    - name: documentref_datetime
+      data_type: timestamp
+    - name: manualkeyingindicator
+      data_type: string
+    - name: return_reasoncode
+      data_type: string
+    - name: return_reason
+      data_type: string
+    - name: void_code
+      data_type: string
+    - name: void_effectivedatetime
+      data_type: string
+    - name: productitem_itemid_id
+      data_type: string
+    - name: productitem_upcid
+      data_type: string
+    - name: productitem_uomcode
+      data_type: string
+    - name: productitem_shippinggroupcategorycode
+      data_type: string
+    - name: productitem_name
+      data_type: string
+    - name: productitem_type
+      data_type: string
+    - name: productitem_selingrestriction
+      data_type: string
+    - name: productitem_merchandisinghierarchy_id
+      data_type: string
+    - name: productitem_merchandisinghierarchy_type
+      data_type: string
+    - name: quantity
+      data_type: string
+    - name: quantity_unitcode
+      data_type: string
+    - name: priceoverriddenindicator
+      data_type: string
+    - name: overriddenunitprice
+      data_type: string
+    - name: overriddenunitprice_code
+      data_type: string
+    - name: unitprice_amount
+      data_type: string
+    - name: unitprice_amount_currencyid
+      data_type: string
+    - name: unitprice_perquantity
+      data_type: string
+    - name: qualifiedunitprice
+      data_type: string
+    - name: qualifiedunitprice_currencyid
+      data_type: string
+    - name: discountedunitprice
+      data_type: string
+    - name: discountedunitprice_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: totaltaxableamount
+      data_type: string
+    - name: totaltaxableamount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: qualifiedamount
+      data_type: string
+    - name: qualifiedamount_currencyid
+      data_type: string
+    - name: requireddeliverydatetime
+      data_type: timestamp
+    - name: tax_type
+      data_type: string
+    - name: tax_calculation_ratenumeric
+      data_type: string
+    - name: tax_producttaxclassificationcode
+      data_type: string
+    - name: tax_basisamount
+      data_type: string
+    - name: tax_basisamount_currencyid
+      data_type: string
+    - name: tax_code
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: promisedshipdatetime
+      data_type: timestamp
+    - name: promiseddeliverydatetime
+      data_type: timestamp
+    - name: fulfilmentsiteid
+      data_type: string
+    - name: salesorderschedule_linenumber
+      data_type: string
+    - name: salesorderschedule_deliveryblockindicator
+      data_type: string
+    - name: categorycodes_code
+      data_type: string
+    - name: categorycodes_code_listname
+      data_type: string
+    - name: deliverygroupcode
+      data_type: string
+    - name: createbydatetime
+      data_type: timestamp
+    - name: deliverytype
+      data_type: string
+    - name: deliveryprioritycode
+      data_type: string
+    - name: routetype
+      data_type: string
+    - name: routetype_listname
+      data_type: string
+    - name: routestop_type
+      data_type: string
+    - name: routestop_stopdetail_billofladingreference_facility_ids_id
+      data_type: string
+    - name: actioncodes_code
+      data_type: string
+    - name: actioncodes_code_listname
+      data_type: string
+    - name: reason
+      data_type: string
+    - name: fulfilmentsourcetype
+      data_type: string
+    - name: carrierparty_partyids_id
+      data_type: string
+    - name: carrierparty_name
+      data_type: string
+    - name: shippingmethodsource
+      data_type: string
+    - name: cutoffexpirationindicator
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_sales_order_epos_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_eposorder_id
+      data_type: bigint
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: salesorder_type
+      data_type: string
+    - name: order_type
+      data_type: string
+    - name: date_load
+      data_type: date
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: brand_code
+      data_type: string
+    - name: channel_code
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: marketing_postalcode
+      data_type: string
+    - name: sap_system_name
+      data_type: string
+    - name: atg_system_name
+      data_type: string
+    - name: documentdatetime
+      data_type: date
+    - name: note
+      data_type: string
+    - name: transaction_store_id
+      data_type: string
+    - name: transaction_schema
+      data_type: string
+    - name: neareststoreid
+      data_type: string
+    - name: transaction_id
+      data_type: string
+    - name: transaction_epos_id
+      data_type: string
+    - name: transaction_type
+      data_type: string
+    - name: transaction_start_datetime
+      data_type: timestamp
+    - name: transaction_end_datetime
+      data_type: timestamp
+    - name: transaction_workstationid
+      data_type: string
+    - name: transaction_operatorid
+      data_type: string
+    - name: transaction_completingoperatorid
+      data_type: string
+    - name: transaction_fulloperatorid
+      data_type: string
+    - name: transaction_completingtillid
+      data_type: string
+    - name: transaction_lastmodificationdatetime
+      data_type: timestamp
+    - name: transaction_tradesaleindicator
+      data_type: string
+    - name: transaction_reserveandcollectindicator
+      data_type: string
+    - name: transaction_currencycode
+      data_type: string
+    - name: transaction_suspendedtransactionindicator
+      data_type: string
+    - name: transaction_businessday_id
+      data_type: string
+    - name: transaction_tillid
+      data_type: string
+    - name: transaction_sequence
+      data_type: string
+    - name: transaction_status
+      data_type: string
+    - name: original_sap_order_id
+      data_type: string
+    - name: original_sap_system_name
+      data_type: string
+    - name: original_transaction_store_id
+      data_type: string
+    - name: original_transaction_datetime
+      data_type: timestamp
+    - name: original_reference_provided
+      data_type: string
+    - name: original_reference_found
+      data_type: string
+    - name: original_manualkeyingindicator
+      data_type: string
+    - name: original_unitprice
+      data_type: string
+    - name: original_unitprice_currency
+      data_type: string
+    - name: original_type
+      data_type: string
+    - name: original_neareststoreid
+      data_type: string
+    - name: original_operatorid
+      data_type: string
+    - name: original_transaction_tillid
+      data_type: string
+    - name: original_transaction_sequence
+      data_type: string
+    - name: original_line_number
+      data_type: string
+    - name: original_transaction_epos_id
+      data_type: string
+    - name: original_transaction_epos_lineno
+      data_type: string
+    - name: documentreference_id
+      data_type: string
+    - name: documentreference_idscheme
+      data_type: string
+    - name: manifestversion
+      data_type: string
+    - name: purchaseorderreference
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: pricesegmentgroup
+      data_type: string
+    - name: installationmanagedorderindicator
+      data_type: boolean
+    - name: charge_details
+      data_type: string
+    - name: charge_type
+      data_type: string
+    - name: charge_type_name
+      data_type: string
+    - name: charge_basisamount
+      data_type: string
+    - name: charge_basisamount_currencyid
+      data_type: string
+    - name: settlementrequiredindicator
+      data_type: boolean
+    - name: useraccount_accountid
+      data_type: string
+    - name: useraccount_accounttype
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: messageid
+      data_type: string
+    - name: sqs_queue_name
+      data_type: string
+    - name: message_archived_path
+      data_type: string
+    - name: bodid
+      data_type: string
+    - name: xml_creationdatetime
+      data_type: timestamp
+    - name: logicalid
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: transaction_status_code
+      data_type: string
+    - name: transaction_status_description
+      data_type: string
+    - name: transaction_status_effectivedatetime
+      data_type: timestamp
+    - name: matching_source
+      data_type: string
+    - name: business_model
+      data_type: string
+    - name: membershipcard
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_sales_order_header
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: rp_salesorder_id
+      data_type: bigint
+    - name: atg_id
+      data_type: string
+    - name: rp_atg_id
+      data_type: bigint
+    - name: sap_id
+      data_type: string
+    - name: rp_sap_id
+      data_type: bigint
+    - name: salesorder_type
+      data_type: string
+    - name: order_type
+      data_type: string
+    - name: date_load
+      data_type: date
+    - name: sales_order_creation_dt
+      data_type: timestamp
+    - name: brand_code
+      data_type: string
+    - name: channel_code
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: atg_order_id
+      data_type: string
+    - name: sap_id_order_id
+      data_type: string
+    - name: sap_system_name
+      data_type: string
+    - name: atg_system_name
+      data_type: string
+    - name: documentdatetime
+      data_type: date
+    - name: note
+      data_type: string
+    - name: transaction_store_id
+      data_type: string
+    - name: transaction_schema
+      data_type: string
+    - name: neareststoreid
+      data_type: string
+    - name: documentreference_id
+      data_type: string
+    - name: documentreference_idscheme
+      data_type: string
+    - name: manifestversion
+      data_type: string
+    - name: purchaseorderreference
+      data_type: string
+    - name: totalamount
+      data_type: string
+    - name: totalamount_currencyid
+      data_type: string
+    - name: extendedamount
+      data_type: string
+    - name: extendedamount_currencyid
+      data_type: string
+    - name: pricesegmentgroup
+      data_type: string
+    - name: installationmanagedorderindicator
+      data_type: boolean
+    - name: charge_details
+      data_type: string
+    - name: charge_type
+      data_type: string
+    - name: charge_type_name
+      data_type: string
+    - name: charge_basisamount
+      data_type: string
+    - name: charge_basisamount_currencyid
+      data_type: string
+    - name: settlementrequiredindicator
+      data_type: boolean
+    - name: useraccount_accountid
+      data_type: string
+    - name: useraccount_accounttype
+      data_type: string
+    - name: tax_amount
+      data_type: string
+    - name: tax_amount_currencyid
+      data_type: string
+    - name: totalamountnet
+      data_type: string
+    - name: shipto_title
+      data_type: string
+    - name: shipto_givenname
+      data_type: string
+    - name: shipto_familyname
+      data_type: string
+    - name: shipto_name
+      data_type: string
+    - name: shipto_buildingname
+      data_type: string
+    - name: shipto_buildingnumber
+      data_type: string
+    - name: shipto_streetname
+      data_type: string
+    - name: shipto_cityname
+      data_type: string
+    - name: shipto_countrycode
+      data_type: string
+    - name: shipto_countrysubdivisioncode
+      data_type: string
+    - name: shipto_postalcode
+      data_type: string
+    - name: billto_title
+      data_type: string
+    - name: billto_givenname
+      data_type: string
+    - name: billto_familyname
+      data_type: string
+    - name: billto_name
+      data_type: string
+    - name: billto_buildingname
+      data_type: string
+    - name: billto_buildingnumber
+      data_type: string
+    - name: billto_streetname
+      data_type: string
+    - name: billto_cityname
+      data_type: string
+    - name: billto_countrycode
+      data_type: string
+    - name: billto_countrysubdivisioncode
+      data_type: string
+    - name: billto_postalcode
+      data_type: string
+    - name: collectionparty_name
+      data_type: string
+    - name: collectionparty_buildingname
+      data_type: string
+    - name: collectionparty_streetname
+      data_type: string
+    - name: collectionparty_cityname
+      data_type: string
+    - name: collectionparty_countrysubdivisioncode
+      data_type: string
+    - name: collectionparty_countrycode
+      data_type: string
+    - name: collectionparty_postalcode
+      data_type: string
+    - name: guest_checkout
+      data_type: boolean
+    - name: messageid
+      data_type: string
+    - name: sqs_queue_name
+      data_type: string
+    - name: message_archived_path
+      data_type: string
+    - name: bodid
+      data_type: string
+    - name: xml_creationdatetime
+      data_type: timestamp
+    - name: logicalid
+      data_type: string
+    - name: feed_file_id
+      data_type: bigint
+    - name: create_dt
+      data_type: timestamp
+    - name: update_dt
+      data_type: timestamp
+    - name: audit_create_id
+      data_type: bigint
+    - name: audit_update_id
+      data_type: bigint
+    - name: online_status
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: redpoint_bq_tradepoint_sandbox_braze_tp_customer_export_history
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: atg_id
+      data_type: string
+    - name: sap_id
+      data_type: string
+    - name: first_name
+      data_type: string
+    - name: email_deliverability_status
+      data_type: string
+    - name: email_permission_status
+      data_type: boolean
+    - name: sms_deliverability_status
+      data_type: string
+    - name: sms_permission_status
+      data_type: boolean
+    - name: email_address
+      data_type: string
+    - name: mobile_number
+      data_type: string
+    - name: account_registration_date
+      data_type: timestamp
+    - name: customergrouptypename
+      data_type: string
+    - name: organisation_id
+      data_type: string
+    - name: b2b_flag
+      data_type: string
+    - name: loyalty_tier
+      data_type: string
+    - name: membershipcard
+      data_type: string
+    - name: postcode
+      data_type: string
+    - name: most_recent_activity_date
+      data_type: timestamp
+    - name: check_field
+      data_type: string
+    - name: date_loaded
+      data_type: timestamp
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,179 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: screwfix
+  database: native_gcp
+  meta:
+    source_system: Screwfix
+    native_pattern: gcs_auto_loader
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: screwfixmasterdata
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RecordID
+      data_type: string
+    - name: SourceId
+      data_type: string
+    - name: ArticleDescriptionCode
+      data_type: string
+    - name: ProductStatus
+      data_type: string
+    - name: SupplierName
+      data_type: string
+    - name: SupplierCode
+      data_type: string
+    - name: CategorySFX
+      data_type: string
+    - name: IsDirectDespatch
+      data_type: boolean
+    - name: CurrentCostPrice
+      data_type: string
+    - name: CostPriceStartDate
+      data_type: string
+    - name: EAN
+      data_type: string
+    - name: FOBCostPriceAtOrigin
+      data_type: string
+    - name: PackSize
+      data_type: string
+    - name: NetContentUnit
+      data_type: string
+    - name: PurchaseCurrency
+      data_type: string
+    - name: IntrastatNumber
+      data_type: string
+    - name: InitialLeadTime
+      data_type: string
+    - name: LeadTime
+      data_type: string
+    - name: VendorPackSize
+      data_type: string
+    - name: MinimumOrderQuantity
+      data_type: string
+    - name: SupplierReference
+      data_type: string
+    - name: IsDirectImport
+      data_type: boolean
+    - name: GrossWeightDesc
+      data_type: string
+    - name: LengthDesc
+      data_type: string
+    - name: HeightDesc
+      data_type: string
+    - name: WidthDesc
+      data_type: string
+    - name: CartonsPerPalletLayer
+      data_type: string
+    - name: LayersPerPallet
+      data_type: string
+    - name: UnitsOnPallet
+      data_type: string
+    - name: ProductsInCarton
+      data_type: string
+    - name: TotalPalletWeightDesc
+      data_type: string
+    - name: IsPerishable
+      data_type: boolean
+    - name: LeadTimeForDirectDespatch
+      data_type: string
+    - name: VATPercentage
+      data_type: string
+    - name: IsStockedInStore
+      data_type: boolean
+    - name: DutyRateDesc
+      data_type: string
+    - name: CustomsCommodityCode
+      data_type: string
+    - name: PickingGroup
+      data_type: string
+    - name: ProductDiscontinuedDate
+      data_type: string
+    - name: ProductDiscontinuedAction
+      data_type: string
+    - name: ABCPolicy
+      data_type: string
+    - name: IsTD1Remote
+      data_type: string
+    - name: ReplenishmentSourceDC
+      data_type: string
+    - name: IsStoreOnly
+      data_type: boolean
+    - name: RemoteDC
+      data_type: string
+    - name: MediumDescription
+      data_type: string
+    - name: ChannelMatrix
+      data_type: string
+    - name: LifeCycleStatus
+      data_type: string
+    - name: MultiSiteOrder
+      data_type: string
+    - name: RangeForecast
+      data_type: string
+    - name: RangeDetail
+      data_type: string
+    - name: RangeMasterForecast
+      data_type: string
+    - name: SupplyChainManager
+      data_type: string
+    - name: SupplyChainPlanner
+      data_type: string
+    - name: IsStoreNextDayToDirects
+      data_type: boolean
+    - name: BannerName
+      data_type: string
+    - name: CarrierType
+      data_type: string
+    - name: FulfilmentRoute
+      data_type: string
+    - name: ContainsAerosol
+      data_type: boolean
+    - name: HazardType
+      data_type: string
+    - name: OverrideWMS
+      data_type: string
+    - name: CatalogueReference
+      data_type: string
+    - name: GroupUnified
+      data_type: string
+    - name: UnifiedProjectType
+      data_type: string
+    - name: IsBlockedForHomeDelivery
+      data_type: boolean
+    - name: IsRestrictedSalesKnife
+      data_type: boolean
+    - name: RestrictedSalesSolvent
+      data_type: string
+    - name: FlammableDesc
+      data_type: string
+    - name: PortOfLoading
+      data_type: string
+    - name: ModelNumber
+      data_type: string
+    - name: CountryOfOrigin
+      data_type: string
+    - name: KSOImportType
+      data_type: string
+    - name: ReturnsPolicy
+      data_type: string
+    - name: InternalReturnsPolicy
+      data_type: string
+    - name: ApprovedServiceAgent
+      data_type: string
+    - name: ConsumableParts
+      data_type: string
+    - name: IsProductRepairable
+      data_type: string
+    - name: PostInstallEngineerService
+      data_type: string
+    - name: ProfessionallyReplaceableSpareParts
+      data_type: string
+    - name: UserReplaceableSpareParts
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

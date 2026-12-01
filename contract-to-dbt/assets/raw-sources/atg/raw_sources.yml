@@ -1,0 +1,7475 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: atg
+  database: native_gcp
+  meta:
+    source_system: ATG
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: crs_item_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: TAX_PRICE_INFO_ID
+      data_type: string
+  - name: crs_user_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_id
+      data_type: string
+    - name: external_id
+      data_type: string
+    - name: referral_source
+      data_type: string
+    - name: number_of_orders
+      data_type: bigint
+    - name: last_purchase_date
+      data_type: date
+    - name: receive_promo_email
+      data_type: boolean
+    - name: store_id
+      data_type: string
+  - name: csr_exch_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: QUANTITY_TO_RETURN
+      data_type: double
+    - name: QUANTITY_TO_REPL
+      data_type: double
+    - name: RET_SHIPMENT_REQ
+      data_type: boolean
+    - name: QUANTITY_RECEIVED
+      data_type: double
+    - name: DISPOSITION
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: STATUS
+      data_type: string
+    - name: EXCH_REF
+      data_type: string
+    - name: SUGG_SHIP_REFUND
+      data_type: double
+    - name: ACTL_SHIP_REFUND
+      data_type: double
+    - name: SUGG_TAX_REFUND
+      data_type: double
+    - name: ACTL_TAX_REFUND
+      data_type: double
+    - name: QTY_WITH_FRACTION_TO_RETURN
+      data_type: double
+    - name: QTY_WITH_FRACTION_TO_REPL
+      data_type: double
+    - name: QTY_WITH_FRACTION_RECEIVED
+      data_type: double
+    - name: REASON
+      data_type: string
+  - name: dcspp_amount_info_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: DISCOUNTED
+      data_type: boolean
+    - name: AMOUNT_IS_FINAL
+      data_type: boolean
+    - name: FINAL_RC
+      data_type: double
+  - name: dcspp_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: TYPE
+      data_type: double
+    - name: VERSION
+      data_type: double
+    - name: ITEM_CLASS_TYPE
+      data_type: string
+    - name: CATALOG_ID
+      data_type: string
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: CATALOG_KEY
+      data_type: string
+    - name: PRODUCT_ID
+      data_type: string
+    - name: SITE_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+    - name: GWP
+      data_type: boolean
+    - name: EXTERNAL_ID
+      data_type: string
+    - name: QUANTITY_WITH_FRACTION
+      data_type: double
+  - name: dcspp_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+  - name: dcspp_item_7yr_backup_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_item_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: LIST_PRICE
+      data_type: double
+    - name: RAW_TOTAL_PRICE
+      data_type: double
+    - name: SALE_PRICE
+      data_type: double
+    - name: ON_SALE
+      data_type: boolean
+    - name: ORDER_DISCOUNT
+      data_type: double
+    - name: QTY_DISCOUNTED
+      data_type: double
+    - name: QTY_AS_QUALIFIER
+      data_type: double
+    - name: PRICE_LIST
+      data_type: string
+    - name: DISCOUNTABLE
+      data_type: boolean
+    - name: QTY_WITH_FRACTION_DISCOUNTED
+      data_type: double
+    - name: QTY_WITH_FRACTION_AS_QUALIFIER
+      data_type: double
+  - name: dcspp_order_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: order_id
+      data_type: string
+    - name: type
+      data_type: string
+    - name: version
+      data_type: bigint
+    - name: order_class_type
+      data_type: string
+    - name: profile_id
+      data_type: string
+    - name: organization_id
+      data_type: string
+    - name: description
+      data_type: string
+    - name: state
+      data_type: string
+    - name: state_detail
+      data_type: string
+    - name: creation_date
+      data_type: timestamp
+    - name: created_by_order
+      data_type: string
+    - name: origin_of_order
+      data_type: string
+    - name: explicitly_saved
+      data_type: string
+    - name: submitted_date
+      data_type: timestamp
+    - name: last_modified_date
+      data_type: timestamp
+    - name: completed_date
+      data_type: timestamp
+    - name: price_info
+      data_type: string
+    - name: tax_price_info
+      data_type: string
+    - name: agent_id
+      data_type: string
+    - name: sales_channel
+      data_type: string
+    - name: creation_site_id
+      data_type: string
+    - name: site_id
+      data_type: string
+    - name: gwp
+      data_type: boolean
+    - name: quote_info
+      data_type: string
+    - name: active_quote_order_id
+      data_type: string
+    - name: configurator_id
+      data_type: string
+  - name: dcspp_order_item_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: COMMERCE_ITEMS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: dcspp_order_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SUBTOTAL
+      data_type: double
+    - name: TAX
+      data_type: double
+    - name: SHIPPING
+      data_type: double
+    - name: MANUAL_ADJ_TOTAL
+      data_type: double
+  - name: dcspp_order_rel_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: ORDER_CLASS_TYPE
+      data_type: string
+    - name: RELATIONSHIPS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: LAST_MODIFIED_DATE
+      data_type: timestamp
+  - name: dcspp_pay_group_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: PAYGRP_CLASS_TYPE
+      data_type: string
+    - name: PAYMENT_METHOD
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: AMOUNT_AUTHORIZED
+      data_type: double
+    - name: AMOUNT_DEBITED
+      data_type: double
+    - name: AMOUNT_CREDITED
+      data_type: double
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: SUBMITTED_DATE
+      data_type: timestamp
+    - name: ORDER_REF
+      data_type: string
+  - name: dcspp_pay_group_7yr_backup_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: PAYMENT_METHOD
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: SUBMITTED_DATE
+      data_type: timestamp
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_price_adjust_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ADJUSTMENT_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: ADJ_DESCRIPTION
+      data_type: string
+    - name: PRICING_MODEL
+      data_type: string
+    - name: MANUAL_ADJUSTMENT
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: float
+    - name: QTY_ADJUSTED
+      data_type: int
+    - name: COUPON_ID
+      data_type: string
+    - name: PRICING_MODEL_INDEX
+      data_type: int
+    - name: PRICING_MODEL_GROUP_INDEX
+      data_type: int
+    - name: QTY_WITH_FRACTION_ADJUSTED
+      data_type: int
+  - name: dcspp_ship_group_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: SHIPGRP_CLASS_TYPE
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: SHIP_ON_DATE
+      data_type: timestamp
+    - name: ACTUAL_SHIP_DATE
+      data_type: timestamp
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: SUBMITTED_DATE
+      data_type: timestamp
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+  - name: dcspp_ship_group_7yr_backup_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+  - name: dcspp_ship_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SHIPPING
+      data_type: double
+    - name: SHIPPING_TAX
+      data_type: double
+  - name: dcspp_shipitem_rel_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: RETURNED_QTY
+      data_type: int
+    - name: AMOUNT
+      data_type: double
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: QUANTITY_WITH_FRACTION
+      data_type: double
+    - name: RETURNED_QTY_WITH_FRACTION
+      data_type: double
+  - name: dps_user_address_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: home_addr_id
+      data_type: string
+    - name: billing_addr_id
+      data_type: string
+    - name: shipping_addr_id
+      data_type: string
+  - name: extn_kf_dcspp_item_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: INITIAL_PRICE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: ACTION_CODE
+      data_type: string
+    - name: ACTION
+      data_type: string
+    - name: ORIGINAL_ITEM_LINE_NO
+      data_type: int
+    - name: ORIGINAL_ITEM_FFSITE_ID
+      data_type: double
+    - name: REQ_QTY_AVAILABLE_DATE_TIME
+      data_type: date
+    - name: LEAD_TIME
+      data_type: int
+    - name: EXCHANGE_PROCESS_NAME
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CREATED_DURING_PARTIAL_SPLIT
+      data_type: int
+    - name: PDDTOTAL
+      data_type: double
+    - name: PDDTYPE
+      data_type: string
+    - name: PDDAPPLIED
+      data_type: boolean
+    - name: COST_PRICE
+      data_type: double
+    - name: IS_DISCOUNTABLE
+      data_type: boolean
+    - name: RETURN_AGREEMENT
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: ITEM_CATEGORY_CODE
+      data_type: string
+    - name: DEFAULT_CATEGORY_CODE
+      data_type: string
+    - name: REDUCED_VAT_RATE
+      data_type: double
+    - name: REDUCED_VAT_CODE
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: ORIGINAL_LIST_PRICE
+      data_type: double
+    - name: TAX_POINT_DATE
+      data_type: date
+  - name: extn_kf_dcspp_order_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: order_id
+      data_type: string
+    - name: job_reference
+      data_type: string
+    - name: BRAND
+      data_type: string
+    - name: channel
+      data_type: string
+    - name: sap_order_id
+      data_type: string
+    - name: USER_IP
+      data_type: string
+    - name: exception
+      data_type: bigint
+    - name: send_attmp_count
+      data_type: smallint
+    - name: STATUS_CODE
+      data_type: string
+    - name: status_type
+      data_type: string
+    - name: SESSION_ID
+      data_type: string
+    - name: SHIPPING_ZONE_CODE
+      data_type: string
+    - name: NEAREST_STORE_ID
+      data_type: string
+    - name: BQ_CLUB_CARD_ID
+      data_type: bigint
+    - name: tenant
+      data_type: string
+    - name: copied_to
+      data_type: string
+    - name: copied_from
+      data_type: string
+    - name: unified_order_submission_id
+      data_type: string
+    - name: is_order_submission_confirmed
+      data_type: boolean
+    - name: CUSTOMER_SECURITY_ID
+      data_type: string
+    - name: ENQUIRY_ID
+      data_type: string
+    - name: QUOTE_PRJ_NAME
+      data_type: string
+    - name: INSTALLATION_CENTRE
+      data_type: string
+    - name: INSTALLATION_FLAG
+      data_type: string
+    - name: SURVEY
+      data_type: string
+    - name: IS_DERIVED_FROM_QUOTE
+      data_type: string
+    - name: DERIVED_FROM_QUOTE_NO
+      data_type: string
+    - name: OFFLINE_ORDER_ID
+      data_type: string
+    - name: REFERRAL_STATUS
+      data_type: string
+    - name: REQUIRED_DATE
+      data_type: date
+    - name: SETTLEMENT_REQ_ATG
+      data_type: string
+    - name: TAX_INVOICE_FLAG
+      data_type: boolean
+    - name: CLICK_AND_COLLECT_STORE_ID
+      data_type: string
+    - name: PRICE_LIST_ID
+      data_type: string
+    - name: STATUS_LISTNAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: CC_SURVEY_EMAIL_STATUS
+      data_type: string
+    - name: CC_SURVEY_EMAIL_DISPATCH_DATE
+      data_type: timestamp
+    - name: GUEST_CHECKOUT_ORDER
+      data_type: boolean
+    - name: ORDER_SOURCE_ID
+      data_type: string
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: SDA_STORE_ID
+      data_type: string
+    - name: HUB_STORE_ID
+      data_type: string
+    - name: jurisdiction
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+    - name: auto_rts
+      data_type: boolean
+    - name: check_rts
+      data_type: boolean
+    - name: DATE_CONFIRMED_HOMEFITORDER
+      data_type: timestamp
+    - name: ORDER_ORIGIN_CHANNEL
+      data_type: string
+    - name: ORDER_CREATED_BY_USER
+      data_type: string
+    - name: ORDER_ORIGIN_SOURCE
+      data_type: string
+    - name: OUTSTANDING_BALANCE
+      data_type: bigint
+    - name: CAD_REFERENCE
+      data_type: string
+    - name: RETURN_ORDER
+      data_type: string
+    - name: RETURN_ORDER_ID
+      data_type: string
+    - name: USE_DLVRY_ADDR_AS_IC_ADDR
+      data_type: boolean
+    - name: IS_INSTORE_ORDER
+      data_type: boolean
+    - name: LAST_UPDATED_TIME
+      data_type: timestamp
+    - name: LAST_UPDATED_BY
+      data_type: string
+    - name: THREAD_ID
+      data_type: string
+    - name: CHECKOUT_SECURITY_ID
+      data_type: string
+    - name: SHOW_IN_HISTORY
+      data_type: string
+    - name: SALES_ORDER_CHANNEL
+      data_type: string
+    - name: DEVICE_TYPE
+      data_type: string
+    - name: UNDER_WARRANTY_FLAG
+      data_type: string
+    - name: REPAIR_CASE_ID
+      data_type: string
+    - name: SPARE_PART_NOTES
+      data_type: string
+    - name: DC_MANUAL_ORDER
+      data_type: boolean
+    - name: IS_CONSOLIDATED_INVOICE_REQUIRED
+      data_type: boolean
+    - name: PAYMENT_ON_ACCOUNT_ORDER
+      data_type: boolean
+    - name: IS_FREE_DELIVERY
+      data_type: boolean
+  - name: extn_kf_dcspp_order_7yr_backup
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: BQ_CLUB_CARD_ID
+      data_type: string
+    - name: ORDER_ORIGIN_SOURCE
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: BRAND
+      data_type: string
+    - name: JOB_REFERENCE
+      data_type: string
+    - name: CHANNEL
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: NEAREST_STORE_ID
+      data_type: string
+    - name: CLICK_AND_COLLECT_STORE_ID
+      data_type: string
+    - name: PRICE_LIST_ID
+      data_type: string
+    - name: GUEST_CHECKOUT_ORDER
+      data_type: boolean
+    - name: ENQUIRY_ID
+      data_type: string
+    - name: IS_DERIVED_FROM_QUOTE
+      data_type: boolean
+    - name: DERIVED_FROM_QUOTE_NO
+      data_type: string
+    - name: OFFLINE_ORDER_ID
+      data_type: string
+    - name: REFERRAL_STATUS
+      data_type: string
+    - name: ORDER_SOURCE_ID
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+    - name: ORDER_ORIGIN_CHANNEL
+      data_type: string
+    - name: OUTSTANDING_BALANCE
+      data_type: float
+    - name: RETURN_ORDER
+      data_type: string
+    - name: RETURN_ORDER_ID
+      data_type: string
+    - name: IS_INSTORE_ORDER
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: HUB_STORE_ID
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: timestamp
+    - name: SALES_ORDER_CHANNEL
+      data_type: string
+    - name: DEVICE_TYPE
+      data_type: string
+    - name: IS_FREE_DELIVERY
+      data_type: boolean
+    - name: MIXED_BASKET
+      data_type: boolean
+  - name: extn_kf_dcspp_ship_group_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: FULFILMENT_SOURCE_TYPE
+      data_type: string
+    - name: PICKING_STATUS
+      data_type: string
+    - name: VENDOR_ID
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: ACTUAL_DELIVERY_DATE
+      data_type: date
+    - name: REALLOCATION_STATUS
+      data_type: string
+    - name: BOOKING_DETAILS
+      data_type: string
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: ID
+      data_type: string
+    - name: RELATIONSHIPS
+      data_type: string
+    - name: ORDER_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: LAST_MODIFIED_DATE
+      data_type: timestamp
+    - name: STATE
+      data_type: string
+    - name: ORDER_CLASS_TYPE
+      data_type: string
+  - name: extn_kf_dcspp_ship_group_7yr_backup_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: ACTUAL_DELIVERY_DATE
+      data_type: date
+    - name: VENDOR_ID
+      data_type: string
+    - name: BOOKING_DETAILS
+      data_type: string
+    - name: FULFILMENT_SOURCE_TYPE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: COLLECTION_INFO
+      data_type: string
+    - name: PARTY_ADDRESS
+      data_type: string
+    - name: SHIPMENT_TYPE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: PALLETCOUNT
+      data_type: string
+    - name: INITIAL_PFS_DATE
+      data_type: date
+    - name: DELIVERY_GROUP_NAME
+      data_type: string
+    - name: PROMISEDCOLLECTIONDATETIME
+      data_type: date
+    - name: PICKING_STATUS
+      data_type: string
+    - name: PICKINGDATETIME
+      data_type: date
+    - name: OUT_OF_STOCK_GROUP
+      data_type: boolean
+    - name: LAST_PFS_SUCCESS_PRIORITY
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: date
+    - name: LAST_UPDATED_BY
+      data_type: string
+    - name: THREAD_ID
+      data_type: string
+    - name: REALLOCATION_STATUS
+      data_type: string
+    - name: BOOKING_MESSAGE
+      data_type: string
+    - name: MAX_LEAD_TIME
+      data_type: int
+    - name: CREATING_AGENT_ID
+      data_type: string
+    - name: PROCESSED_BY_PFS
+      data_type: boolean
+    - name: CREATING_AGENT_NAME
+      data_type: string
+    - name: LAST_PICKING_STATUS_UPDATED_DATE
+      data_type: date
+    - name: TAX_POINT_DATE
+      data_type: date
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+    - name: SALES_FISCALISATION_STATUS
+      data_type: string
+    - name: UPOS_OPERATION_ID
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: OVERRIDE_DELIVERY_CHARGE
+      data_type: string
+    - name: SALES_FISCALISATION_INITIATED_DATE
+      data_type: date
+  - name: extn_kf_dcspp_shipitem_rel_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NUMBER
+      data_type: int
+    - name: SCHEDULED_DELIVERY_DATE_TIME
+      data_type: date
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: TRACKING_ID
+      data_type: string
+    - name: STATUS_LISTNAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: ACTUAL_SHIP_DATE_TIME
+      data_type: timestamp
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: NOTES
+      data_type: string
+    - name: REASONS
+      data_type: string
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: ASN_NUMBER
+      data_type: string
+    - name: GOOD_RECEIPT_NUMBER
+      data_type: string
+    - name: SHIPMENT_DELIVERY_TYPE
+      data_type: string
+    - name: DELIVERY_QUANTITY
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: boolean
+    - name: PICKED_QUANTITY
+      data_type: int
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+  - name: extn_kf_dcspp_tax_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TAX_RATE
+      data_type: double
+    - name: TAX_CODE
+      data_type: string
+    - name: TAX_CALCULATION_TYPE
+      data_type: string
+  - name: extn_kf_dps_contact_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: HOUSE_NUMBER
+      data_type: decimal
+    - name: ANSWER1
+      data_type: decimal
+    - name: ANSWER2
+      data_type: decimal
+    - name: ANSWER3
+      data_type: string
+    - name: ALT_CONTACT_NAME
+      data_type: string
+    - name: ALT_CONTACT_PHONE
+      data_type: string
+    - name: MANUAL_ADDRESS_INPUT
+      data_type: decimal
+    - name: COMPANY_NUMBER
+      data_type: string
+    - name: LAST_UPDATE_DATE
+      data_type: timestamp
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: APARTMENT_NUMBER
+      data_type: string
+  - name: extn_kf_sku_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: boolean
+    - name: SELLABLE
+      data_type: boolean
+    - name: CONVERSION_FACTOR
+      data_type: double
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: double
+    - name: STORE_STOCK_LOW
+      data_type: int
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: double
+    - name: DENOMINATOR
+      data_type: double
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: boolean
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: int
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: int
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: int
+    - name: TOLERANCE_LEVEL
+      data_type: int
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: boolean
+    - name: DESIGN_PROJECT_TYPE
+      data_type: int
+    - name: IS_SPLIT_PAYMENT_ELIGIBLE
+      data_type: boolean
+  - name: kf_article_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: ARTICLE_PRICE
+      data_type: float
+    - name: ARTICLE_PRICE_REASON
+      data_type: string
+    - name: ARTICLE_PRICE_PER_UNIT_QTY
+      data_type: float
+  - name: kf_dcspp_cancelled_item_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NO
+      data_type: int
+    - name: ORDER_ID
+      data_type: string
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: SKU_ID
+      data_type: string
+    - name: DELIVERY_GROUP_CODE
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: TIME_STAMP_OF_CANCELLATION
+      data_type: timestamp
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: FULFILLMENT_DATE
+      data_type: timestamp
+    - name: LIST_PRICE
+      data_type: double
+    - name: FULFILLMENT_TYPE
+      data_type: string
+    - name: DELIVERY_GROUP
+      data_type: string
+    - name: COLLECTION_DATE
+      data_type: timestamp
+    - name: CATGORY_CODE
+      data_type: string
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_LIST_NAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: FULFILLMENT_SOURCE_TYPE
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: ITEM_CLASS_TYPE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: int
+    - name: REDUCED_VAT_RATE
+      data_type: int
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: DESIGN_PROJECT_TYPE
+      data_type: string
+    - name: USER_ID
+      data_type: string
+    - name: NOTES
+      data_type: string
+    - name: REASON_DESC
+      data_type: string
+    - name: CREATING_AGENT_NAME
+      data_type: string
+  - name: kf_dcspp_item_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: APPORTIONED_UNIT_PRICE
+      data_type: double
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: RAW_APPORTIONED_UNIT_PRICE
+      data_type: double
+  - name: kf_dcspp_order_cancelled_items_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: CANCELLED_ITEM
+      data_type: string
+  - name: kf_dcspp_order_price_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_ITEM_SUBTOTAL
+      data_type: double
+    - name: DISCOUNTABLE_ITEM_TOTAL
+      data_type: string
+    - name: SERVICE_CHARGE
+      data_type: double
+  - name: kf_dcspp_order_updates_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: ORDER_TYPE
+      data_type: string
+    - name: TRX_TYPE
+      data_type: string
+    - name: TOTAL_ADJUSTMENTS
+      data_type: int
+    - name: OUTSTANDING_AMOUNT
+      data_type: int
+    - name: ORDER_UPDATE_DATE
+      data_type: timestamp
+    - name: STATUS
+      data_type: string
+  - name: kf_dcspp_order_updates_mapping_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: ORDER_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_exch_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REQUEST_TYPE
+      data_type: string
+    - name: NOTES
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: IS_UPLIFT_REQUIRED
+      data_type: boolean
+    - name: IS_REFUND_REQUIRED
+      data_type: boolean
+    - name: LINENUMBER
+      data_type: int
+    - name: ACTION_CODE
+      data_type: string
+    - name: AGENT_STORE_ID
+      data_type: string
+    - name: FULFILLMENT_SITEID
+      data_type: string
+    - name: REQUIRED_UPLIFT_DATE_TIME
+      data_type: date
+    - name: SCHEDULED_UPLIFT_DATE_TIME
+      data_type: date
+    - name: ACTUAL_UPLIFT_DATE_TIME
+      data_type: date
+    - name: TRACKING_ID
+      data_type: string
+    - name: UPLIFT_DEL_TYPE
+      data_type: string
+    - name: QTY_UPLIFTED
+      data_type: int
+    - name: GOODS_RECEIPT_NUMBER
+      data_type: string
+    - name: ASN_NUMBER
+      data_type: string
+    - name: SERVICEREASONCODE
+      data_type: string
+    - name: SERVICEREASON
+      data_type: string
+    - name: RETURNCATEGORYCODE
+      data_type: string
+    - name: VENDOR_ID
+      data_type: string
+    - name: RETURNCATEGORYCODELISTNAME
+      data_type: string
+    - name: IS_RESELLABLE
+      data_type: boolean
+    - name: LIKEFORLIKEEXCHANGE
+      data_type: boolean
+    - name: ITEM_TYPE
+      data_type: boolean
+    - name: COMMENT_ID
+      data_type: string
+    - name: AGENT_ID
+      data_type: string
+    - name: NOTE_ADD_TIME
+      data_type: timestamp
+    - name: BOMPARENTLINENUMBER
+      data_type: int
+    - name: UNITPRICE
+      data_type: double
+    - name: PFSLINECODE
+      data_type: string
+    - name: PFSLINETYPE
+      data_type: string
+    - name: ORIGINALQUANTITYTORETURN
+      data_type: int
+    - name: REFUND_ONLY
+      data_type: boolean
+    - name: REDUCEDREASONCODE
+      data_type: string
+    - name: IS_CANCELLED
+      data_type: boolean
+  - name: kf_exch_method_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: REFUND_SOURCE
+      data_type: string
+    - name: RETURN_REQUEST_ID
+      data_type: string
+    - name: SETTLED_DATE
+      data_type: string
+    - name: STORE_ID
+      data_type: string
+  - name: kf_item_level_update_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: ITEM_CHANGE_TYPE
+      data_type: int
+    - name: REASON_CODE
+      data_type: string
+    - name: TRX_TYPE
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: int
+    - name: AGENT_ID
+      data_type: string
+    - name: LOCATION_ID
+      data_type: string
+    - name: CHANGE_DATE
+      data_type: timestamp
+    - name: NOTES
+      data_type: string
+    - name: ATG_ORDER_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: ORDER_TYPE
+      data_type: string
+    - name: AGENT_LOGIN
+      data_type: string
+  - name: kf_line_updates_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: LINE_CHANGE_TYPE
+      data_type: int
+    - name: LINE_NUMBER
+      data_type: int
+    - name: QUANTITY
+      data_type: int
+    - name: DECREASED_QUANTITY
+      data_type: int
+    - name: LIST_PRICE
+      data_type: double
+    - name: NESTED_ITEM_QTY
+      data_type: int
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: NESTED_ITEM_LINE_NUMBER
+      data_type: int
+    - name: NEW_OUTSTANDING_BALANCE
+      data_type: double
+  - name: kf_order_line_status_history_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDERLINESTATUSHISTORY_ID
+      data_type: string
+    - name: ID
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: STATUS_DATE
+      data_type: date
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: RELATIONSHIPS
+      data_type: string
+    - name: ORDER_ID
+      data_type: string
+    - name: LAST_MODIFIED_DATE
+      data_type: timestamp
+    - name: STATE
+      data_type: string
+    - name: ORDER_CLASS_TYPE
+      data_type: string
+  - name: kf_order_update_item_mapping_7yr_backup_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: ITEM_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: product_catalog
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CatalogName
+      data_type: string
+    - name: ProductEAN
+      data_type: string
+- name: bquk_atg
+  database: native_gcp
+  meta:
+    source_system: ATG
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: api_extn_kf_sku_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: string
+    - name: SELLABLE
+      data_type: string
+    - name: CONVERSION_FACTOR
+      data_type: float
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: string
+    - name: STORE_STOCK_LOW
+      data_type: string
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: float
+    - name: DENOMINATOR
+      data_type: float
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: string
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: string
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: string
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: string
+    - name: TOLERANCE_LEVEL
+      data_type: string
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: string
+    - name: DESIGN_PROJECT_TYPE
+      data_type: string
+  - name: bq_club_migration_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ATG_ID
+      data_type: string
+    - name: SAP_CRM_ID
+      data_type: string
+    - name: RIID
+      data_type: string
+    - name: EMAIL_ADDRESS
+      data_type: string
+    - name: MOBILE_TEL_NUMBER
+      data_type: string
+    - name: EMAIL_DELIVERABILITY_STATUS
+      data_type: int
+    - name: SALUTATION
+      data_type: string
+    - name: FIRST_NAME
+      data_type: string
+    - name: LAST_NAME
+      data_type: string
+    - name: DATE_OF_BIRTH
+      data_type: date
+    - name: GENDER
+      data_type: int
+    - name: HOUSE_NAME
+      data_type: string
+    - name: LINE_1
+      data_type: string
+    - name: LINE_2
+      data_type: string
+    - name: TOWN_CITY
+      data_type: string
+    - name: COUNTY
+      data_type: string
+    - name: POST_CODE
+      data_type: string
+    - name: COUNTRY
+      data_type: string
+    - name: CLUB_CARD_NUMBER
+      data_type: string
+    - name: CLUB_SIGNUP_DATE
+      data_type: timestamp
+    - name: CLUB_ECAMP
+      data_type: string
+    - name: CLUB_DEVICE
+      data_type: string
+    - name: CLUB_FLAG
+      data_type: boolean
+    - name: CLUB_SOURCE
+      data_type: string
+    - name: CLUB_ROI_VARIANT
+      data_type: string
+    - name: RESPONSYS_SOURCE
+      data_type: string
+    - name: RESPONSYS_CREATED_DATE
+      data_type: timestamp
+    - name: RESPONSYS_MODIFIED_DATE
+      data_type: timestamp
+    - name: PROCESSED_BY_ATGAPI_DATETIME
+      data_type: timestamp
+    - name: TMP_RESET_PWD
+      data_type: string
+    - name: TMP_RESET_PWD_EXPIRATION_DATE
+      data_type: timestamp
+  - name: crs_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: TAX_PRICE_INFO_ID
+      data_type: string
+  - name: crs_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_id
+      data_type: string
+    - name: external_id
+      data_type: string
+    - name: referral_source
+      data_type: string
+    - name: number_of_orders
+      data_type: bigint
+    - name: last_purchase_date
+      data_type: date
+    - name: receive_promo_email
+      data_type: boolean
+    - name: store_id
+      data_type: string
+  - name: csr_exch_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: ORDER_ID
+      data_type: string
+    - name: REPL_ORDER_ID
+      data_type: string
+    - name: BAL_PMT_ID
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: RMA
+      data_type: string
+    - name: CREATED_DATE
+      data_type: timestamp
+    - name: SUGG_TAX_REFUND
+      data_type: double
+    - name: ACTL_TAX_REFUND
+      data_type: double
+    - name: SUGG_SHIP_REFUND
+      data_type: double
+    - name: ACTL_SHIP_REFUND
+      data_type: double
+    - name: OTHER_REFUND
+      data_type: double
+    - name: SC_RECIPIENT
+      data_type: string
+    - name: PROC_IMMED
+      data_type: boolean
+    - name: PROCESSED
+      data_type: boolean
+    - name: ORIGIN_OF_RETURN
+      data_type: double
+    - name: AGENT_ID
+      data_type: string
+  - name: csr_exch_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY_TO_RETURN
+      data_type: double
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: EXCH_REF
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+  - name: csr_exch_method_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: AMOUNT
+      data_type: string
+  - name: csr_exch_methods_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EXCHANGE_ID
+      data_type: string
+    - name: EXCHANGE_METHOD_ID
+      data_type: string
+  - name: dcs_cat_chldprd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CATEGORY_ID
+      data_type: string
+    - name: CHILD_PRD_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: string
+  - name: dcs_discount_promo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: CALCULATOR
+      data_type: string
+    - name: ADJUSTER
+      data_type: double
+    - name: PMDL_RULE
+      data_type: string
+    - name: ONE_USE
+      data_type: int
+  - name: dcs_excl_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: EXCL_PROMOTION_ID
+      data_type: string
+  - name: dcs_incl_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: INCL_PROMOTION_ID
+      data_type: string
+  - name: dcs_prm_folder
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FOLDER_ID
+      data_type: string
+    - name: NAME
+      data_type: string
+    - name: PARENT_FOLDER
+      data_type: string
+  - name: dcs_prm_sites
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: SITE_ID
+      data_type: string
+  - name: dcs_promotion_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: CREATION_DATE
+      data_type: timestamp
+    - name: START_DATE
+      data_type: timestamp
+    - name: END_DATE
+      data_type: timestamp
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: PROMOTION_TYPE
+      data_type: int
+    - name: ENABLED
+      data_type: int
+    - name: BEGIN_USABLE
+      data_type: timestamp
+    - name: END_USABLE
+      data_type: timestamp
+    - name: PRIORITY
+      data_type: int
+    - name: GLOBAL
+      data_type: int
+    - name: ANON_PROFILE
+      data_type: int
+    - name: ALLOW_MULTIPLE
+      data_type: int
+    - name: USES
+      data_type: int
+    - name: REL_EXPIRATION
+      data_type: int
+    - name: TIME_UNTIL_EXPIRE
+      data_type: int
+    - name: TEMPLATE
+      data_type: string
+    - name: UI_ACCESS_LVL
+      data_type: int
+    - name: PARENT_FOLDER
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: PMDL_VERSION
+      data_type: int
+    - name: QUALIFIER
+      data_type: string
+    - name: EVAL_TARGET_ITEMS_FIRST
+      data_type: int
+    - name: STACKING_RULE
+      data_type: string
+    - name: FIL_QUAL_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_QUAL_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_QUAL_ON_SALE
+      data_type: int
+    - name: FIL_QUAL_ZERO_PRICES
+      data_type: int
+    - name: FIL_QUAL_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_ACTED_AS_QUAL
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_TARGET_ON_SALE
+      data_type: int
+    - name: FIL_TAR_ZERO_PRICES
+      data_type: int
+    - name: FIL_TAR_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_PRICE_LTOET_PRM_PRICE
+      data_type: int
+    - name: EVALUATION_LIMIT
+      data_type: int
+    - name: FIL_QUAL_ACTED_AS_QUAL
+      data_type: int
+  - name: dcs_promotion_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: CREATION_DATE
+      data_type: timestamp
+    - name: START_DATE
+      data_type: timestamp
+    - name: END_DATE
+      data_type: timestamp
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: PROMOTION_TYPE
+      data_type: int
+    - name: ENABLED
+      data_type: int
+    - name: BEGIN_USABLE
+      data_type: timestamp
+    - name: END_USABLE
+      data_type: timestamp
+    - name: PRIORITY
+      data_type: int
+    - name: GLOBAL
+      data_type: int
+    - name: ANON_PROFILE
+      data_type: int
+    - name: ALLOW_MULTIPLE
+      data_type: int
+    - name: USES
+      data_type: int
+    - name: REL_EXPIRATION
+      data_type: int
+    - name: TIME_UNTIL_EXPIRE
+      data_type: int
+    - name: TEMPLATE
+      data_type: string
+    - name: UI_ACCESS_LVL
+      data_type: int
+    - name: PARENT_FOLDER
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: PMDL_VERSION
+      data_type: int
+    - name: QUALIFIER
+      data_type: string
+    - name: EVAL_TARGET_ITEMS_FIRST
+      data_type: int
+    - name: STACKING_RULE
+      data_type: string
+    - name: FIL_QUAL_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_QUAL_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_QUAL_ON_SALE
+      data_type: int
+    - name: FIL_QUAL_ZERO_PRICES
+      data_type: int
+    - name: FIL_QUAL_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_ACTED_AS_QUAL
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_TARGET_ON_SALE
+      data_type: int
+    - name: FIL_TAR_ZERO_PRICES
+      data_type: int
+    - name: FIL_TAR_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_PRICE_LTOET_PRM_PRICE
+      data_type: int
+    - name: EVALUATION_LIMIT
+      data_type: int
+    - name: FIL_QUAL_ACTED_AS_QUAL
+      data_type: int
+  - name: dcs_stacking_rule
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STACKING_RULE_ID
+      data_type: string
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: ORDER_LIMITS
+      data_type: int
+    - name: LAST_MODIFIED
+      data_type: timestamp
+  - name: dcspp_amount_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: DISCOUNTED
+      data_type: boolean
+    - name: AMOUNT_IS_FINAL
+      data_type: boolean
+    - name: FINAL_RC
+      data_type: double
+  - name: dcspp_amtinfo_adj_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: ADJUSTMENTS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: dcspp_bill_addr_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: PREFIX
+      data_type: string
+    - name: FIRST_NAME
+      data_type: string
+    - name: MIDDLE_NAME
+      data_type: string
+    - name: LAST_NAME
+      data_type: string
+    - name: SUFFIX
+      data_type: string
+    - name: JOB_TITLE
+      data_type: string
+    - name: COMPANY_NAME
+      data_type: string
+    - name: ADDRESS_1
+      data_type: string
+    - name: ADDRESS_2
+      data_type: string
+    - name: ADDRESS_3
+      data_type: string
+    - name: CITY
+      data_type: string
+    - name: COUNTY
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: POSTAL_CODE
+      data_type: string
+    - name: COUNTRY
+      data_type: string
+    - name: PHONE_NUMBER
+      data_type: string
+    - name: FAX_NUMBER
+      data_type: string
+    - name: EMAIL
+      data_type: string
+  - name: dcspp_item_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: LIST_PRICE
+      data_type: double
+    - name: RAW_TOTAL_PRICE
+      data_type: double
+    - name: SALE_PRICE
+      data_type: double
+    - name: ON_SALE
+      data_type: boolean
+    - name: ORDER_DISCOUNT
+      data_type: double
+    - name: QTY_DISCOUNTED
+      data_type: double
+    - name: QTY_AS_QUALIFIER
+      data_type: double
+    - name: PRICE_LIST
+      data_type: string
+    - name: DISCOUNTABLE
+      data_type: boolean
+    - name: QTY_WITH_FRACTION_DISCOUNTED
+      data_type: double
+    - name: QTY_WITH_FRACTION_AS_QUALIFIER
+      data_type: double
+  - name: dcspp_order_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: order_id
+      data_type: string
+    - name: type
+      data_type: string
+    - name: version
+      data_type: bigint
+    - name: order_class_type
+      data_type: string
+    - name: profile_id
+      data_type: string
+    - name: organization_id
+      data_type: string
+    - name: description
+      data_type: string
+    - name: state
+      data_type: string
+    - name: state_detail
+      data_type: string
+    - name: creation_date
+      data_type: timestamp
+    - name: created_by_order
+      data_type: string
+    - name: origin_of_order
+      data_type: string
+    - name: explicitly_saved
+      data_type: string
+    - name: submitted_date
+      data_type: timestamp
+    - name: last_modified_date
+      data_type: timestamp
+    - name: completed_date
+      data_type: timestamp
+    - name: price_info
+      data_type: string
+    - name: tax_price_info
+      data_type: string
+    - name: agent_id
+      data_type: string
+    - name: sales_channel
+      data_type: string
+    - name: creation_site_id
+      data_type: string
+    - name: site_id
+      data_type: string
+    - name: gwp
+      data_type: boolean
+    - name: quote_info
+      data_type: string
+    - name: active_quote_order_id
+      data_type: string
+    - name: configurator_id
+      data_type: string
+  - name: dcspp_order_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: COMMERCE_ITEMS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: dcspp_order_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SUBTOTAL
+      data_type: double
+    - name: TAX
+      data_type: double
+    - name: SHIPPING
+      data_type: double
+    - name: MANUAL_ADJ_TOTAL
+      data_type: double
+  - name: dcspp_order_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: ORDER_CLASS_TYPE
+      data_type: string
+    - name: RELATIONSHIPS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: LAST_MODIFIED_DATE
+      data_type: timestamp
+  - name: dcspp_pay_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: PAYMENT_METHOD
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: SUBMITTED_DATE
+      data_type: timestamp
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_price_adjust_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ADJUSTMENT_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: ADJ_DESCRIPTION
+      data_type: string
+    - name: PRICING_MODEL
+      data_type: string
+    - name: MANUAL_ADJUSTMENT
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: float
+    - name: QTY_ADJUSTED
+      data_type: int
+    - name: COUPON_ID
+      data_type: string
+    - name: PRICING_MODEL_INDEX
+      data_type: int
+    - name: PRICING_MODEL_GROUP_INDEX
+      data_type: int
+    - name: QTY_WITH_FRACTION_ADJUSTED
+      data_type: int
+  - name: dcspp_price_adjust_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ADJUSTMENT_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: ADJ_DESCRIPTION
+      data_type: string
+    - name: PRICING_MODEL
+      data_type: string
+    - name: MANUAL_ADJUSTMENT
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: float
+    - name: QTY_ADJUSTED
+      data_type: int
+    - name: COUPON_ID
+      data_type: string
+    - name: PRICING_MODEL_INDEX
+      data_type: int
+    - name: PRICING_MODEL_GROUP_INDEX
+      data_type: int
+    - name: QTY_WITH_FRACTION_ADJUSTED
+      data_type: int
+  - name: dcspp_ship_addr_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: PREFIX
+      data_type: string
+    - name: FIRST_NAME
+      data_type: string
+    - name: MIDDLE_NAME
+      data_type: string
+    - name: LAST_NAME
+      data_type: string
+    - name: ADDRESS_2
+      data_type: string
+    - name: ADDRESS_3
+      data_type: string
+    - name: CITY
+      data_type: string
+    - name: COUNTY
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: POSTAL_CODE
+      data_type: string
+    - name: COUNTRY
+      data_type: string
+    - name: PHONE_NUMBER
+      data_type: string
+    - name: EMAIL
+      data_type: string
+  - name: dcspp_ship_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+  - name: dcspp_ship_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SHIPPING
+      data_type: double
+    - name: SHIPPING_TAX
+      data_type: double
+  - name: dcspp_shipitem_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: RETURNED_QTY
+      data_type: int
+    - name: AMOUNT
+      data_type: double
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: QUANTITY_WITH_FRACTION
+      data_type: double
+    - name: RETURNED_QTY_WITH_FRACTION
+      data_type: double
+  - name: dcspp_tax_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: CITY_TAX
+      data_type: double
+    - name: COUNTY_TAX
+      data_type: double
+    - name: STATE_TAX
+      data_type: double
+    - name: COUNTRY_TAX
+      data_type: double
+    - name: VALUE_ADDED_TAX
+      data_type: double
+    - name: MISC_TAX
+      data_type: double
+    - name: IS_TAX_INCLUDED
+      data_type: boolean
+  - name: dps_contact_info_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: prefix
+      data_type: string
+    - name: first_name
+      data_type: string
+    - name: middle_name
+      data_type: string
+    - name: last_name
+      data_type: string
+    - name: suffix
+      data_type: string
+    - name: job_title
+      data_type: string
+    - name: company_name
+      data_type: string
+    - name: address1
+      data_type: string
+    - name: address2
+      data_type: string
+    - name: address3
+      data_type: string
+    - name: city
+      data_type: string
+    - name: state
+      data_type: string
+    - name: postal_code
+      data_type: string
+    - name: county
+      data_type: string
+    - name: country
+      data_type: string
+    - name: phone_number
+      data_type: string
+    - name: fax_number
+      data_type: string
+  - name: dps_user_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: login
+      data_type: string
+    - name: auto_login
+      data_type: boolean
+    - name: password
+      data_type: string
+    - name: member
+      data_type: boolean
+    - name: first_name
+      data_type: string
+    - name: middle_name
+      data_type: string
+    - name: last_name
+      data_type: string
+    - name: user_type
+      data_type: string
+    - name: locale
+      data_type: string
+    - name: lastactivity_date
+      data_type: timestamp
+    - name: lastpwdupdate
+      data_type: timestamp
+    - name: generatedpwd
+      data_type: boolean
+    - name: registration_date
+      data_type: timestamp
+    - name: email
+      data_type: string
+    - name: email_status
+      data_type: string
+    - name: receive_email
+      data_type: boolean
+    - name: last_emailed
+      data_type: timestamp
+    - name: gender
+      data_type: string
+    - name: date_of_birth
+      data_type: date
+    - name: description
+      data_type: string
+    - name: realm_id
+      data_type: string
+    - name: password_salt
+      data_type: string
+    - name: password_kdf
+      data_type: string
+    - name: accs_tkn_sgn_key
+      data_type: string
+    - name: SECURITYSTATUS
+      data_type: int
+  - name: dps_user_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: home_addr_id
+      data_type: string
+    - name: billing_addr_id
+      data_type: string
+    - name: shipping_addr_id
+      data_type: string
+  - name: extn_kf_csr_exch_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: SOURCEID
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+  - name: extn_kf_csr_exch_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PROFILE_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: SOURCEID
+      data_type: string
+    - name: SOURCE_CODE
+      data_type: string
+    - name: SOURCE_TYPE
+      data_type: string
+    - name: FLAGGED
+      data_type: boolean
+    - name: SOURCE_LIST_NAME
+      data_type: string
+    - name: SOURCE_NAME
+      data_type: string
+    - name: REQUIRREDDATE
+      data_type: date
+    - name: MASTER_ORDER
+      data_type: string
+    - name: AUTO_RTS
+      data_type: boolean
+    - name: JOBREFERENCE
+      data_type: string
+    - name: MANUAL_SHIPPING_REFUND
+      data_type: double
+    - name: STORE_RETURN
+      data_type: boolean
+    - name: UNECONOMICAL_UPLIFT
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: ACTL_SERVICE_FEE_REFUND
+      data_type: double
+    - name: PAYMENT_ON_ACCOUNT_ORDER
+      data_type: boolean
+  - name: extn_kf_dcspp_bill_addr_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: HOUSE_NUMBER
+      data_type: string
+    - name: ANSWER1
+      data_type: int
+    - name: ANSWER2
+      data_type: int
+    - name: ANSWER3
+      data_type: int
+    - name: INSTRUCTIONS
+      data_type: string
+    - name: ALT_CONTACT_NAME
+      data_type: string
+    - name: ALT_CONTACT_PHONE
+      data_type: string
+    - name: MANUAL_ADDRESS_INPUT
+      data_type: int
+    - name: CREDITCARDID
+      data_type: string
+    - name: COMPANY_NUMBER
+      data_type: string
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: APARTMENT_NUMBER
+      data_type: string
+  - name: extn_kf_dcspp_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: INITIAL_PRICE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: ACTION_CODE
+      data_type: string
+    - name: ACTION
+      data_type: string
+    - name: ORIGINAL_ITEM_LINE_NO
+      data_type: int
+    - name: ORIGINAL_ITEM_FFSITE_ID
+      data_type: double
+    - name: REQ_QTY_AVAILABLE_DATE_TIME
+      data_type: date
+    - name: LEAD_TIME
+      data_type: int
+    - name: EXCHANGE_PROCESS_NAME
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CREATED_DURING_PARTIAL_SPLIT
+      data_type: int
+    - name: PDDTOTAL
+      data_type: double
+    - name: PDDTYPE
+      data_type: string
+    - name: PDDAPPLIED
+      data_type: boolean
+    - name: COST_PRICE
+      data_type: double
+    - name: IS_DISCOUNTABLE
+      data_type: boolean
+    - name: RETURN_AGREEMENT
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: ITEM_CATEGORY_CODE
+      data_type: string
+    - name: DEFAULT_CATEGORY_CODE
+      data_type: string
+    - name: REDUCED_VAT_RATE
+      data_type: double
+    - name: REDUCED_VAT_CODE
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: ORIGINAL_LIST_PRICE
+      data_type: double
+    - name: TAX_POINT_DATE
+      data_type: date
+  - name: extn_kf_dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: BQ_CLUB_CARD_ID
+      data_type: string
+    - name: ORDER_ORIGIN_SOURCE
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: BRAND
+      data_type: string
+    - name: JOB_REFERENCE
+      data_type: string
+    - name: CHANNEL
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: NEAREST_STORE_ID
+      data_type: string
+    - name: CLICK_AND_COLLECT_STORE_ID
+      data_type: string
+    - name: PRICE_LIST_ID
+      data_type: string
+    - name: GUEST_CHECKOUT_ORDER
+      data_type: boolean
+    - name: ENQUIRY_ID
+      data_type: string
+    - name: IS_DERIVED_FROM_QUOTE
+      data_type: boolean
+    - name: DERIVED_FROM_QUOTE_NO
+      data_type: string
+    - name: OFFLINE_ORDER_ID
+      data_type: string
+    - name: REFERRAL_STATUS
+      data_type: string
+    - name: ORDER_SOURCE_ID
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+    - name: ORDER_ORIGIN_CHANNEL
+      data_type: string
+    - name: OUTSTANDING_BALANCE
+      data_type: float
+    - name: RETURN_ORDER
+      data_type: string
+    - name: RETURN_ORDER_ID
+      data_type: string
+    - name: IS_INSTORE_ORDER
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: HUB_STORE_ID
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: timestamp
+    - name: SALES_ORDER_CHANNEL
+      data_type: string
+    - name: DEVICE_TYPE
+      data_type: string
+    - name: IS_FREE_DELIVERY
+      data_type: boolean
+    - name: MIXED_BASKET
+      data_type: boolean
+  - name: extn_kf_dcspp_ship_addr_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: ALT_CONTACT_PHONE
+      data_type: string
+  - name: extn_kf_dcspp_ship_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: ACTUAL_DELIVERY_DATE
+      data_type: date
+    - name: VENDOR_ID
+      data_type: string
+    - name: BOOKING_DETAILS
+      data_type: string
+    - name: FULFILMENT_SOURCE_TYPE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: COLLECTION_INFO
+      data_type: string
+    - name: PARTY_ADDRESS
+      data_type: string
+    - name: SHIPMENT_TYPE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: PALLETCOUNT
+      data_type: string
+    - name: INITIAL_PFS_DATE
+      data_type: date
+    - name: DELIVERY_GROUP_NAME
+      data_type: string
+    - name: PROMISEDCOLLECTIONDATETIME
+      data_type: date
+    - name: PICKING_STATUS
+      data_type: string
+    - name: PICKINGDATETIME
+      data_type: date
+    - name: OUT_OF_STOCK_GROUP
+      data_type: boolean
+    - name: LAST_PFS_SUCCESS_PRIORITY
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: date
+    - name: LAST_UPDATED_BY
+      data_type: string
+    - name: THREAD_ID
+      data_type: string
+    - name: REALLOCATION_STATUS
+      data_type: string
+    - name: BOOKING_MESSAGE
+      data_type: string
+    - name: MAX_LEAD_TIME
+      data_type: int
+    - name: CREATING_AGENT_ID
+      data_type: string
+    - name: PROCESSED_BY_PFS
+      data_type: boolean
+    - name: CREATING_AGENT_NAME
+      data_type: string
+    - name: LAST_PICKING_STATUS_UPDATED_DATE
+      data_type: date
+    - name: TAX_POINT_DATE
+      data_type: date
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+    - name: SALES_FISCALISATION_STATUS
+      data_type: string
+    - name: UPOS_OPERATION_ID
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: OVERRIDE_DELIVERY_CHARGE
+      data_type: string
+    - name: SALES_FISCALISATION_INITIATED_DATE
+      data_type: date
+  - name: extn_kf_dcspp_shipitem_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NUMBER
+      data_type: int
+    - name: SCHEDULED_DELIVERY_DATE_TIME
+      data_type: date
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: TRACKING_ID
+      data_type: string
+    - name: STATUS_LISTNAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: ACTUAL_SHIP_DATE_TIME
+      data_type: timestamp
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: NOTES
+      data_type: string
+    - name: REASONS
+      data_type: string
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: ASN_NUMBER
+      data_type: string
+    - name: GOOD_RECEIPT_NUMBER
+      data_type: string
+    - name: SHIPMENT_DELIVERY_TYPE
+      data_type: string
+    - name: DELIVERY_QUANTITY
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: boolean
+    - name: PICKED_QUANTITY
+      data_type: int
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+  - name: extn_kf_dcspp_tax_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TAX_RATE
+      data_type: double
+    - name: TAX_CODE
+      data_type: string
+    - name: TAX_CALCULATION_TYPE
+      data_type: string
+  - name: extn_kf_dps_contact_info_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: HOUSE_NUMBER
+      data_type: decimal
+    - name: ANSWER1
+      data_type: decimal
+    - name: ANSWER2
+      data_type: decimal
+    - name: ANSWER3
+      data_type: string
+    - name: ALT_CONTACT_NAME
+      data_type: string
+    - name: ALT_CONTACT_PHONE
+      data_type: string
+    - name: MANUAL_ADDRESS_INPUT
+      data_type: decimal
+    - name: COMPANY_NUMBER
+      data_type: string
+    - name: LAST_UPDATE_DATE
+      data_type: timestamp
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: APARTMENT_NUMBER
+      data_type: string
+  - name: extn_kf_dps_user_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: PREFIX
+      data_type: string
+    - name: CLASSIFICATION
+      data_type: string
+    - name: TAX_REGISTRATION_CODE
+      data_type: string
+    - name: COMPANY_NAME
+      data_type: string
+    - name: EMPLOYEE_COUNT
+      data_type: string
+    - name: online_status
+      data_type: int
+    - name: tmpresetpasswd
+      data_type: string
+    - name: IS_COMPANY_OWNER
+      data_type: boolean
+    - name: MOBILE
+      data_type: string
+    - name: CONTACT_BY
+      data_type: string
+    - name: key
+      data_type: string
+    - name: trade_other_description
+      data_type: string
+    - name: consent
+      data_type: string
+    - name: LANG
+      data_type: string
+    - name: EVENING_PHONE_NUM
+      data_type: string
+    - name: SHOW_INC_VAT_PRICE
+      data_type: boolean
+    - name: GROUP_TYPE
+      data_type: int
+    - name: CUSTOMER_TYPE
+      data_type: int
+    - name: JOB_REFERENCE_REQUIRED
+      data_type: boolean
+    - name: FAX
+      data_type: string
+    - name: EXPIRATION_PASSWORD_DATE
+      data_type: timestamp
+    - name: VIP_INDICATOR
+      data_type: boolean
+    - name: SENSITIVE_INDICATOR
+      data_type: boolean
+    - name: channel
+      data_type: string
+    - name: NEW_FOR_SAP
+      data_type: boolean
+    - name: is_password_hashed_SHA
+      data_type: boolean
+    - name: BQ_MEM_NUM
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: GUEST_CHECKOUT_USER
+      data_type: boolean
+    - name: REGISTERED_IN_GUEST_CHECKOUT
+      data_type: boolean
+    - name: vipnote_id
+      data_type: string
+    - name: IS_UNCONTACTABLE
+      data_type: boolean
+    - name: ONLINE_ACTIVATION
+      data_type: smallint
+    - name: SALES_ORGANIZATION
+      data_type: string
+    - name: LAST_ORDER_TOTAL
+      data_type: string
+    - name: LAST_PURCHASED_ITEM
+      data_type: string
+    - name: IS_SYNC_WITH_CRM
+      data_type: boolean
+    - name: SAP_STATUS_TYPE
+      data_type: int
+    - name: IS_INSTORE_CUSTOMER
+      data_type: boolean
+    - name: INVALID_LOGIN_ATTEMPT
+      data_type: smallint
+    - name: LAST_FAILED_LOGIN
+      data_type: timestamp
+    - name: LAST_EMAIL_UPDATE_DATE
+      data_type: timestamp
+    - name: company_number
+      data_type: string
+    - name: customer_security_id
+      data_type: string
+    - name: LAST_ACCOUNT_UPDATE
+      data_type: timestamp
+    - name: PAYMENT_ON_ACCOUNT_STATUS
+      data_type: int
+    - name: MEMBERSHIP_ACTIVATION_DATE
+      data_type: timestamp
+    - name: LAST_FAILED_ACTIVATION
+      data_type: timestamp
+    - name: INVALID_ACTIVATION_ATTEMPT
+      data_type: smallint
+    - name: TERMS_AND_CONDITIONS_ACCEPTED
+      data_type: boolean
+    - name: session_id
+      data_type: string
+    - name: ping_id
+      data_type: string
+    - name: LAST_FAILED_GIFTCARD_VALIDATION_Attempt
+      data_type: timestamp
+    - name: GIFTCARD_VALIDATION_COOLDOWN
+      data_type: int
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: LAST_ACTIVITY_CHANNEL
+      data_type: string
+    - name: INCOMPLETE_ORDER
+      data_type: string
+  - name: extn_kf_sku_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: boolean
+    - name: SELLABLE
+      data_type: boolean
+    - name: CONVERSION_FACTOR
+      data_type: double
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: double
+    - name: STORE_STOCK_LOW
+      data_type: int
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: double
+    - name: DENOMINATOR
+      data_type: double
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: boolean
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: int
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: int
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: int
+    - name: TOLERANCE_LEVEL
+      data_type: int
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: boolean
+    - name: DESIGN_PROJECT_TYPE
+      data_type: int
+    - name: IS_SPLIT_PAYMENT_ELIGIBLE
+      data_type: boolean
+  - name: extn_kf_sku_ship_classes_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SCC_ID
+      data_type: string
+  - name: hist_dcspp_credit_card_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: CREDIT_CARD_NUMBER
+      data_type: string
+    - name: CREDIT_CARD_TYPE
+      data_type: string
+    - name: EXPIRATION_MONTH
+      data_type: string
+    - name: EXP_DAY_OF_MONTH
+      data_type: string
+    - name: EXPIRATION_YEAR
+      data_type: string
+  - name: hist_dcspp_pay_group_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: PAYGRP_CLASS_TYPE
+      data_type: string
+    - name: PAYMENT_METHOD
+      data_type: string
+    - name: AMOUNT
+      data_type: string
+    - name: AMOUNT_AUTHORIZED
+      data_type: string
+    - name: AMOUNT_DEBITED
+      data_type: string
+    - name: AMOUNT_CREDITED
+      data_type: string
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: SUBMITTED_DATE
+      data_type: timestamp
+    - name: ORDER_REF
+      data_type: string
+  - name: hist_dcspp_pay_group_fraud_check_status_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: CVV_CHECK
+      data_type: string
+    - name: POSTCODE_CHECK
+      data_type: string
+  - name: hist_extn_kf_dcspp_credit_card_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: MK_CARD_SCHEME_ID
+      data_type: string
+    - name: TOKEN_ID
+      data_type: string
+    - name: THIRD_PARTY_AUTH_DATA
+      data_type: string
+    - name: RED_DATA
+      data_type: string
+    - name: SCHEME_NAME
+      data_type: string
+    - name: ALLOW_PAYER_AUTH
+      data_type: int
+    - name: CPC_OPTION
+      data_type: int
+    - name: PANSTAR
+      data_type: string
+    - name: EXPIRY_DATE
+      data_type: string
+    - name: START_DATE
+      data_type: string
+    - name: ISSUE_NO
+      data_type: string
+    - name: CARD_HOLDER_NAME
+      data_type: string
+    - name: OLA_DATA
+      data_type: string
+    - name: OLV_DATA
+      data_type: string
+    - name: REFERENCE_NUMBER
+      data_type: string
+    - name: COST_CENTRE
+      data_type: string
+    - name: PURCHASE_ORDER_NUMBER
+      data_type: string
+    - name: REASON_CODE_NON_DTMF_PAYMENT
+      data_type: string
+    - name: PBX_TRX_DATA
+      data_type: string
+  - name: hist_extn_kf_dcspp_gift_card_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: HASHED_CARD_NUMBER
+      data_type: string
+    - name: CARD_NUMBER
+      data_type: string
+    - name: PRE_AUTHORISATION_ID
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: STAN
+      data_type: string
+    - name: RESPONSE_CODE
+      data_type: string
+    - name: RESPONSE_MESSAGE
+      data_type: string
+    - name: GIFT_CARD_PIN
+      data_type: string
+    - name: ROUTE
+      data_type: string
+    - name: CHECKOUT_ID
+      data_type: string
+  - name: hist_extn_kf_dcspp_pay_group_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: STORE_ID
+      data_type: string
+    - name: THREAD_ID
+      data_type: string
+    - name: UNIFIED_TRANSACTION_ID
+      data_type: string
+    - name: TOKEN_ID
+      data_type: string
+    - name: PAYMENT_ID
+      data_type: string
+    - name: RED_DATA
+      data_type: string
+    - name: INSTITUTION_ID
+      data_type: string
+    - name: PAYMENT_SOURCE
+      data_type: string
+    - name: PENDING_CREDITAMT
+      data_type: string
+    - name: PENDING_ADJUSTMENT_AMOUNT
+      data_type: string
+    - name: SETTLED_DATE
+      data_type: timestamp
+    - name: LAST_UPDATED_TIME
+      data_type: timestamp
+    - name: LAST_UPDATED_BY
+      data_type: string
+    - name: MARKETPLACE_AMOUNT
+      data_type: string
+    - name: PAY_BY_LINK_TOKEN
+      data_type: string
+    - name: PAY_ON_DELIVERY_TOKEN
+      data_type: string
+    - name: IS_PAY_ON_DELIVERY_CONFIRMED
+      data_type: int
+    - name: PAYMENT_CONFIRMATION_DELAYED
+      data_type: int
+    - name: BNPL_ORDER_ID
+      data_type: string
+    - name: CREDIT_CARD_BIN
+      data_type: string
+    - name: AUTHORIZATION_TIME
+      data_type: timestamp
+  - name: hist_extn_kf_order_rm_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: REFUND_METHOD
+      data_type: string
+    - name: STATUS
+      data_type: int
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: hist_kf_credit_pay_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_INFO
+      data_type: string
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: string
+    - name: STATUS
+      data_type: int
+    - name: REFUND_DATE
+      data_type: timestamp
+    - name: REFUND_TO_ORDER_ID
+      data_type: string
+    - name: AMOUNT_REFUNDED_TO_DATE
+      data_type: string
+    - name: REFUND_AMOUNT_FOR_1P_MIXED_ORDER
+      data_type: string
+  - name: hist_kf_credit_pay_infos_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: CREDIT_PAY_GROUP_INFO
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: bigint
+  - name: hist_kf_red_data_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RED_ID
+      data_type: string
+    - name: FRAUD_STATUS_CODE
+      data_type: string
+    - name: FRAUD_RESPONSE_CODE
+      data_type: string
+    - name: REQUIRED_ID
+      data_type: string
+  - name: kf_article_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: ARTICLE_PRICE
+      data_type: float
+    - name: ARTICLE_PRICE_REASON
+      data_type: string
+    - name: ARTICLE_PRICE_PER_UNIT_QTY
+      data_type: float
+  - name: kf_booking_details_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PROMMISED_DELIVERY_DATE
+      data_type: timestamp
+    - name: PROMMISED_SHIPPING_DATE
+      data_type: timestamp
+    - name: DELIVERY_PROVIDER
+      data_type: string
+    - name: ROUTE_STOP_TYPE
+      data_type: string
+    - name: ROUTE_TYPE
+      data_type: string
+    - name: ROUTE_TYPE_LIST_NAME
+      data_type: string
+    - name: CARRIER_PARTY_ID
+      data_type: string
+  - name: kf_crs_store_location_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE_ID
+      data_type: string
+    - name: REGION_ID
+      data_type: string
+    - name: EXTERNAL_STORE_ID
+      data_type: string
+    - name: TRADEPOINT
+      data_type: int
+    - name: IS_TRAINING_READY_STORE
+      data_type: int
+    - name: HOMEPAGE
+      data_type: string
+    - name: SUN_OPEN
+      data_type: string
+    - name: SUN_CLOSE
+      data_type: string
+    - name: MON_OPEN
+      data_type: string
+    - name: MON_CLOSE
+      data_type: string
+    - name: TUE_OPEN
+      data_type: string
+    - name: TUE_CLOSE
+      data_type: string
+    - name: WED_OPEN
+      data_type: string
+    - name: WED_CLOSE
+      data_type: string
+    - name: THU_OPEN
+      data_type: string
+    - name: THU_CLOSE
+      data_type: string
+    - name: FRI_OPEN
+      data_type: string
+    - name: FRI_CLOSE
+      data_type: string
+    - name: SAT_OPEN
+      data_type: string
+    - name: SAT_CLOSE
+      data_type: string
+    - name: STORE_TYPE_ENUM
+      data_type: int
+    - name: STORE_PROFILE
+      data_type: int
+    - name: BRAND
+      data_type: int
+    - name: STORE_MIGRATION_DATE
+      data_type: date
+    - name: STORE_REF_CODE
+      data_type: string
+    - name: LOCALE
+      data_type: int
+    - name: JURISDICTION
+      data_type: int
+    - name: PAYMENT_TYPE
+      data_type: int
+    - name: STORE_PRICELIST
+      data_type: string
+    - name: INSTALLATION_DUMMY_ADDRESS
+      data_type: string
+    - name: SALES_ORGANIZATION
+      data_type: string
+    - name: DEFAULT_INSTALLATION_CENTRE
+      data_type: string
+    - name: INSTALLATION_CENTRE_ADMIN
+      data_type: string
+    - name: COLLECTION_MESSAGE
+      data_type: string
+    - name: OLD_EXTERNAL_STORE_ID
+      data_type: string
+    - name: ECC6_MIGRATION_DATE
+      data_type: date
+    - name: STORE_CODE
+      data_type: string
+    - name: LAST_UPDATE_DATE
+      data_type: timestamp
+    - name: RELATED_HUB
+      data_type: string
+    - name: MONDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: TUESDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: WEDNESDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: THURSDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: FRIDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: SATURDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: SUNDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: RELATED_STORE_LIST
+      data_type: string
+  - name: kf_dcspp_canceled_price_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: UNIT_PRICE
+      data_type: string
+    - name: AMOUNT
+      data_type: string
+    - name: CURRENCY_ID
+      data_type: string
+    - name: UNIT_PRICE_PER_QUANTITY
+      data_type: int
+    - name: UNIT_CODE
+      data_type: string
+    - name: EXTENDED_AMOUNT
+      data_type: string
+    - name: EXTENED_AMOUNT_CURRENCY_CODE
+      data_type: string
+    - name: TOTAL_AMOUNT_CURRENCY_CODE
+      data_type: string
+    - name: ORDER_DISCOUNT_SHARE
+      data_type: string
+    - name: TAX
+      data_type: string
+    - name: TAX_RATE
+      data_type: float
+  - name: kf_dcspp_canceleditem_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PRICE_INFO
+      data_type: string
+  - name: kf_dcspp_cancelled_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NO
+      data_type: int
+    - name: ORDER_ID
+      data_type: string
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: SKU_ID
+      data_type: string
+    - name: DELIVERY_GROUP_CODE
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: TIME_STAMP_OF_CANCELLATION
+      data_type: timestamp
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: FULFILLMENT_DATE
+      data_type: timestamp
+    - name: LIST_PRICE
+      data_type: double
+    - name: FULFILLMENT_TYPE
+      data_type: string
+    - name: DELIVERY_GROUP
+      data_type: string
+    - name: COLLECTION_DATE
+      data_type: timestamp
+    - name: CATGORY_CODE
+      data_type: string
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_LIST_NAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: FULFILLMENT_SOURCE_TYPE
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: ITEM_CLASS_TYPE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: int
+    - name: REDUCED_VAT_RATE
+      data_type: int
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: DESIGN_PROJECT_TYPE
+      data_type: string
+    - name: USER_ID
+      data_type: string
+    - name: NOTES
+      data_type: string
+    - name: REASON_DESC
+      data_type: string
+    - name: CREATING_AGENT_NAME
+      data_type: string
+  - name: kf_dcspp_item_discount_share_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: PROMOID
+      data_type: string
+    - name: ORDER_PROMODISCOUNT_SHARE
+      data_type: string
+  - name: kf_dcspp_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: APPORTIONED_UNIT_PRICE
+      data_type: double
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: RAW_APPORTIONED_UNIT_PRICE
+      data_type: double
+  - name: kf_dcspp_order_cancelled_items_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: CANCELLED_ITEM
+      data_type: string
+  - name: kf_dcspp_order_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_ITEM_SUBTOTAL
+      data_type: double
+    - name: DISCOUNTABLE_ITEM_TOTAL
+      data_type: string
+    - name: SERVICE_CHARGE
+      data_type: double
+  - name: kf_dcspp_order_updates_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: ORDER_TYPE
+      data_type: string
+    - name: TRX_TYPE
+      data_type: string
+    - name: TOTAL_ADJUSTMENTS
+      data_type: int
+    - name: OUTSTANDING_AMOUNT
+      data_type: int
+    - name: ORDER_UPDATE_DATE
+      data_type: timestamp
+    - name: STATUS
+      data_type: string
+  - name: kf_dcspp_order_updates_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: ORDER_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_digital_marketing_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: consent
+      data_type: string
+    - name: marketing_consent
+      data_type: boolean
+    - name: third_party_consent
+      data_type: boolean
+    - name: bq_marketing_consent
+      data_type: boolean
+    - name: encrypted_token
+      data_type: string
+    - name: marketing_email
+      data_type: string
+    - name: last_marketing_pref_update
+      data_type: timestamp
+    - name: IS_CLUB_CARD_USER
+      data_type: boolean
+  - name: kf_discount_card_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: discount_card_id
+      data_type: string
+    - name: card_holder_name
+      data_type: string
+    - name: card_type
+      data_type: string
+    - name: card_number
+      data_type: string
+    - name: expired_date
+      data_type: timestamp
+    - name: club_card_submarket
+      data_type: string
+    - name: club_card_signup_date
+      data_type: timestamp
+    - name: club_card_source
+      data_type: string
+    - name: club_customer_expertise
+      data_type: string
+  - name: kf_dps_discount_card_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: discount_card_id
+      data_type: string
+    - name: card_holder_name
+      data_type: string
+    - name: card_type
+      data_type: string
+    - name: card_number
+      data_type: string
+    - name: expired_date
+      data_type: timestamp
+    - name: valid_from
+      data_type: timestamp
+    - name: valid_to
+      data_type: timestamp
+    - name: club_card_submarket
+      data_type: string
+    - name: club_card_signup_date
+      data_type: timestamp
+    - name: club_card_source
+      data_type: timestamp
+    - name: club_customer_expertise
+      data_type: string
+  - name: kf_exch_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: LINENUMBER
+      data_type: int
+  - name: kf_exch_method
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REFUND_SOURCE
+      data_type: string
+    - name: RETURN_REQUEST_ID
+      data_type: string
+    - name: SETTLED_DATE
+      data_type: timestamp
+    - name: STATUS
+      data_type: int
+    - name: STORE_ID
+      data_type: string
+  - name: kf_item_level_update_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: ITEM_CHANGE_TYPE
+      data_type: int
+    - name: REASON_CODE
+      data_type: string
+    - name: TRX_TYPE
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: int
+    - name: AGENT_ID
+      data_type: string
+    - name: LOCATION_ID
+      data_type: string
+    - name: CHANGE_DATE
+      data_type: timestamp
+    - name: NOTES
+      data_type: string
+    - name: ATG_ORDER_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: ORDER_TYPE
+      data_type: string
+    - name: AGENT_LOGIN
+      data_type: string
+  - name: kf_jurisdiction_details
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: JURISDICTION_DETAILS_ID
+      data_type: string
+    - name: JURISDICTION
+      data_type: string
+  - name: kf_line_updates_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: LINE_CHANGE_TYPE
+      data_type: int
+    - name: LINE_NUMBER
+      data_type: int
+    - name: QUANTITY
+      data_type: int
+    - name: DECREASED_QUANTITY
+      data_type: int
+    - name: LIST_PRICE
+      data_type: double
+    - name: NESTED_ITEM_QTY
+      data_type: int
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: NESTED_ITEM_LINE_NUMBER
+      data_type: int
+    - name: NEW_OUTSTANDING_BALANCE
+      data_type: double
+  - name: kf_nv_sku_details_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: NUMERATOR
+      data_type: float
+    - name: DENOMINATOR
+      data_type: float
+    - name: CAT_CODE
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CONVERSION_FACTOR
+      data_type: float
+    - name: CERT_TYPE
+      data_type: string
+    - name: DELIVERY_CHARGE_CATEGORY
+      data_type: string
+  - name: kf_order_discount_cards_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: DISCOUNT_CARD_ID
+      data_type: string
+  - name: kf_order_update_item_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: ITEM_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_profile_discount_cards_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: profile_id
+      data_type: string
+    - name: discount_card_id
+      data_type: string
+  - name: kf_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: PROMO_PRD_GRP
+      data_type: string
+    - name: OVERLAY_IMG_PRESET_SUFFIX
+      data_type: string
+    - name: JURISDICTION
+      data_type: int
+    - name: APPLY_TO_CUSTOMER_TYPE
+      data_type: int
+    - name: ORDER_CHANNEL
+      data_type: int
+  - name: kf_reason_code_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: REASON_ID
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+  - name: kf_return_item_rel_line_status_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RETURNITEM_ID
+      data_type: string
+    - name: RETURNLINESTATUSHISTORY_ID
+      data_type: string
+  - name: kf_return_line_status_history_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RETURNLINESTATUSHISTORY_ID
+      data_type: string
+    - name: STATUS
+      data_type: double
+    - name: STATUS_DATE
+      data_type: timestamp
+    - name: QUANTITY
+      data_type: double
+    - name: REQUIRED_UPLIFT_DATE_TIME
+      data_type: timestamp
+    - name: DELIVERY_GROUP_CODE
+      data_type: string
+    - name: ACTUAL_SHIP_DATE
+      data_type: timestamp
+    - name: ACTUAL_UPLIFT_DATE_TIME
+      data_type: timestamp
+    - name: SCHEDULED_UPLIFT_DATE_TIME
+      data_type: timestamp
+    - name: SHIPPING_TRACKING_ID
+      data_type: string
+    - name: DELIVERY_QUANTITY
+      data_type: decimal
+  - name: kf_shipping_method_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_METHOD_ID
+      data_type: string
+    - name: SHIPPING_METHOD_CODE
+      data_type: string
+    - name: CATEGORY_CODE
+      data_type: string
+    - name: SCHEDULED_TIME
+      data_type: int
+    - name: BRAND
+      data_type: string
+    - name: CHANNEL
+      data_type: string
+    - name: TITLE
+      data_type: string
+    - name: BOOKING_MESSAGE
+      data_type: string
+    - name: SHORT_MESSAGE
+      data_type: string
+    - name: LONG_MESSAGE
+      data_type: string
+    - name: INFORMATIONAL_MESSAGE
+      data_type: string
+    - name: SHIPPING_METHOD_TYPE
+      data_type: int
+    - name: SHIPPING_METHOD_SOURCE
+      data_type: int
+  - name: kf_tradecard_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CARD_ID
+      data_type: string
+    - name: EXPIRY_DATE
+      data_type: date
+    - name: CREATED_DATE
+      data_type: date
+    - name: STATUS
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: MEMBERSHIP_NUMBER
+      data_type: string
+    - name: MEMBERSHIP_NAME
+      data_type: string
+    - name: CREATED_ONLINE
+      data_type: boolean
+  - name: kf_user_tradecard_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: USER_ID
+      data_type: string
+    - name: CARD_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_user_vipnotes_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: VIPNOTE_ID
+      data_type: string
+    - name: AGENT_ID
+      data_type: string
+    - name: TIME_ADDED
+      data_type: date
+    - name: VIP_NOTE
+      data_type: string
+- name: cafr_atg
+  database: native_gcp
+  meta:
+    source_system: ATG
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: api_extn_kf_sku_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: boolean
+    - name: SELLABLE
+      data_type: boolean
+    - name: CONVERSION_FACTOR
+      data_type: double
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: double
+    - name: STORE_STOCK_LOW
+      data_type: int
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: double
+    - name: DENOMINATOR
+      data_type: double
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: boolean
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: int
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: int
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: int
+    - name: TOLERANCE_LEVEL
+      data_type: int
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: boolean
+    - name: DESIGN_PROJECT_TYPE
+      data_type: int
+    - name: IS_SPLIT_PAYMENT_ELIGIBLE
+      data_type: boolean
+  - name: crs_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: TAX_PRICE_INFO_ID
+      data_type: string
+  - name: crs_user_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_id
+      data_type: string
+    - name: external_id
+      data_type: string
+    - name: referral_source
+      data_type: string
+    - name: number_of_orders
+      data_type: bigint
+    - name: last_purchase_date
+      data_type: date
+    - name: receive_promo_email
+      data_type: boolean
+    - name: store_id
+      data_type: string
+  - name: csr_exch_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: ORDER_ID
+      data_type: string
+    - name: REPL_ORDER_ID
+      data_type: string
+    - name: BAL_PMT_ID
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: RMA
+      data_type: string
+    - name: CREATED_DATE
+      data_type: timestamp
+    - name: SUGG_TAX_REFUND
+      data_type: double
+    - name: ACTL_TAX_REFUND
+      data_type: double
+    - name: SUGG_SHIP_REFUND
+      data_type: double
+    - name: ACTL_SHIP_REFUND
+      data_type: double
+    - name: OTHER_REFUND
+      data_type: double
+    - name: SC_RECIPIENT
+      data_type: string
+    - name: PROC_IMMED
+      data_type: boolean
+    - name: PROCESSED
+      data_type: boolean
+    - name: ORIGIN_OF_RETURN
+      data_type: double
+    - name: AGENT_ID
+      data_type: string
+  - name: csr_exch_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY_TO_RETURN
+      data_type: double
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: EXCH_REF
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+  - name: csr_exch_method_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: AMOUNT
+      data_type: string
+  - name: csr_exch_methods_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: EXCHANGE_ID
+      data_type: string
+    - name: EXCHANGE_METHOD_ID
+      data_type: string
+  - name: dcs_cat_chldprd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CATEGORY_ID
+      data_type: string
+    - name: CHILD_PRD_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: string
+  - name: dcs_discount_promo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: CALCULATOR
+      data_type: string
+    - name: ADJUSTER
+      data_type: double
+    - name: PMDL_RULE
+      data_type: string
+    - name: ONE_USE
+      data_type: int
+  - name: dcs_excl_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: EXCL_PROMOTION_ID
+      data_type: string
+  - name: dcs_incl_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: INCL_PROMOTION_ID
+      data_type: string
+  - name: dcs_prm_folder
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FOLDER_ID
+      data_type: string
+    - name: NAME
+      data_type: string
+    - name: PARENT_FOLDER
+      data_type: string
+  - name: dcs_prm_sites
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: SITE_ID
+      data_type: string
+  - name: dcs_promotion_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: CREATION_DATE
+      data_type: timestamp
+    - name: START_DATE
+      data_type: timestamp
+    - name: END_DATE
+      data_type: timestamp
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: PROMOTION_TYPE
+      data_type: int
+    - name: ENABLED
+      data_type: int
+    - name: BEGIN_USABLE
+      data_type: timestamp
+    - name: END_USABLE
+      data_type: timestamp
+    - name: PRIORITY
+      data_type: int
+    - name: GLOBAL
+      data_type: int
+    - name: ANON_PROFILE
+      data_type: int
+    - name: ALLOW_MULTIPLE
+      data_type: int
+    - name: USES
+      data_type: int
+    - name: REL_EXPIRATION
+      data_type: int
+    - name: TIME_UNTIL_EXPIRE
+      data_type: int
+    - name: TEMPLATE
+      data_type: string
+    - name: UI_ACCESS_LVL
+      data_type: int
+    - name: PARENT_FOLDER
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: PMDL_VERSION
+      data_type: int
+    - name: QUALIFIER
+      data_type: string
+    - name: EVAL_TARGET_ITEMS_FIRST
+      data_type: int
+    - name: STACKING_RULE
+      data_type: string
+    - name: FIL_QUAL_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_QUAL_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_QUAL_ON_SALE
+      data_type: int
+    - name: FIL_QUAL_ZERO_PRICES
+      data_type: int
+    - name: FIL_QUAL_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_ACTED_AS_QUAL
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_TARGET_ON_SALE
+      data_type: int
+    - name: FIL_TAR_ZERO_PRICES
+      data_type: int
+    - name: FIL_TAR_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_PRICE_LTOET_PRM_PRICE
+      data_type: int
+    - name: EVALUATION_LIMIT
+      data_type: int
+    - name: FIL_QUAL_ACTED_AS_QUAL
+      data_type: int
+  - name: dcs_promotion_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: CREATION_DATE
+      data_type: timestamp
+    - name: START_DATE
+      data_type: timestamp
+    - name: END_DATE
+      data_type: timestamp
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: PROMOTION_TYPE
+      data_type: int
+    - name: ENABLED
+      data_type: int
+    - name: BEGIN_USABLE
+      data_type: timestamp
+    - name: END_USABLE
+      data_type: timestamp
+    - name: PRIORITY
+      data_type: int
+    - name: GLOBAL
+      data_type: int
+    - name: ANON_PROFILE
+      data_type: int
+    - name: ALLOW_MULTIPLE
+      data_type: int
+    - name: USES
+      data_type: int
+    - name: REL_EXPIRATION
+      data_type: int
+    - name: TIME_UNTIL_EXPIRE
+      data_type: int
+    - name: TEMPLATE
+      data_type: string
+    - name: UI_ACCESS_LVL
+      data_type: int
+    - name: PARENT_FOLDER
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: PMDL_VERSION
+      data_type: int
+    - name: QUALIFIER
+      data_type: string
+    - name: EVAL_TARGET_ITEMS_FIRST
+      data_type: int
+    - name: STACKING_RULE
+      data_type: string
+    - name: FIL_QUAL_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_QUAL_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_QUAL_ON_SALE
+      data_type: int
+    - name: FIL_QUAL_ZERO_PRICES
+      data_type: int
+    - name: FIL_QUAL_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_ACTED_AS_QUAL
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_TARGET_ON_SALE
+      data_type: int
+    - name: FIL_TAR_ZERO_PRICES
+      data_type: int
+    - name: FIL_TAR_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_PRICE_LTOET_PRM_PRICE
+      data_type: int
+    - name: EVALUATION_LIMIT
+      data_type: int
+    - name: FIL_QUAL_ACTED_AS_QUAL
+      data_type: int
+  - name: dcs_stacking_rule
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STACKING_RULE_ID
+      data_type: string
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: ORDER_LIMITS
+      data_type: int
+    - name: LAST_MODIFIED
+      data_type: timestamp
+  - name: dcspp_amount_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: DISCOUNTED
+      data_type: boolean
+    - name: AMOUNT_IS_FINAL
+      data_type: boolean
+    - name: FINAL_RC
+      data_type: double
+  - name: dcspp_amtinfo_adj_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: ADJUSTMENTS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: dcspp_bill_addr_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: PREFIX
+      data_type: string
+    - name: FIRST_NAME
+      data_type: string
+    - name: MIDDLE_NAME
+      data_type: string
+    - name: LAST_NAME
+      data_type: string
+    - name: SUFFIX
+      data_type: string
+    - name: JOB_TITLE
+      data_type: string
+    - name: COMPANY_NAME
+      data_type: string
+    - name: ADDRESS_1
+      data_type: string
+    - name: ADDRESS_2
+      data_type: string
+    - name: ADDRESS_3
+      data_type: string
+    - name: CITY
+      data_type: string
+    - name: COUNTY
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: POSTAL_CODE
+      data_type: string
+    - name: COUNTRY
+      data_type: string
+    - name: PHONE_NUMBER
+      data_type: string
+    - name: FAX_NUMBER
+      data_type: string
+    - name: EMAIL
+      data_type: string
+  - name: dcspp_item_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: LIST_PRICE
+      data_type: double
+    - name: RAW_TOTAL_PRICE
+      data_type: double
+    - name: SALE_PRICE
+      data_type: double
+    - name: ON_SALE
+      data_type: boolean
+    - name: ORDER_DISCOUNT
+      data_type: double
+    - name: QTY_DISCOUNTED
+      data_type: double
+    - name: QTY_AS_QUALIFIER
+      data_type: double
+    - name: PRICE_LIST
+      data_type: string
+    - name: DISCOUNTABLE
+      data_type: boolean
+    - name: QTY_WITH_FRACTION_DISCOUNTED
+      data_type: double
+    - name: QTY_WITH_FRACTION_AS_QUALIFIER
+      data_type: double
+  - name: dcspp_order_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: order_id
+      data_type: string
+    - name: type
+      data_type: string
+    - name: version
+      data_type: bigint
+    - name: order_class_type
+      data_type: string
+    - name: profile_id
+      data_type: string
+    - name: organization_id
+      data_type: string
+    - name: description
+      data_type: string
+    - name: state
+      data_type: string
+    - name: state_detail
+      data_type: string
+    - name: creation_date
+      data_type: timestamp
+    - name: created_by_order
+      data_type: string
+    - name: origin_of_order
+      data_type: string
+    - name: explicitly_saved
+      data_type: string
+    - name: submitted_date
+      data_type: timestamp
+    - name: last_modified_date
+      data_type: timestamp
+    - name: completed_date
+      data_type: timestamp
+    - name: price_info
+      data_type: string
+    - name: tax_price_info
+      data_type: string
+    - name: agent_id
+      data_type: string
+    - name: sales_channel
+      data_type: string
+    - name: creation_site_id
+      data_type: string
+    - name: site_id
+      data_type: string
+    - name: gwp
+      data_type: boolean
+    - name: quote_info
+      data_type: string
+    - name: active_quote_order_id
+      data_type: string
+    - name: configurator_id
+      data_type: string
+  - name: dcspp_order_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: COMMERCE_ITEMS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: dcspp_order_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SUBTOTAL
+      data_type: double
+    - name: TAX
+      data_type: double
+    - name: SHIPPING
+      data_type: double
+    - name: MANUAL_ADJ_TOTAL
+      data_type: double
+  - name: dcspp_order_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: ORDER_CLASS_TYPE
+      data_type: string
+    - name: RELATIONSHIPS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: LAST_MODIFIED_DATE
+      data_type: timestamp
+  - name: dcspp_pay_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PAYMENT_GROUP_ID
+      data_type: string
+    - name: PAYMENT_METHOD
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: SUBMITTED_DATE
+      data_type: timestamp
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_price_adjust_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ADJUSTMENT_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: ADJ_DESCRIPTION
+      data_type: string
+    - name: PRICING_MODEL
+      data_type: string
+    - name: MANUAL_ADJUSTMENT
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: float
+    - name: QTY_ADJUSTED
+      data_type: int
+    - name: COUPON_ID
+      data_type: string
+    - name: PRICING_MODEL_INDEX
+      data_type: int
+    - name: PRICING_MODEL_GROUP_INDEX
+      data_type: int
+    - name: QTY_WITH_FRACTION_ADJUSTED
+      data_type: int
+  - name: dcspp_ship_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+  - name: dcspp_ship_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SHIPPING
+      data_type: double
+    - name: SHIPPING_TAX
+      data_type: double
+  - name: dcspp_shipitem_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: RETURNED_QTY
+      data_type: int
+    - name: AMOUNT
+      data_type: double
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: QUANTITY_WITH_FRACTION
+      data_type: double
+    - name: RETURNED_QTY_WITH_FRACTION
+      data_type: double
+  - name: dcspp_tax_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: CITY_TAX
+      data_type: double
+    - name: COUNTY_TAX
+      data_type: double
+    - name: STATE_TAX
+      data_type: double
+    - name: COUNTRY_TAX
+      data_type: double
+    - name: VALUE_ADDED_TAX
+      data_type: double
+    - name: MISC_TAX
+      data_type: double
+    - name: IS_TAX_INCLUDED
+      data_type: boolean
+  - name: dps_contact_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: prefix
+      data_type: string
+    - name: first_name
+      data_type: string
+    - name: middle_name
+      data_type: string
+    - name: last_name
+      data_type: string
+    - name: suffix
+      data_type: string
+    - name: job_title
+      data_type: string
+    - name: company_name
+      data_type: string
+    - name: address1
+      data_type: string
+    - name: address2
+      data_type: string
+    - name: address3
+      data_type: string
+    - name: city
+      data_type: string
+    - name: state
+      data_type: string
+    - name: postal_code
+      data_type: string
+    - name: county
+      data_type: string
+    - name: country
+      data_type: string
+    - name: phone_number
+      data_type: string
+    - name: fax_number
+      data_type: string
+  - name: dps_user_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: auto_login
+      data_type: boolean
+    - name: password
+      data_type: string
+    - name: password_salt
+      data_type: string
+    - name: password_kdf
+      data_type: smallint
+    - name: realm_id
+      data_type: string
+    - name: first_name
+      data_type: string
+    - name: middle_name
+      data_type: string
+    - name: last_name
+      data_type: string
+    - name: member
+      data_type: boolean
+    - name: user_type
+      data_type: bigint
+    - name: locale
+      data_type: string
+    - name: lastpwdupdate
+      data_type: timestamp
+    - name: generatedpwd
+      data_type: boolean
+    - name: lastactivity_date
+      data_type: timestamp
+    - name: registration_date
+      data_type: timestamp
+    - name: email
+      data_type: string
+    - name: email_status
+      data_type: string
+    - name: last_emailed
+      data_type: timestamp
+    - name: receive_email
+      data_type: string
+    - name: gender
+      data_type: string
+    - name: date_of_birth
+      data_type: date
+    - name: description
+      data_type: string
+    - name: accs_tkn_sgn_key
+      data_type: string
+    - name: login
+      data_type: string
+    - name: SECURITYSTATUS
+      data_type: string
+  - name: dps_user_address_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: home_addr_id
+      data_type: string
+    - name: billing_addr_id
+      data_type: string
+    - name: shipping_addr_id
+      data_type: string
+  - name: extn_kf_csr_exch_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: SOURCEID
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+  - name: extn_kf_csr_exch_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PROFILE_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: SOURCEID
+      data_type: string
+    - name: SOURCE_CODE
+      data_type: string
+    - name: SOURCE_TYPE
+      data_type: string
+    - name: FLAGGED
+      data_type: boolean
+    - name: SOURCE_LIST_NAME
+      data_type: string
+    - name: SOURCE_NAME
+      data_type: string
+    - name: REQUIRREDDATE
+      data_type: date
+    - name: MASTER_ORDER
+      data_type: string
+    - name: AUTO_RTS
+      data_type: boolean
+    - name: JOBREFERENCE
+      data_type: string
+    - name: MANUAL_SHIPPING_REFUND
+      data_type: double
+    - name: STORE_RETURN
+      data_type: boolean
+    - name: UNECONOMICAL_UPLIFT
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: ACTL_SERVICE_FEE_REFUND
+      data_type: double
+    - name: PAYMENT_ON_ACCOUNT_ORDER
+      data_type: boolean
+  - name: extn_kf_dcspp_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: INITIAL_PRICE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: ACTION_CODE
+      data_type: string
+    - name: ACTION
+      data_type: string
+    - name: ORIGINAL_ITEM_LINE_NO
+      data_type: int
+    - name: ORIGINAL_ITEM_FFSITE_ID
+      data_type: double
+    - name: REQ_QTY_AVAILABLE_DATE_TIME
+      data_type: date
+    - name: LEAD_TIME
+      data_type: int
+    - name: EXCHANGE_PROCESS_NAME
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CREATED_DURING_PARTIAL_SPLIT
+      data_type: int
+    - name: PDDTOTAL
+      data_type: double
+    - name: PDDTYPE
+      data_type: string
+    - name: PDDAPPLIED
+      data_type: boolean
+    - name: COST_PRICE
+      data_type: double
+    - name: IS_DISCOUNTABLE
+      data_type: boolean
+    - name: RETURN_AGREEMENT
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: ITEM_CATEGORY_CODE
+      data_type: string
+    - name: DEFAULT_CATEGORY_CODE
+      data_type: string
+    - name: REDUCED_VAT_RATE
+      data_type: double
+    - name: REDUCED_VAT_CODE
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: ORIGINAL_LIST_PRICE
+      data_type: double
+    - name: TAX_POINT_DATE
+      data_type: date
+  - name: extn_kf_dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: BQ_CLUB_CARD_ID
+      data_type: string
+    - name: ORDER_ORIGIN_SOURCE
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: BRAND
+      data_type: string
+    - name: JOB_REFERENCE
+      data_type: string
+    - name: CHANNEL
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: NEAREST_STORE_ID
+      data_type: string
+    - name: CLICK_AND_COLLECT_STORE_ID
+      data_type: string
+    - name: PRICE_LIST_ID
+      data_type: string
+    - name: GUEST_CHECKOUT_ORDER
+      data_type: boolean
+    - name: ENQUIRY_ID
+      data_type: string
+    - name: IS_DERIVED_FROM_QUOTE
+      data_type: boolean
+    - name: DERIVED_FROM_QUOTE_NO
+      data_type: string
+    - name: OFFLINE_ORDER_ID
+      data_type: string
+    - name: REFERRAL_STATUS
+      data_type: string
+    - name: ORDER_SOURCE_ID
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+    - name: ORDER_ORIGIN_CHANNEL
+      data_type: string
+    - name: OUTSTANDING_BALANCE
+      data_type: float
+    - name: RETURN_ORDER
+      data_type: string
+    - name: RETURN_ORDER_ID
+      data_type: string
+    - name: IS_INSTORE_ORDER
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: HUB_STORE_ID
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: timestamp
+    - name: SALES_ORDER_CHANNEL
+      data_type: string
+    - name: DEVICE_TYPE
+      data_type: string
+    - name: IS_FREE_DELIVERY
+      data_type: boolean
+    - name: MIXED_BASKET
+      data_type: boolean
+  - name: extn_kf_dcspp_ship_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: ACTUAL_DELIVERY_DATE
+      data_type: date
+    - name: VENDOR_ID
+      data_type: string
+    - name: BOOKING_DETAILS
+      data_type: string
+    - name: FULFILMENT_SOURCE_TYPE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: COLLECTION_INFO
+      data_type: string
+    - name: PARTY_ADDRESS
+      data_type: string
+    - name: SHIPMENT_TYPE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: PALLETCOUNT
+      data_type: string
+    - name: INITIAL_PFS_DATE
+      data_type: date
+    - name: DELIVERY_GROUP_NAME
+      data_type: string
+    - name: PROMISEDCOLLECTIONDATETIME
+      data_type: date
+    - name: PICKING_STATUS
+      data_type: string
+    - name: PICKINGDATETIME
+      data_type: date
+    - name: OUT_OF_STOCK_GROUP
+      data_type: boolean
+    - name: LAST_PFS_SUCCESS_PRIORITY
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: date
+    - name: LAST_UPDATED_BY
+      data_type: string
+    - name: THREAD_ID
+      data_type: string
+    - name: REALLOCATION_STATUS
+      data_type: string
+    - name: BOOKING_MESSAGE
+      data_type: string
+    - name: MAX_LEAD_TIME
+      data_type: int
+    - name: CREATING_AGENT_ID
+      data_type: string
+    - name: PROCESSED_BY_PFS
+      data_type: boolean
+    - name: CREATING_AGENT_NAME
+      data_type: string
+    - name: LAST_PICKING_STATUS_UPDATED_DATE
+      data_type: date
+    - name: TAX_POINT_DATE
+      data_type: date
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+    - name: SALES_FISCALISATION_STATUS
+      data_type: string
+    - name: UPOS_OPERATION_ID
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: OVERRIDE_DELIVERY_CHARGE
+      data_type: string
+    - name: SALES_FISCALISATION_INITIATED_DATE
+      data_type: date
+  - name: extn_kf_dcspp_shipitem_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NUMBER
+      data_type: int
+    - name: SCHEDULED_DELIVERY_DATE_TIME
+      data_type: date
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: TRACKING_ID
+      data_type: string
+    - name: STATUS_LISTNAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: ACTUAL_SHIP_DATE_TIME
+      data_type: timestamp
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: NOTES
+      data_type: string
+    - name: REASONS
+      data_type: string
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: ASN_NUMBER
+      data_type: string
+    - name: GOOD_RECEIPT_NUMBER
+      data_type: string
+    - name: SHIPMENT_DELIVERY_TYPE
+      data_type: string
+    - name: DELIVERY_QUANTITY
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: boolean
+    - name: PICKED_QUANTITY
+      data_type: int
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+  - name: extn_kf_dcspp_tax_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TAX_RATE
+      data_type: double
+    - name: TAX_CODE
+      data_type: string
+    - name: TAX_CALCULATION_TYPE
+      data_type: string
+  - name: extn_kf_dps_contact_info_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: HOUSE_NUMBER
+      data_type: decimal
+    - name: ANSWER1
+      data_type: decimal
+    - name: ANSWER2
+      data_type: decimal
+    - name: ANSWER3
+      data_type: string
+    - name: ALT_CONTACT_NAME
+      data_type: string
+    - name: ALT_CONTACT_PHONE
+      data_type: string
+    - name: MANUAL_ADDRESS_INPUT
+      data_type: decimal
+    - name: COMPANY_NUMBER
+      data_type: string
+    - name: LAST_UPDATE_DATE
+      data_type: timestamp
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: APARTMENT_NUMBER
+      data_type: string
+  - name: extn_kf_dps_user_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: channel
+      data_type: string
+    - name: id
+      data_type: string
+    - name: PREFIX
+      data_type: string
+    - name: CLASSIFICATION
+      data_type: string
+    - name: GROUP_TYPE
+      data_type: string
+    - name: SAP_STATUS_TYPE
+      data_type: string
+    - name: CUSTOMER_TYPE
+      data_type: int
+    - name: PAYMENT_ON_ACCOUNT_STATUS
+      data_type: string
+    - name: TAX_REGISTRATION_CODE
+      data_type: string
+    - name: COMPANY_NAME
+      data_type: string
+    - name: company_number
+      data_type: string
+    - name: EMPLOYEE_COUNT
+      data_type: string
+    - name: online_status
+      data_type: int
+    - name: tmpresetpasswd
+      data_type: string
+    - name: IS_COMPANY_OWNER
+      data_type: boolean
+    - name: MOBILE
+      data_type: string
+    - name: CONTACT_BY
+      data_type: string
+    - name: key
+      data_type: string
+    - name: trade_other_description
+      data_type: string
+    - name: consent
+      data_type: string
+    - name: LANG
+      data_type: string
+    - name: EVENING_PHONE_NUM
+      data_type: string
+    - name: FAX
+      data_type: string
+    - name: SHOW_INC_VAT_PRICE
+      data_type: boolean
+    - name: JOB_REFERENCE_REQUIRED
+      data_type: boolean
+    - name: EXPIRATION_PASSWORD_DATE
+      data_type: timestamp
+    - name: VIP_INDICATOR
+      data_type: boolean
+    - name: SENSITIVE_INDICATOR
+      data_type: boolean
+    - name: NEW_FOR_SAP
+      data_type: boolean
+    - name: is_password_hashed_SHA
+      data_type: boolean
+    - name: BQ_MEM_NUM
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: vipnote_id
+      data_type: string
+    - name: ONLINE_ACTIVATION
+      data_type: smallint
+    - name: SALES_ORGANIZATION
+      data_type: string
+    - name: LAST_ORDER_TOTAL
+      data_type: string
+    - name: LAST_PURCHASED_ITEM
+      data_type: string
+    - name: GUEST_CHECKOUT_USER
+      data_type: boolean
+    - name: customer_security_id
+      data_type: string
+    - name: session_id
+      data_type: string
+    - name: ping_id
+      data_type: string
+    - name: LAST_ACCOUNT_UPDATE
+      data_type: timestamp
+    - name: MEMBERSHIP_ACTIVATION_DATE
+      data_type: timestamp
+    - name: TERMS_AND_CONDITIONS_ACCEPTED
+      data_type: boolean
+    - name: REGISTERED_IN_GUEST_CHECKOUT
+      data_type: boolean
+    - name: IS_SYNC_WITH_CRM
+      data_type: boolean
+    - name: INVALID_LOGIN_ATTEMPT
+      data_type: bigint
+    - name: LAST_FAILED_LOGIN
+      data_type: timestamp
+    - name: INVALID_ACTIVATION_ATTEMPT
+      data_type: bigint
+    - name: LAST_FAILED_ACTIVATION
+      data_type: timestamp
+    - name: LAST_EMAIL_UPDATE_DATE
+      data_type: timestamp
+    - name: IS_UNCONTACTABLE
+      data_type: boolean
+    - name: IS_INSTORE_CUSTOMER
+      data_type: boolean
+  - name: extn_kf_sku_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: boolean
+    - name: SELLABLE
+      data_type: boolean
+    - name: CONVERSION_FACTOR
+      data_type: double
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: double
+    - name: STORE_STOCK_LOW
+      data_type: int
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: double
+    - name: DENOMINATOR
+      data_type: double
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: boolean
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: int
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: int
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: int
+    - name: TOLERANCE_LEVEL
+      data_type: int
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: boolean
+    - name: DESIGN_PROJECT_TYPE
+      data_type: int
+    - name: IS_SPLIT_PAYMENT_ELIGIBLE
+      data_type: boolean
+  - name: kf_article_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: ARTICLE_PRICE
+      data_type: float
+    - name: ARTICLE_PRICE_REASON
+      data_type: string
+    - name: ARTICLE_PRICE_PER_UNIT_QTY
+      data_type: float
+  - name: kf_dcspp_canceled_price_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: UNIT_PRICE
+      data_type: string
+    - name: AMOUNT
+      data_type: string
+    - name: CURRENCY_ID
+      data_type: string
+    - name: UNIT_PRICE_PER_QUANTITY
+      data_type: int
+    - name: UNIT_CODE
+      data_type: string
+    - name: EXTENDED_AMOUNT
+      data_type: string
+    - name: EXTENED_AMOUNT_CURRENCY_CODE
+      data_type: string
+    - name: TOTAL_AMOUNT_CURRENCY_CODE
+      data_type: string
+    - name: ORDER_DISCOUNT_SHARE
+      data_type: string
+    - name: TAX
+      data_type: string
+    - name: TAX_RATE
+      data_type: float
+  - name: kf_dcspp_canceleditem_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PRICE_INFO
+      data_type: string
+  - name: kf_dcspp_cancelled_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NO
+      data_type: int
+    - name: ORDER_ID
+      data_type: string
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: SKU_ID
+      data_type: string
+    - name: DELIVERY_GROUP_CODE
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: TIME_STAMP_OF_CANCELLATION
+      data_type: timestamp
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: FULFILLMENT_DATE
+      data_type: timestamp
+    - name: LIST_PRICE
+      data_type: double
+    - name: FULFILLMENT_TYPE
+      data_type: string
+    - name: DELIVERY_GROUP
+      data_type: string
+    - name: COLLECTION_DATE
+      data_type: timestamp
+    - name: CATGORY_CODE
+      data_type: string
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_LIST_NAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: FULFILLMENT_SOURCE_TYPE
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: ITEM_CLASS_TYPE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: int
+    - name: REDUCED_VAT_RATE
+      data_type: double
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: DESIGN_PROJECT_TYPE
+      data_type: string
+    - name: USER_ID
+      data_type: string
+    - name: NOTES
+      data_type: string
+    - name: REASON_DESC
+      data_type: string
+    - name: CREATING_AGENT_NAME
+      data_type: string
+  - name: kf_dcspp_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: APPORTIONED_UNIT_PRICE
+      data_type: double
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: RAW_APPORTIONED_UNIT_PRICE
+      data_type: double
+  - name: kf_dcspp_order_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_ITEM_SUBTOTAL
+      data_type: double
+    - name: DISCOUNTABLE_ITEM_TOTAL
+      data_type: string
+    - name: SERVICE_CHARGE
+      data_type: double
+  - name: kf_dcspp_order_updates_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: ORDER_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_digital_marketing_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: consent
+      data_type: string
+    - name: marketing_consent
+      data_type: boolean
+    - name: third_party_consent
+      data_type: boolean
+    - name: bq_marketing_consent
+      data_type: boolean
+    - name: encrypted_token
+      data_type: string
+    - name: marketing_email
+      data_type: string
+    - name: last_marketing_pref_update
+      data_type: timestamp
+    - name: IS_CLUB_CARD_USER
+      data_type: boolean
+  - name: kf_dps_discount_card_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: discount_card_id
+      data_type: string
+    - name: card_holder_name
+      data_type: string
+    - name: card_type
+      data_type: string
+    - name: card_number
+      data_type: string
+    - name: expired_date
+      data_type: timestamp
+    - name: valid_from
+      data_type: timestamp
+    - name: valid_to
+      data_type: timestamp
+    - name: club_card_submarket
+      data_type: string
+    - name: club_card_signup_date
+      data_type: timestamp
+    - name: club_card_source
+      data_type: timestamp
+    - name: club_customer_expertise
+      data_type: string
+  - name: kf_dps_user_professional_data
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: SIREN_NUMBER
+      data_type: string
+    - name: SIRET_NUMBER
+      data_type: string
+    - name: VAT_REGISTRATION_NUMBER
+      data_type: string
+    - name: DEPARTMENT_CODE
+      data_type: string
+  - name: kf_exch_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: LINENUMBER
+      data_type: int
+  - name: kf_exch_method_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: SETTLED_DATE
+      data_type: string
+  - name: kf_item_level_update_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: ITEM_CHANGE_TYPE
+      data_type: int
+    - name: REASON_CODE
+      data_type: string
+    - name: TRX_TYPE
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: double
+    - name: AGENT_ID
+      data_type: string
+    - name: LOCATION_ID
+      data_type: string
+    - name: CHANGE_DATE
+      data_type: timestamp
+    - name: NOTES
+      data_type: string
+    - name: ATG_ORDER_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: ORDER_TYPE
+      data_type: string
+    - name: AGENT_LOGIN
+      data_type: string
+  - name: kf_jurisdiction_details
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: JURISDICTION_DETAILS_ID
+      data_type: string
+    - name: JURISDICTION
+      data_type: string
+  - name: kf_line_updates_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: LINE_CHANGE_TYPE
+      data_type: int
+    - name: LINE_NUMBER
+      data_type: int
+    - name: QUANTITY
+      data_type: int
+    - name: DECREASED_QUANTITY
+      data_type: int
+    - name: LIST_PRICE
+      data_type: double
+    - name: NESTED_ITEM_QTY
+      data_type: int
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: NESTED_ITEM_LINE_NUMBER
+      data_type: int
+    - name: NEW_OUTSTANDING_BALANCE
+      data_type: double
+  - name: kf_order_update_item_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: ITEM_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_product_auto_keywords
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PRODUCT_ID
+      data_type: string
+    - name: KEYWORD
+      data_type: string
+    - name: SEQ_NUM
+      data_type: string
+  - name: kf_profile_discount_cards_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: profile_id
+      data_type: string
+    - name: discount_card_id
+      data_type: string
+  - name: kf_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: PROMO_PRD_GRP
+      data_type: string
+    - name: OVERLAY_IMG_PRESET_SUFFIX
+      data_type: string
+    - name: JURISDICTION
+      data_type: int
+    - name: APPLY_TO_CUSTOMER_TYPE
+      data_type: int
+    - name: ORDER_CHANNEL
+      data_type: int
+  - name: kf_reason_code_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: REASON_ID
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+  - name: kf_return_item_rel_line_status_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RETURNITEM_ID
+      data_type: string
+    - name: RETURNLINESTATUSHISTORY_ID
+      data_type: string
+  - name: kf_return_line_status_history_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RETURNLINESTATUSHISTORY_ID
+      data_type: string
+    - name: STATUS
+      data_type: double
+    - name: STATUS_DATE
+      data_type: timestamp
+    - name: QUANTITY
+      data_type: double
+    - name: REQUIRED_UPLIFT_DATE_TIME
+      data_type: timestamp
+    - name: DELIVERY_GROUP_CODE
+      data_type: string
+    - name: ACTUAL_SHIP_DATE
+      data_type: timestamp
+    - name: ACTUAL_UPLIFT_DATE_TIME
+      data_type: timestamp
+    - name: SCHEDULED_UPLIFT_DATE_TIME
+      data_type: timestamp
+    - name: SHIPPING_TRACKING_ID
+      data_type: string
+    - name: DELIVERY_QUANTITY
+      data_type: decimal
+  - name: kf_ship_item_rel_line_status_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: ORDERLINESTATUSHISTORY_ID
+      data_type: string
+  - name: kf_trade_eu_order_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: IS_TRADE_EU_ORDER
+      data_type: int
+    - name: INTRACOM_NUMBER
+      data_type: string
+- name: capl_atg
+  database: native_gcp
+  meta:
+    source_system: ATG
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: api_extn_kf_sku_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: string
+    - name: SELLABLE
+      data_type: string
+    - name: CONVERSION_FACTOR
+      data_type: float
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: string
+    - name: STORE_STOCK_LOW
+      data_type: string
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: float
+    - name: DENOMINATOR
+      data_type: float
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: string
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: string
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: string
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: string
+    - name: TOLERANCE_LEVEL
+      data_type: string
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: string
+    - name: DESIGN_PROJECT_TYPE
+      data_type: string
+  - name: api_extn_kf_sku_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SKU_ID
+      data_type: string
+    - name: SKU_SIZE
+      data_type: string
+    - name: COLOUR
+      data_type: string
+    - name: UNIT_OF_MEASURE
+      data_type: string
+    - name: NUMBER_OF_UNITS
+      data_type: int
+    - name: EAN
+      data_type: string
+    - name: ARTICLE_NUMBER
+      data_type: string
+    - name: SAP_STATUS
+      data_type: string
+    - name: SAP_STOCK_STATUS
+      data_type: string
+    - name: DISPLAYABLE
+      data_type: boolean
+    - name: SELLABLE
+      data_type: boolean
+    - name: CONVERSION_FACTOR
+      data_type: double
+    - name: BASE_UNIT_OF_MEASURE
+      data_type: string
+    - name: CAT_CODE
+      data_type: string
+    - name: STEP_PROD_STATUS
+      data_type: string
+    - name: PRICE_COMPARISON_BASIS_CODE
+      data_type: double
+    - name: STORE_STOCK_LOW
+      data_type: int
+    - name: ITEM_COLOUR
+      data_type: string
+    - name: TRANSPORTATION_METHOD_CODE
+      data_type: string
+    - name: STOCK_STATUS_CODE
+      data_type: string
+    - name: NUMERATOR
+      data_type: double
+    - name: DENOMINATOR
+      data_type: double
+    - name: SG_CATEGORY_CODE
+      data_type: string
+    - name: EXTERNAL_TYPE
+      data_type: string
+    - name: HAZARDOUS_MATERIAL
+      data_type: string
+    - name: VOCG_LEVEL_CODE
+      data_type: string
+    - name: MODEL_NUMBER
+      data_type: string
+    - name: DISCONTINUED
+      data_type: boolean
+    - name: MERCH_CAT_ID
+      data_type: string
+    - name: TIMBER_SCHEME
+      data_type: string
+    - name: CHANNEL_VISIBILITY
+      data_type: string
+    - name: CHANNEL_SALEABILITY
+      data_type: string
+    - name: CERT_TYPE
+      data_type: int
+    - name: PRODUCT_HIERARCHY_ID
+      data_type: string
+    - name: FULFILMENT_BOM_TYPE
+      data_type: int
+    - name: QUOTE_VALIDITY_DURATION
+      data_type: int
+    - name: TOLERANCE_LEVEL
+      data_type: int
+    - name: MERCH_BUYING_NO
+      data_type: string
+    - name: SPARE_PARTS_DURATION
+      data_type: string
+    - name: ALTERNATE_EANS
+      data_type: string
+    - name: LAST_UPDATED
+      data_type: timestamp
+    - name: IS_3P_PRODUCT
+      data_type: boolean
+    - name: DESIGN_PROJECT_TYPE
+      data_type: int
+    - name: IS_SPLIT_PAYMENT_ELIGIBLE
+      data_type: boolean
+  - name: crs_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: TAX_PRICE_INFO_ID
+      data_type: string
+  - name: crs_user
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_id
+      data_type: string
+    - name: external_id
+      data_type: string
+    - name: referral_source
+      data_type: string
+    - name: number_of_orders
+      data_type: bigint
+    - name: last_purchase_date
+      data_type: date
+    - name: receive_promo_email
+      data_type: boolean
+    - name: store_id
+      data_type: string
+  - name: crs_user_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: user_id
+      data_type: string
+    - name: external_id
+      data_type: string
+    - name: referral_source
+      data_type: string
+    - name: number_of_orders
+      data_type: bigint
+    - name: last_purchase_date
+      data_type: date
+    - name: receive_promo_email
+      data_type: boolean
+    - name: store_id
+      data_type: string
+  - name: csr_exch_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: ORDER_ID
+      data_type: string
+    - name: REPL_ORDER_ID
+      data_type: string
+    - name: BAL_PMT_ID
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: RMA
+      data_type: string
+    - name: CREATED_DATE
+      data_type: timestamp
+    - name: SUGG_TAX_REFUND
+      data_type: double
+    - name: ACTL_TAX_REFUND
+      data_type: double
+    - name: SUGG_SHIP_REFUND
+      data_type: double
+    - name: ACTL_SHIP_REFUND
+      data_type: double
+    - name: OTHER_REFUND
+      data_type: double
+    - name: SC_RECIPIENT
+      data_type: string
+    - name: PROC_IMMED
+      data_type: boolean
+    - name: PROCESSED
+      data_type: boolean
+    - name: ORIGIN_OF_RETURN
+      data_type: double
+    - name: AGENT_ID
+      data_type: string
+  - name: csr_exch_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY_TO_RETURN
+      data_type: double
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: EXCH_REF
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+  - name: dcs_cat_chldprd
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CATEGORY_ID
+      data_type: string
+    - name: CHILD_PRD_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: string
+  - name: dcs_discount_promo
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: CALCULATOR
+      data_type: string
+    - name: ADJUSTER
+      data_type: double
+    - name: PMDL_RULE
+      data_type: string
+    - name: ONE_USE
+      data_type: int
+  - name: dcs_excl_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: EXCL_PROMOTION_ID
+      data_type: string
+  - name: dcs_incl_promotions
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: INCL_PROMOTION_ID
+      data_type: string
+  - name: dcs_prm_folder
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: FOLDER_ID
+      data_type: string
+    - name: NAME
+      data_type: string
+    - name: PARENT_FOLDER
+      data_type: string
+  - name: dcs_prm_sites
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: SITE_ID
+      data_type: string
+  - name: dcs_promotion_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: CREATION_DATE
+      data_type: timestamp
+    - name: START_DATE
+      data_type: timestamp
+    - name: END_DATE
+      data_type: timestamp
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: DESCRIPTION
+      data_type: string
+    - name: PROMOTION_TYPE
+      data_type: int
+    - name: ENABLED
+      data_type: int
+    - name: BEGIN_USABLE
+      data_type: timestamp
+    - name: END_USABLE
+      data_type: timestamp
+    - name: PRIORITY
+      data_type: int
+    - name: GLOBAL
+      data_type: int
+    - name: ANON_PROFILE
+      data_type: int
+    - name: ALLOW_MULTIPLE
+      data_type: int
+    - name: USES
+      data_type: int
+    - name: REL_EXPIRATION
+      data_type: int
+    - name: TIME_UNTIL_EXPIRE
+      data_type: int
+    - name: TEMPLATE
+      data_type: string
+    - name: UI_ACCESS_LVL
+      data_type: int
+    - name: PARENT_FOLDER
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: PMDL_VERSION
+      data_type: int
+    - name: QUALIFIER
+      data_type: string
+    - name: EVAL_TARGET_ITEMS_FIRST
+      data_type: int
+    - name: STACKING_RULE
+      data_type: string
+    - name: FIL_QUAL_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_QUAL_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_QUAL_ON_SALE
+      data_type: int
+    - name: FIL_QUAL_ZERO_PRICES
+      data_type: int
+    - name: FIL_QUAL_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_ACTED_AS_QUAL
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_CURRENT
+      data_type: int
+    - name: FIL_TAR_DISCOUNTED_BY_ANY
+      data_type: int
+    - name: FIL_TARGET_ON_SALE
+      data_type: int
+    - name: FIL_TAR_ZERO_PRICES
+      data_type: int
+    - name: FIL_TAR_NEG_PRICES
+      data_type: int
+    - name: FIL_TAR_PRICE_LTOET_PRM_PRICE
+      data_type: int
+    - name: EVALUATION_LIMIT
+      data_type: int
+    - name: FIL_QUAL_ACTED_AS_QUAL
+      data_type: int
+  - name: dcs_stacking_rule
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STACKING_RULE_ID
+      data_type: string
+    - name: DISPLAY_NAME
+      data_type: string
+    - name: ORDER_LIMITS
+      data_type: int
+    - name: LAST_MODIFIED
+      data_type: timestamp
+  - name: dcspp_amount_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TYPE
+      data_type: int
+    - name: VERSION
+      data_type: int
+    - name: CURRENCY_CODE
+      data_type: string
+    - name: AMOUNT
+      data_type: double
+    - name: DISCOUNTED
+      data_type: boolean
+    - name: AMOUNT_IS_FINAL
+      data_type: boolean
+    - name: FINAL_RC
+      data_type: double
+  - name: dcspp_amtinfo_adj_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: ADJUSTMENTS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: dcspp_item_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: PRICE_INFO
+      data_type: string
+    - name: ORDER_REF
+      data_type: string
+    - name: STATE
+      data_type: string
+  - name: dcspp_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: LIST_PRICE
+      data_type: double
+    - name: RAW_TOTAL_PRICE
+      data_type: double
+    - name: SALE_PRICE
+      data_type: double
+    - name: ON_SALE
+      data_type: boolean
+    - name: ORDER_DISCOUNT
+      data_type: double
+    - name: QTY_DISCOUNTED
+      data_type: double
+    - name: QTY_AS_QUALIFIER
+      data_type: double
+    - name: PRICE_LIST
+      data_type: string
+    - name: DISCOUNTABLE
+      data_type: boolean
+    - name: QTY_WITH_FRACTION_DISCOUNTED
+      data_type: double
+    - name: QTY_WITH_FRACTION_AS_QUALIFIER
+      data_type: double
+  - name: dcspp_order_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: order_id
+      data_type: string
+    - name: type
+      data_type: string
+    - name: version
+      data_type: bigint
+    - name: order_class_type
+      data_type: string
+    - name: profile_id
+      data_type: string
+    - name: organization_id
+      data_type: string
+    - name: description
+      data_type: string
+    - name: state
+      data_type: string
+    - name: state_detail
+      data_type: string
+    - name: creation_date
+      data_type: timestamp
+    - name: created_by_order
+      data_type: string
+    - name: origin_of_order
+      data_type: string
+    - name: explicitly_saved
+      data_type: string
+    - name: submitted_date
+      data_type: timestamp
+    - name: last_modified_date
+      data_type: timestamp
+    - name: completed_date
+      data_type: timestamp
+    - name: price_info
+      data_type: string
+    - name: tax_price_info
+      data_type: string
+    - name: agent_id
+      data_type: string
+    - name: sales_channel
+      data_type: string
+    - name: creation_site_id
+      data_type: string
+    - name: site_id
+      data_type: string
+    - name: gwp
+      data_type: boolean
+    - name: quote_info
+      data_type: string
+    - name: active_quote_order_id
+      data_type: string
+    - name: configurator_id
+      data_type: string
+  - name: dcspp_order_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: RAW_SUBTOTAL
+      data_type: double
+    - name: TAX
+      data_type: double
+    - name: SHIPPING
+      data_type: double
+    - name: MANUAL_ADJ_TOTAL
+      data_type: double
+  - name: dcspp_order_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: STATE
+      data_type: string
+    - name: ORDER_CLASS_TYPE
+      data_type: string
+    - name: RELATIONSHIPS
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+    - name: LAST_MODIFIED_DATE
+      data_type: timestamp
+  - name: dcspp_price_adjust_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ADJUSTMENT_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: ADJ_DESCRIPTION
+      data_type: string
+    - name: PRICING_MODEL
+      data_type: string
+    - name: MANUAL_ADJUSTMENT
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: float
+    - name: QTY_ADJUSTED
+      data_type: int
+    - name: COUPON_ID
+      data_type: string
+    - name: PRICING_MODEL_INDEX
+      data_type: int
+    - name: PRICING_MODEL_GROUP_INDEX
+      data_type: int
+    - name: QTY_WITH_FRACTION_ADJUSTED
+      data_type: int
+  - name: dcspp_price_adjust_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ADJUSTMENT_ID
+      data_type: string
+    - name: VERSION
+      data_type: int
+    - name: ADJ_DESCRIPTION
+      data_type: string
+    - name: PRICING_MODEL
+      data_type: string
+    - name: MANUAL_ADJUSTMENT
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: float
+    - name: QTY_ADJUSTED
+      data_type: int
+    - name: COUPON_ID
+      data_type: string
+    - name: PRICING_MODEL_INDEX
+      data_type: int
+    - name: PRICING_MODEL_GROUP_INDEX
+      data_type: int
+    - name: QTY_WITH_FRACTION_ADJUSTED
+      data_type: int
+  - name: dcspp_shipitem_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: RELATIONSHIP_ID
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: COMMERCE_ITEM_ID
+      data_type: string
+    - name: QUANTITY
+      data_type: int
+    - name: RETURNED_QTY
+      data_type: int
+    - name: AMOUNT
+      data_type: double
+    - name: STATE
+      data_type: string
+    - name: STATE_DETAIL
+      data_type: string
+    - name: QUANTITY_WITH_FRACTION
+      data_type: double
+    - name: RETURNED_QTY_WITH_FRACTION
+      data_type: double
+  - name: dcspp_tax_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: CITY_TAX
+      data_type: double
+    - name: COUNTY_TAX
+      data_type: double
+    - name: STATE_TAX
+      data_type: double
+    - name: COUNTRY_TAX
+      data_type: double
+    - name: VALUE_ADDED_TAX
+      data_type: double
+    - name: MISC_TAX
+      data_type: double
+    - name: IS_TAX_INCLUDED
+      data_type: boolean
+  - name: dps_contact_info_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: user_id
+      data_type: string
+    - name: prefix
+      data_type: string
+    - name: first_name
+      data_type: string
+    - name: middle_name
+      data_type: string
+    - name: last_name
+      data_type: string
+    - name: suffix
+      data_type: string
+    - name: job_title
+      data_type: string
+    - name: company_name
+      data_type: string
+    - name: address1
+      data_type: string
+    - name: address2
+      data_type: string
+    - name: address3
+      data_type: string
+    - name: city
+      data_type: string
+    - name: state
+      data_type: string
+    - name: postal_code
+      data_type: string
+    - name: county
+      data_type: string
+    - name: country
+      data_type: string
+    - name: phone_number
+      data_type: string
+    - name: fax_number
+      data_type: string
+  - name: dps_user_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: login
+      data_type: string
+    - name: auto_login
+      data_type: boolean
+    - name: password
+      data_type: string
+    - name: member
+      data_type: boolean
+    - name: first_name
+      data_type: string
+    - name: middle_name
+      data_type: string
+    - name: last_name
+      data_type: string
+    - name: user_type
+      data_type: string
+    - name: locale
+      data_type: string
+    - name: lastactivity_date
+      data_type: timestamp
+    - name: lastpwdupdate
+      data_type: timestamp
+    - name: generatedpwd
+      data_type: boolean
+    - name: registration_date
+      data_type: timestamp
+    - name: email
+      data_type: string
+    - name: email_status
+      data_type: string
+    - name: receive_email
+      data_type: boolean
+    - name: last_emailed
+      data_type: timestamp
+    - name: gender
+      data_type: string
+    - name: date_of_birth
+      data_type: date
+    - name: description
+      data_type: string
+    - name: realm_id
+      data_type: string
+    - name: password_salt
+      data_type: string
+    - name: password_kdf
+      data_type: string
+    - name: accs_tkn_sgn_key
+      data_type: string
+    - name: SECURITYSTATUS
+      data_type: int
+  - name: dps_user_address
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: home_addr_id
+      data_type: string
+    - name: billing_addr_id
+      data_type: string
+    - name: shipping_addr_id
+      data_type: string
+  - name: extn_kf_csr_exch_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PROFILE_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: REFUND_AMOUNT
+      data_type: double
+    - name: SOURCEID
+      data_type: string
+    - name: SOURCE_CODE
+      data_type: string
+    - name: SOURCE_TYPE
+      data_type: string
+    - name: FLAGGED
+      data_type: boolean
+    - name: SOURCE_LIST_NAME
+      data_type: string
+    - name: SOURCE_NAME
+      data_type: string
+    - name: REQUIRREDDATE
+      data_type: date
+    - name: MASTER_ORDER
+      data_type: string
+    - name: AUTO_RTS
+      data_type: boolean
+    - name: JOBREFERENCE
+      data_type: string
+    - name: MANUAL_SHIPPING_REFUND
+      data_type: double
+    - name: STORE_RETURN
+      data_type: boolean
+    - name: UNECONOMICAL_UPLIFT
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: ACTL_SERVICE_FEE_REFUND
+      data_type: double
+    - name: PAYMENT_ON_ACCOUNT_ORDER
+      data_type: boolean
+  - name: extn_kf_dcspp_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: INITIAL_PRICE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: ACTION_CODE
+      data_type: string
+    - name: ACTION
+      data_type: string
+    - name: ORIGINAL_ITEM_LINE_NO
+      data_type: int
+    - name: ORIGINAL_ITEM_FFSITE_ID
+      data_type: double
+    - name: REQ_QTY_AVAILABLE_DATE_TIME
+      data_type: date
+    - name: LEAD_TIME
+      data_type: int
+    - name: EXCHANGE_PROCESS_NAME
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CREATED_DURING_PARTIAL_SPLIT
+      data_type: int
+    - name: PDDTOTAL
+      data_type: double
+    - name: PDDTYPE
+      data_type: string
+    - name: PDDAPPLIED
+      data_type: boolean
+    - name: COST_PRICE
+      data_type: double
+    - name: IS_DISCOUNTABLE
+      data_type: boolean
+    - name: RETURN_AGREEMENT
+      data_type: string
+    - name: LAST_MODIFIED
+      data_type: timestamp
+    - name: ITEM_CATEGORY_CODE
+      data_type: string
+    - name: DEFAULT_CATEGORY_CODE
+      data_type: string
+    - name: REDUCED_VAT_RATE
+      data_type: double
+    - name: REDUCED_VAT_CODE
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: ORIGINAL_LIST_PRICE
+      data_type: double
+    - name: TAX_POINT_DATE
+      data_type: date
+  - name: extn_kf_dcspp_order
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: BQ_CLUB_CARD_ID
+      data_type: string
+    - name: ORDER_ORIGIN_SOURCE
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: BRAND
+      data_type: string
+    - name: JOB_REFERENCE
+      data_type: string
+    - name: CHANNEL
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: NEAREST_STORE_ID
+      data_type: string
+    - name: CLICK_AND_COLLECT_STORE_ID
+      data_type: string
+    - name: PRICE_LIST_ID
+      data_type: string
+    - name: GUEST_CHECKOUT_ORDER
+      data_type: boolean
+    - name: ENQUIRY_ID
+      data_type: string
+    - name: IS_DERIVED_FROM_QUOTE
+      data_type: boolean
+    - name: DERIVED_FROM_QUOTE_NO
+      data_type: string
+    - name: OFFLINE_ORDER_ID
+      data_type: string
+    - name: REFERRAL_STATUS
+      data_type: string
+    - name: ORDER_SOURCE_ID
+      data_type: string
+    - name: MASTER_ORDER
+      data_type: string
+    - name: ORDER_ORIGIN_CHANNEL
+      data_type: string
+    - name: OUTSTANDING_BALANCE
+      data_type: float
+    - name: RETURN_ORDER
+      data_type: string
+    - name: RETURN_ORDER_ID
+      data_type: string
+    - name: IS_INSTORE_ORDER
+      data_type: boolean
+    - name: IS_ECC6_ORIGIN
+      data_type: boolean
+    - name: HUB_STORE_ID
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: timestamp
+    - name: SALES_ORDER_CHANNEL
+      data_type: string
+    - name: DEVICE_TYPE
+      data_type: string
+    - name: IS_FREE_DELIVERY
+      data_type: boolean
+    - name: MIXED_BASKET
+      data_type: boolean
+  - name: extn_kf_dcspp_ship_group_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: ACTUAL_DELIVERY_DATE
+      data_type: date
+    - name: VENDOR_ID
+      data_type: string
+    - name: BOOKING_DETAILS
+      data_type: string
+    - name: FULFILMENT_SOURCE_TYPE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: COLLECTION_INFO
+      data_type: string
+    - name: PARTY_ADDRESS
+      data_type: string
+    - name: SHIPMENT_TYPE
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: PALLETCOUNT
+      data_type: string
+    - name: INITIAL_PFS_DATE
+      data_type: date
+    - name: DELIVERY_GROUP_NAME
+      data_type: string
+    - name: PROMISEDCOLLECTIONDATETIME
+      data_type: date
+    - name: PICKING_STATUS
+      data_type: string
+    - name: PICKINGDATETIME
+      data_type: date
+    - name: OUT_OF_STOCK_GROUP
+      data_type: boolean
+    - name: LAST_PFS_SUCCESS_PRIORITY
+      data_type: string
+    - name: LAST_UPDATED_TIME
+      data_type: date
+    - name: LAST_UPDATED_BY
+      data_type: string
+    - name: THREAD_ID
+      data_type: string
+    - name: REALLOCATION_STATUS
+      data_type: string
+    - name: BOOKING_MESSAGE
+      data_type: string
+    - name: MAX_LEAD_TIME
+      data_type: int
+    - name: CREATING_AGENT_ID
+      data_type: string
+    - name: PROCESSED_BY_PFS
+      data_type: boolean
+    - name: CREATING_AGENT_NAME
+      data_type: string
+    - name: LAST_PICKING_STATUS_UPDATED_DATE
+      data_type: date
+    - name: TAX_POINT_DATE
+      data_type: date
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+    - name: SALES_FISCALISATION_STATUS
+      data_type: string
+    - name: UPOS_OPERATION_ID
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: OVERRIDE_DELIVERY_CHARGE
+      data_type: string
+    - name: SALES_FISCALISATION_INITIATED_DATE
+      data_type: date
+  - name: extn_kf_dcspp_shipitem_rel_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NUMBER
+      data_type: int
+    - name: SCHEDULED_DELIVERY_DATE_TIME
+      data_type: date
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_TYPE
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: REASON_CODE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: TRACKING_ID
+      data_type: string
+    - name: STATUS_LISTNAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: ACTUAL_SHIP_DATE_TIME
+      data_type: timestamp
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: NOTES
+      data_type: string
+    - name: REASONS
+      data_type: string
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: ASN_NUMBER
+      data_type: string
+    - name: GOOD_RECEIPT_NUMBER
+      data_type: string
+    - name: SHIPMENT_DELIVERY_TYPE
+      data_type: string
+    - name: DELIVERY_QUANTITY
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: boolean
+    - name: PICKED_QUANTITY
+      data_type: int
+    - name: LOGISTICAL_ORDER_ID
+      data_type: string
+  - name: extn_kf_dcspp_tax_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: AMOUNT_INFO_ID
+      data_type: string
+    - name: TAX_RATE
+      data_type: double
+    - name: TAX_CODE
+      data_type: string
+    - name: TAX_CALCULATION_TYPE
+      data_type: string
+  - name: extn_kf_dps_contact_info_v3
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: HOUSE_NUMBER
+      data_type: decimal
+    - name: ANSWER1
+      data_type: decimal
+    - name: ANSWER2
+      data_type: decimal
+    - name: ANSWER3
+      data_type: string
+    - name: ALT_CONTACT_NAME
+      data_type: string
+    - name: ALT_CONTACT_PHONE
+      data_type: string
+    - name: MANUAL_ADDRESS_INPUT
+      data_type: decimal
+    - name: COMPANY_NUMBER
+      data_type: string
+    - name: LAST_UPDATE_DATE
+      data_type: timestamp
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: APARTMENT_NUMBER
+      data_type: string
+  - name: extn_kf_dps_user_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: id
+      data_type: string
+    - name: PREFIX
+      data_type: string
+    - name: CLASSIFICATION
+      data_type: string
+    - name: TAX_REGISTRATION_CODE
+      data_type: string
+    - name: COMPANY_NAME
+      data_type: string
+    - name: EMPLOYEE_COUNT
+      data_type: string
+    - name: online_status
+      data_type: int
+    - name: tmpresetpasswd
+      data_type: string
+    - name: IS_COMPANY_OWNER
+      data_type: boolean
+    - name: MOBILE
+      data_type: string
+    - name: CONTACT_BY
+      data_type: string
+    - name: key
+      data_type: string
+    - name: trade_other_description
+      data_type: string
+    - name: consent
+      data_type: string
+    - name: LANG
+      data_type: string
+    - name: EVENING_PHONE_NUM
+      data_type: string
+    - name: SHOW_INC_VAT_PRICE
+      data_type: boolean
+    - name: GROUP_TYPE
+      data_type: int
+    - name: CUSTOMER_TYPE
+      data_type: int
+    - name: JOB_REFERENCE_REQUIRED
+      data_type: boolean
+    - name: FAX
+      data_type: string
+    - name: EXPIRATION_PASSWORD_DATE
+      data_type: timestamp
+    - name: VIP_INDICATOR
+      data_type: boolean
+    - name: SENSITIVE_INDICATOR
+      data_type: boolean
+    - name: channel
+      data_type: string
+    - name: NEW_FOR_SAP
+      data_type: boolean
+    - name: is_password_hashed_SHA
+      data_type: boolean
+    - name: BQ_MEM_NUM
+      data_type: string
+    - name: store_id
+      data_type: string
+    - name: GUEST_CHECKOUT_USER
+      data_type: boolean
+    - name: REGISTERED_IN_GUEST_CHECKOUT
+      data_type: boolean
+    - name: vipnote_id
+      data_type: string
+    - name: IS_UNCONTACTABLE
+      data_type: boolean
+    - name: ONLINE_ACTIVATION
+      data_type: smallint
+    - name: SALES_ORGANIZATION
+      data_type: string
+    - name: LAST_ORDER_TOTAL
+      data_type: string
+    - name: LAST_PURCHASED_ITEM
+      data_type: string
+    - name: IS_SYNC_WITH_CRM
+      data_type: boolean
+    - name: SAP_STATUS_TYPE
+      data_type: int
+    - name: IS_INSTORE_CUSTOMER
+      data_type: boolean
+    - name: INVALID_LOGIN_ATTEMPT
+      data_type: smallint
+    - name: LAST_FAILED_LOGIN
+      data_type: timestamp
+    - name: LAST_EMAIL_UPDATE_DATE
+      data_type: timestamp
+    - name: company_number
+      data_type: string
+    - name: customer_security_id
+      data_type: string
+    - name: LAST_ACCOUNT_UPDATE
+      data_type: timestamp
+    - name: PAYMENT_ON_ACCOUNT_STATUS
+      data_type: int
+    - name: MEMBERSHIP_ACTIVATION_DATE
+      data_type: timestamp
+    - name: LAST_FAILED_ACTIVATION
+      data_type: timestamp
+    - name: INVALID_ACTIVATION_ATTEMPT
+      data_type: smallint
+    - name: TERMS_AND_CONDITIONS_ACCEPTED
+      data_type: boolean
+    - name: session_id
+      data_type: string
+    - name: ping_id
+      data_type: string
+    - name: LAST_FAILED_GIFTCARD_VALIDATION_Attempt
+      data_type: timestamp
+    - name: GIFTCARD_VALIDATION_COOLDOWN
+      data_type: int
+    - name: MOBILE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: PHONE_COUNTRY_DIAL_CODE
+      data_type: string
+    - name: LAST_ACTIVITY_CHANNEL
+      data_type: string
+    - name: INCOMPLETE_ORDER
+      data_type: string
+  - name: kf_article_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: ARTICLE_PRICE
+      data_type: float
+    - name: ARTICLE_PRICE_REASON
+      data_type: string
+    - name: ARTICLE_PRICE_PER_UNIT_QTY
+      data_type: float
+  - name: kf_crs_store_location_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: STORE_ID
+      data_type: string
+    - name: REGION_ID
+      data_type: string
+    - name: EXTERNAL_STORE_ID
+      data_type: string
+    - name: TRADEPOINT
+      data_type: int
+    - name: IS_TRAINING_READY_STORE
+      data_type: int
+    - name: HOMEPAGE
+      data_type: string
+    - name: SUN_OPEN
+      data_type: string
+    - name: SUN_CLOSE
+      data_type: string
+    - name: MON_OPEN
+      data_type: string
+    - name: MON_CLOSE
+      data_type: string
+    - name: TUE_OPEN
+      data_type: string
+    - name: TUE_CLOSE
+      data_type: string
+    - name: WED_OPEN
+      data_type: string
+    - name: WED_CLOSE
+      data_type: string
+    - name: THU_OPEN
+      data_type: string
+    - name: THU_CLOSE
+      data_type: string
+    - name: FRI_OPEN
+      data_type: string
+    - name: FRI_CLOSE
+      data_type: string
+    - name: SAT_OPEN
+      data_type: string
+    - name: SAT_CLOSE
+      data_type: string
+    - name: STORE_TYPE_ENUM
+      data_type: int
+    - name: STORE_PROFILE
+      data_type: int
+    - name: BRAND
+      data_type: int
+    - name: STORE_MIGRATION_DATE
+      data_type: date
+    - name: STORE_REF_CODE
+      data_type: string
+    - name: LOCALE
+      data_type: int
+    - name: JURISDICTION
+      data_type: int
+    - name: PAYMENT_TYPE
+      data_type: int
+    - name: STORE_PRICELIST
+      data_type: string
+    - name: INSTALLATION_DUMMY_ADDRESS
+      data_type: string
+    - name: SALES_ORGANIZATION
+      data_type: string
+    - name: DEFAULT_INSTALLATION_CENTRE
+      data_type: string
+    - name: INSTALLATION_CENTRE_ADMIN
+      data_type: string
+    - name: COLLECTION_MESSAGE
+      data_type: string
+    - name: OLD_EXTERNAL_STORE_ID
+      data_type: string
+    - name: ECC6_MIGRATION_DATE
+      data_type: date
+    - name: STORE_CODE
+      data_type: string
+    - name: LAST_UPDATE_DATE
+      data_type: timestamp
+    - name: RELATED_HUB
+      data_type: string
+    - name: MONDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: TUESDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: WEDNESDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: THURSDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: FRIDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: SATURDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: SUNDAY_DAYTIME_CLOSE_HOURS
+      data_type: string
+    - name: RELATED_STORE_LIST
+      data_type: string
+  - name: kf_dcspp_canceled_price_info_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: UNIT_PRICE
+      data_type: string
+    - name: AMOUNT
+      data_type: string
+    - name: CURRENCY_ID
+      data_type: string
+    - name: UNIT_PRICE_PER_QUANTITY
+      data_type: int
+    - name: UNIT_CODE
+      data_type: string
+    - name: EXTENDED_AMOUNT
+      data_type: string
+    - name: EXTENED_AMOUNT_CURRENCY_CODE
+      data_type: string
+    - name: TOTAL_AMOUNT_CURRENCY_CODE
+      data_type: string
+    - name: ORDER_DISCOUNT_SHARE
+      data_type: string
+    - name: TAX
+      data_type: string
+    - name: TAX_RATE
+      data_type: float
+  - name: kf_dcspp_canceleditem_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: PRICE_INFO
+      data_type: string
+  - name: kf_dcspp_cancelled_item_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: LINE_NO
+      data_type: int
+    - name: ORDER_ID
+      data_type: string
+    - name: ORIGINAL_QUANTITY
+      data_type: int
+    - name: SKU_ID
+      data_type: string
+    - name: DELIVERY_GROUP_CODE
+      data_type: string
+    - name: SHIPPING_METHOD
+      data_type: string
+    - name: STATUS
+      data_type: string
+    - name: SHIPPING_GROUP_ID
+      data_type: string
+    - name: FULFILLMENT_SITE_ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: TIME_STAMP_OF_CANCELLATION
+      data_type: timestamp
+    - name: RECEIVED_QUANTITY
+      data_type: int
+    - name: ALLOCATED_QUANTITY
+      data_type: int
+    - name: FULFILLMENT_DATE
+      data_type: timestamp
+    - name: LIST_PRICE
+      data_type: double
+    - name: FULFILLMENT_TYPE
+      data_type: string
+    - name: DELIVERY_GROUP
+      data_type: string
+    - name: COLLECTION_DATE
+      data_type: timestamp
+    - name: CATGORY_CODE
+      data_type: string
+    - name: VENDOR_ID
+      data_type: string
+    - name: VENDOR_ITEM_ID
+      data_type: string
+    - name: STATUS_CODE
+      data_type: string
+    - name: STATUS_LIST_NAME
+      data_type: string
+    - name: STATUS_NAME
+      data_type: string
+    - name: FULFILLMENT_SOURCE_TYPE
+      data_type: string
+    - name: DRVD_SHIP_MTHD_CAT_CODE
+      data_type: string
+    - name: DELIVERY_PRIORITY_CODE
+      data_type: string
+    - name: ITEM_CLASS_TYPE
+      data_type: string
+    - name: PARENT_LINE_NUMBER
+      data_type: int
+    - name: CANCELLED_AFTER_ZERO_ASN
+      data_type: int
+    - name: REDUCED_VAT_RATE
+      data_type: int
+    - name: CATALOG_REF_DESC
+      data_type: string
+    - name: EXTENDED_BESPOKE_SPECIFICATION
+      data_type: string
+    - name: DESIGN_PROJECT_TYPE
+      data_type: string
+    - name: USER_ID
+      data_type: string
+    - name: NOTES
+      data_type: string
+    - name: REASON_DESC
+      data_type: string
+    - name: CREATING_AGENT_NAME
+      data_type: string
+  - name: kf_dcspp_item_price_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: APPORTIONED_UNIT_PRICE
+      data_type: double
+    - name: ITEM_PRICE_INFO_ID
+      data_type: string
+    - name: RAW_APPORTIONED_UNIT_PRICE
+      data_type: double
+  - name: kf_dcspp_order_updates_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: ORDER_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_discount_card_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: discount_card_id
+      data_type: string
+    - name: card_holder_name
+      data_type: string
+    - name: card_type
+      data_type: string
+    - name: card_number
+      data_type: string
+    - name: expired_date
+      data_type: timestamp
+    - name: club_card_submarket
+      data_type: string
+    - name: club_card_signup_date
+      data_type: timestamp
+    - name: club_card_source
+      data_type: string
+    - name: club_customer_expertise
+      data_type: string
+  - name: kf_dps_discount_card_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: discount_card_id
+      data_type: string
+    - name: card_holder_name
+      data_type: string
+    - name: card_type
+      data_type: string
+    - name: card_number
+      data_type: string
+    - name: expired_date
+      data_type: timestamp
+    - name: valid_from
+      data_type: timestamp
+    - name: valid_to
+      data_type: timestamp
+    - name: club_card_submarket
+      data_type: string
+    - name: club_card_signup_date
+      data_type: timestamp
+    - name: club_card_source
+      data_type: timestamp
+    - name: club_customer_expertise
+      data_type: string
+  - name: kf_exch_item_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID
+      data_type: string
+    - name: REASON
+      data_type: string
+    - name: LINENUMBER
+      data_type: int
+  - name: kf_item_level_update_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: ITEM_CHANGE_TYPE
+      data_type: int
+    - name: REASON_CODE
+      data_type: string
+    - name: TRX_TYPE
+      data_type: string
+    - name: ADJUSTMENT
+      data_type: double
+    - name: AGENT_ID
+      data_type: string
+    - name: LOCATION_ID
+      data_type: string
+    - name: CHANGE_DATE
+      data_type: timestamp
+    - name: NOTES
+      data_type: string
+    - name: ATG_ORDER_ID
+      data_type: string
+    - name: SAP_ORDER_ID
+      data_type: string
+    - name: ORDER_TYPE
+      data_type: string
+    - name: AGENT_LOGIN
+      data_type: string
+  - name: kf_jurisdiction_details
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: JURISDICTION_DETAILS_ID
+      data_type: string
+    - name: JURISDICTION
+      data_type: string
+  - name: kf_line_updates_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ITEM_CHANGE_ID
+      data_type: string
+    - name: LINE_CHANGE_TYPE
+      data_type: int
+    - name: LINE_NUMBER
+      data_type: int
+    - name: QUANTITY
+      data_type: int
+    - name: DECREASED_QUANTITY
+      data_type: int
+    - name: LIST_PRICE
+      data_type: double
+    - name: NESTED_ITEM_QTY
+      data_type: int
+    - name: CATALOG_REF_ID
+      data_type: string
+    - name: NESTED_ITEM_LINE_NUMBER
+      data_type: int
+    - name: NEW_OUTSTANDING_BALANCE
+      data_type: double
+  - name: kf_order_discount_cards_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_ID
+      data_type: string
+    - name: DISCOUNT_CARD_ID
+      data_type: string
+  - name: kf_order_update_item_mapping_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ORDER_UPDATE_ID
+      data_type: string
+    - name: ITEM_UPDATES
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_product_auto_keywords
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PRODUCT_ID
+      data_type: string
+    - name: KEYWORD
+      data_type: string
+    - name: SEQ_NUM
+      data_type: string
+  - name: kf_profile_discount_cards_v2
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: profile_id
+      data_type: string
+    - name: discount_card_id
+      data_type: string
+  - name: kf_promotion
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: PROMOTION_ID
+      data_type: string
+    - name: PROMO_PRD_GRP
+      data_type: string
+    - name: OVERLAY_IMG_PRESET_SUFFIX
+      data_type: string
+    - name: JURISDICTION
+      data_type: int
+    - name: APPLY_TO_CUSTOMER_TYPE
+      data_type: int
+    - name: ORDER_CHANNEL
+      data_type: int
+  - name: kf_tradecard_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: CARD_ID
+      data_type: string
+    - name: EXPIRY_DATE
+      data_type: date
+    - name: CREATED_DATE
+      data_type: date
+    - name: STATUS
+      data_type: string
+    - name: TYPE
+      data_type: string
+    - name: MEMBERSHIP_NUMBER
+      data_type: string
+    - name: MEMBERSHIP_NAME
+      data_type: string
+    - name: CREATED_ONLINE
+      data_type: boolean
+  - name: kf_user_tradecard_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: USER_ID
+      data_type: string
+    - name: CARD_ID
+      data_type: string
+    - name: SEQUENCE_NUM
+      data_type: int
+  - name: kf_user_vipnotes_v1
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: VIPNOTE_ID
+      data_type: string
+    - name: AGENT_ID
+      data_type: string
+    - name: TIME_ADDED
+      data_type: date
+    - name: VIP_NOTE
+      data_type: string

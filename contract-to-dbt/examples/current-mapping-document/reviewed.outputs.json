@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "status": "review_required",
+  "input": {
+    "path": "input.xlsx",
+    "sha256": "955db9b342022edfac2ec81a0d5f9a3a18bcd6b8c4487e5996f5f0f856ba6e30",
+    "kind": "presented"
+  },
+  "outputs": [
+    {
+      "spec": "reviewed/nucleus.Dim_Campaign.xlsx",
+      "relation": {
+        "catalog": "",
+        "schema": "nucleus",
+        "table": "Dim_Campaign"
+      },
+      "mapping_rows": 2,
+      "review_count": 0,
+      "warnings": [],
+      "provenance": [],
+      "materialization": "view",
+      "data_asset": "",
+      "update_frequency": "",
+      "dependencies": [],
+      "external_sources": [
+        "raw.Campaign"
+      ],
+      "relation_logic": [
+        {
+          "join_condition": "",
+          "join_type": "",
+          "source_schema": "",
+          "source_table": "raw.Campaign",
+          "source_transform": "",
+          "temporary_name": "",
+          "where_clause": "",
+          "provenance": [
+            {
+              "sheet": "Base Object to Table Mapping",
+              "row": 2,
+              "column": "A"
+            },
+            {
+              "sheet": "Base Object to Table Mapping",
+              "row": 2,
+              "column": "B"
+            },
+            {
+              "sheet": "Base Object to Table Mapping",
+              "row": 2,
+              "column": "C"
+            }
+          ]
+        }
+      ],
+      "review_summary": {
+        "proposal": 0,
+        "human_review_required": 0,
+        "deferred": 1,
+        "accepted": 0,
+        "rejected": 0
+      },
+      "decision_ids": [
+        "example-review"
+      ]
+    },
+    {
+      "spec": "reviewed/marketing_and_behaviour.dim_campaign.xlsx",
+      "relation": {
+        "catalog": "",
+        "schema": "marketing_and_behaviour",
+        "table": "dim_campaign"
+      },
+      "mapping_rows": 2,
+      "review_count": 0,
+      "warnings": [],
+      "provenance": [],
+      "materialization": "view",
+      "data_asset": "",
+      "update_frequency": "",
+      "dependencies": [
+        "nucleus.Dim_Campaign"
+      ],
+      "external_sources": [],
+      "relation_logic": [
+        {
+          "join_condition": "",
+          "join_type": "projection",
+          "source_schema": "",
+          "source_table": "nucleus.Dim_Campaign",
+          "source_transform": "",
+          "temporary_name": "",
+          "where_clause": "",
+          "provenance": []
+        }
+      ],
+      "review_summary": {
+        "proposal": 0,
+        "human_review_required": 0,
+        "deferred": 0,
+        "accepted": 0,
+        "rejected": 0
+      },
+      "decision_ids": []
+    }
+  ],
+  "review_items": [
+    {
+      "id": "example-review",
+      "kind": "HUMAN_REVIEW_REQUIRED",
+      "severity": "medium",
+      "confidence": "deterministic",
+      "pipelines": "all",
+      "layer": "Presented",
+      "column": "",
+      "source_spec": "input.xlsx",
+      "relation": "nucleus.Dim_Campaign",
+      "spec": "",
+      "code": "",
+      "reason": "review the synthetic example",
+      "fix": null
+    }
+  ],
+  "review_fingerprint": "2e7a0a511a7c",
+  "review_summary": {
+    "proposal": 0,
+    "human_review_required": 0,
+    "deferred": 1,
+    "accepted": 0,
+    "rejected": 0
+  },
+  "mapping_rows_parsed": 4,
+  "mapping_rows_emitted": 4,
+  "source_manifest": "document.outputs.json",
+  "source_manifest_sha256": "a9363237486f710054489d4dbac02fad749cf823fe1e189633abad6123eeddb8",
+  "decision_ids": [
+    "example-review"
+  ]
+}

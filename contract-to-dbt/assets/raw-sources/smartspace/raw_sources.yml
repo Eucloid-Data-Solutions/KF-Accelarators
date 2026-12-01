@@ -1,0 +1,211 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: smartspace
+  database: native_gcp
+  meta:
+    source_system: SMARTSPACE
+    native_pattern: lakeflow_connect_database
+    predicted: true
+    type_basis: V1 cast; Lakeflow Connect maps from the source database type, confirm
+      precision
+  tables:
+  - name: file_comments
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: file_info
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: File_ID
+      data_type: int
+    - name: Creation_Date
+      data_type: timestamp
+    - name: Modified_Date
+      data_type: timestamp
+    - name: File_Name
+      data_type: string
+    - name: File_Extension
+      data_type: string
+    - name: File_Size
+      data_type: int
+    - name: Status_ID
+      data_type: int
+    - name: File_InUse
+      data_type: boolean
+    - name: Store_Hierarchy_Type_ID
+      data_type: int
+    - name: UserName
+      data_type: string
+    - name: MachineName
+      data_type: string
+    - name: Folder_ID
+      data_type: int
+    - name: Collation_Date
+      data_type: timestamp
+    - name: Plano_AdjDate
+      data_type: timestamp
+    - name: Cat_AdjDate
+      data_type: timestamp
+    - name: Custom_1
+      data_type: string
+    - name: Custom_2
+      data_type: string
+    - name: Custom_3
+      data_type: string
+    - name: Custom_4
+      data_type: string
+    - name: Custom_5
+      data_type: string
+    - name: Custom_6
+      data_type: string
+    - name: Custom_7
+      data_type: string
+    - name: Custom_8
+      data_type: string
+    - name: Custom_9
+      data_type: string
+    - name: Custom_10
+      data_type: string
+    - name: Custom_11
+      data_type: string
+    - name: Custom_12
+      data_type: string
+    - name: Custom_13
+      data_type: string
+    - name: Custom_14
+      data_type: string
+    - name: Custom_15
+      data_type: string
+    - name: Custom_16
+      data_type: string
+    - name: Custom_17
+      data_type: string
+    - name: Custom_11
+      data_type: string
+    - name: Custom_18
+      data_type: string
+    - name: Custom_19
+      data_type: string
+    - name: Custom_20
+      data_type: string
+    - name: Value_1
+      data_type: float
+    - name: Value_2
+      data_type: float
+    - name: Value_3
+      data_type: float
+    - name: Value_4
+      data_type: float
+    - name: Value_5
+      data_type: float
+    - name: Value_6
+      data_type: float
+    - name: Value_7
+      data_type: float
+    - name: Value_8
+      data_type: float
+    - name: Value_9
+      data_type: float
+    - name: Value_10
+      data_type: float
+    - name: Created_By
+      data_type: string
+    - name: Modified_By
+      data_type: string
+    - name: Force_Rebuild
+      data_type: boolean
+    - name: Application
+      data_type: smallint
+    - name: AppID
+      data_type: string
+    - name: Substitution_Date
+      data_type: timestamp
+    - name: Saving
+      data_type: boolean
+    - name: Save_Username
+      data_type: string
+    - name: Save_MachineName
+      data_type: string
+  - name: fixtures
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: fixtures_placed
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: folder_info
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: groups
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: planograms
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: sap_rf_data
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: stpl_zonelayout_info
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: stpl_zonelayout_values
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: status
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: store_address
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: store_info
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: zones
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: zones_placed
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: tstpl_fixtures_placed_parameters
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: zzzplano170815
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []
+  - name: zzz_footage_lengths
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns: []

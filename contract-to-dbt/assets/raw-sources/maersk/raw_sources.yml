@@ -1,0 +1,177 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: maersk
+  database: native_gcp
+  meta:
+    source_system: Maersk
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: banner_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: BeCode
+      data_type: string
+    - name: BannerName
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: group_icr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: Consignee
+      data_type: string
+    - name: 3PL
+      data_type: string
+    - name: SO Number
+      data_type: string
+    - name: Booking Submission Date
+      data_type: string
+    - name: Service Contact
+      data_type: string
+    - name: POL
+      data_type: string
+    - name: POD
+      data_type: string
+    - name: POA
+      data_type: string
+    - name: ORIGIN LOAD TYPE
+      data_type: string
+    - name: Dest Load Type
+      data_type: string
+    - name: CARRIER CONFIRMED BOOKING DATE
+      data_type: string
+    - name: First Confirmation Timestamp
+      data_type: string
+    - name: CONTAINER NO
+      data_type: string
+    - name: CNTR SIZE
+      data_type: string
+    - name: CONTAINER TYPE
+      data_type: string
+    - name: Air?
+      data_type: boolean
+    - name: CARRIER NAME
+      data_type: string
+    - name: VESSEL NAME
+      data_type: string
+    - name: Last Ocean Voyage
+      data_type: string
+    - name: DC - IMO Class
+      data_type: string
+    - name: BL
+      data_type: string
+    - name: Seal Number
+      data_type: string
+    - name: CONTAINER SEAL
+      data_type: string
+    - name: PO LRD
+      data_type: string
+    - name: LATEST RECEIVED DATE (LRD)
+      data_type: string
+    - name: ESTIMATED CARGO RECEIVED DATE (ECRD)
+      data_type: string
+    - name: Actual Receipt Date
+      data_type: string
+    - name: Gate In Origin-Actual
+      data_type: string
+    - name: FCR Booking Number
+      data_type: string
+    - name: POL_ETD
+      data_type: string
+    - name: POL_ATD
+      data_type: string
+    - name: ORIGINAL POA_ETA
+      data_type: string
+    - name: ASN POA_ETA
+      data_type: string
+    - name: POA_ATA
+      data_type: string
+    - name: CUSTOMS CLEARANCE DATE
+      data_type: string
+    - name: Discharge Date
+      data_type: string
+    - name: OFF QUAY DATE
+      data_type: string
+    - name: PO DC_ETA
+      data_type: string
+    - name: Haulage Booking Ref
+      data_type: string
+    - name: Booked Delivery Date
+      data_type: string
+    - name: Booked Delivery Time
+      data_type: string
+    - name: Actual DC Delivery Date
+      data_type: string
+    - name: Actual DC Delivery Time
+      data_type: string
+    - name: Container Empty Return-Actual
+      data_type: string
+    - name: Storage Start-Planned
+      data_type: string
+    - name: Off Dock Storage Location
+      data_type: string
+    - name: SAP DC
+      data_type: string
+    - name: Booked Delivery Site
+      data_type: string
+    - name: PO Number
+      data_type: string
+    - name: URGENT PO
+      data_type: string
+    - name: Priority
+      data_type: string
+    - name: VENDOR NAME
+      data_type: string
+    - name: EAN
+      data_type: string
+    - name: SAP Code
+      data_type: string
+    - name: SKU DESCRIPTION
+      data_type: string
+    - name: OSO ITEM CAT DESC
+      data_type: string
+    - name: PO Qty
+      data_type: string
+    - name: Booked Qty PO
+      data_type: string
+    - name: ACTUAL QTY
+      data_type: string
+    - name: ACTUAL CTN
+      data_type: string
+    - name: ACT_KG
+      data_type: string
+    - name: ACT_CBM
+      data_type: string
+    - name: LOAD SEQUENCE
+      data_type: int
+    - name: TEU
+      data_type: string
+    - name: Cargo Type
+      data_type: string
+    - name: Carrier Booking Number
+      data_type: string
+    - name: Package Unit
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: sitecode_mapping
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: MaerskCode
+      data_type: string
+    - name: CustomerCode
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,29 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: bdib_googleanalytics_bdib
+  database: native_gcp
+  meta:
+    source_system: GoogleAnalytics_BDIB
+    native_pattern: authored_api_pull
+    predicted: true
+    type_basis: V1 cast; JSON infers STRING unless schema hints are set
+  tables:
+  - name: der_agg_tickets_loyalty_kf
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: SalesDate
+      data_type: date
+    - name: SalesOrderNumber
+      data_type: string
+    - name: StoreCode
+      data_type: string
+    - name: CollectiveDescription
+      data_type: string
+    - name: IsLoyalty
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

@@ -1,0 +1,292 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: sfui_truecommerce
+  database: native_gcp
+  meta:
+    source_system: TrueCommerce
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: otif_sfui
+    meta:
+      v1_columns_removed: []
+      schema_evidence: missing
+    columns:
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+- name: truecommerce
+  database: native_gcp
+  meta:
+    source_system: TrueCommerce
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: cancelledpurchaseorders
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DLVLNKEY
+      data_type: string
+    - name: EXWEEK
+      data_type: string
+    - name: DLTOCOD
+      data_type: string
+    - name: SUPCOD
+      data_type: string
+    - name: ORPLCDAT
+      data_type: string
+    - name: ORNUM
+      data_type: string
+    - name: ORLIN
+      data_type: string
+    - name: ORLINREF
+      data_type: string
+    - name: LINSTS
+      data_type: string
+    - name: ITCODCUS
+      data_type: string
+    - name: ITDSCCUS
+      data_type: string
+    - name: ITCODSUP
+      data_type: string
+    - name: ITDSCSUP
+      data_type: string
+    - name: ORLNQTY
+      data_type: string
+    - name: DVLNQTY
+      data_type: string
+    - name: UNITCOST
+      data_type: string
+    - name: UOM
+      data_type: string
+    - name: RSHDATCSC
+      data_type: string
+    - name: RDVDATCSC
+      data_type: string
+    - name: ESHDATSU
+      data_type: string
+    - name: EDVDATSU
+      data_type: string
+    - name: ACTSHDAT
+      data_type: string
+    - name: ACTSHQTY
+      data_type: string
+    - name: ACTDVDAT
+      data_type: string
+    - name: ACTDVQTY
+      data_type: string
+    - name: PLCDVDAY
+      data_type: string
+    - name: ASNREF
+      data_type: string
+    - name: GRNREF
+      data_type: string
+    - name: LNCHGDAT
+      data_type: string
+    - name: CNCDAT
+      data_type: string
+    - name: ORLNKEY
+      data_type: string
+    - name: ORHDKEY
+      data_type: string
+    - name: FOBUNCST
+      data_type: string
+    - name: FOBCURR
+      data_type: string
+    - name: ORHSTC
+      data_type: string
+    - name: ORHSTD
+      data_type: string
+    - name: ORLSTC
+      data_type: string
+    - name: ORLSTD
+      data_type: string
+    - name: CONTAINER
+      data_type: string
+    - name: PLANNER
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: openpurchaseorders
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DLVLNKEY
+      data_type: string
+    - name: EXWEEK
+      data_type: string
+    - name: DLTOCOD
+      data_type: string
+    - name: SUPCOD
+      data_type: string
+    - name: ORPLCDAT
+      data_type: string
+    - name: ORNUM
+      data_type: string
+    - name: ORLIN
+      data_type: string
+    - name: ORLINREF
+      data_type: string
+    - name: LINSTS
+      data_type: string
+    - name: ITCODCUS
+      data_type: string
+    - name: ITDSCCUS
+      data_type: string
+    - name: ITCODSUP
+      data_type: string
+    - name: ITDSCSUP
+      data_type: string
+    - name: ORLNQTY
+      data_type: string
+    - name: DVLNQTY
+      data_type: string
+    - name: UNITCOST
+      data_type: string
+    - name: UOM
+      data_type: string
+    - name: RSHDATCSC
+      data_type: string
+    - name: RDVDATCSC
+      data_type: string
+    - name: ESHDATSU
+      data_type: string
+    - name: EDVDATSU
+      data_type: string
+    - name: ACTSHDAT
+      data_type: string
+    - name: ACTSHQTY
+      data_type: string
+    - name: ACTDVDAT
+      data_type: string
+    - name: ACTDVQTY
+      data_type: string
+    - name: PLCDVDAY
+      data_type: string
+    - name: ASNREF
+      data_type: string
+    - name: GRNREF
+      data_type: string
+    - name: LNCHGDAT
+      data_type: string
+    - name: CNCDAT
+      data_type: string
+    - name: ORLNKEY
+      data_type: string
+    - name: ORHDKEY
+      data_type: string
+    - name: FOBUNCST
+      data_type: string
+    - name: FOBCURR
+      data_type: string
+    - name: ORHSTC
+      data_type: string
+    - name: ORHSTD
+      data_type: string
+    - name: ORLSTC
+      data_type: string
+    - name: ORLSTD
+      data_type: string
+    - name: CONTAINER
+      data_type: string
+    - name: PLANNER
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
+  - name: receiptedpurchaseorders
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: DLVLNKEY
+      data_type: string
+    - name: EXWEEK
+      data_type: string
+    - name: DLTOCOD
+      data_type: string
+    - name: SUPCOD
+      data_type: string
+    - name: ORPLCDAT
+      data_type: string
+    - name: ORNUM
+      data_type: string
+    - name: ORLIN
+      data_type: string
+    - name: ORLINREF
+      data_type: string
+    - name: LINSTS
+      data_type: string
+    - name: ITCODCUS
+      data_type: string
+    - name: ITDSCCUS
+      data_type: string
+    - name: ITCODSUP
+      data_type: string
+    - name: ITDSCSUP
+      data_type: string
+    - name: ORLNQTY
+      data_type: string
+    - name: DVLNQTY
+      data_type: string
+    - name: UNITCOST
+      data_type: string
+    - name: UOM
+      data_type: string
+    - name: RSHDATCSC
+      data_type: string
+    - name: RDVDATCSC
+      data_type: string
+    - name: ESHDATSU
+      data_type: string
+    - name: EDVDATSU
+      data_type: string
+    - name: ACTSHDAT
+      data_type: string
+    - name: ACTSHQTY
+      data_type: string
+    - name: ACTDVDAT
+      data_type: string
+    - name: ACTDVQTY
+      data_type: string
+    - name: PLCDVDAY
+      data_type: string
+    - name: ASNREF
+      data_type: string
+    - name: GRNREF
+      data_type: string
+    - name: LNCHGDAT
+      data_type: string
+    - name: CNCDAT
+      data_type: string
+    - name: ORLNKEY
+      data_type: string
+    - name: ORHDKEY
+      data_type: string
+    - name: FOBUNCST
+      data_type: string
+    - name: FOBCURR
+      data_type: string
+    - name: ORHSTC
+      data_type: string
+    - name: ORHSTD
+      data_type: string
+    - name: ORLSTC
+      data_type: string
+    - name: ORLSTD
+      data_type: string
+    - name: CONTAINER
+      data_type: string
+    - name: PLANNER
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion

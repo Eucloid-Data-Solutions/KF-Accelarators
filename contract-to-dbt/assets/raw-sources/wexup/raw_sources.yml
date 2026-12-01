@@ -1,0 +1,49 @@
+# PREDICTED raw shape: confirm against the first native landing.
+version: 2
+sources:
+- name: cafr_wexup
+  database: native_gcp
+  meta:
+    source_system: WexUp
+    native_pattern: lakeflow_connect_sftp
+    predicted: true
+    type_basis: V1 cast; schemaless formats (csv, json) infer types on read
+  tables:
+  - name: trade_customer_loyalty_card_cafr
+    meta:
+      v1_columns_removed: []
+    columns:
+    - name: ID_ATG
+      data_type: string
+    - name: "Date adh\xE9sion"
+      data_type: string
+    - name: Magasin - Code
+      data_type: string
+    - name: "Num\xE9ro de carte de fid\xE9lit\xE9"
+      data_type: string
+    - name: "Statut fid\xE9lit\xE9"
+      data_type: string
+    - name: NAF
+      data_type: string
+    - name: Source
+      data_type: string
+    - name: Statut compte
+      data_type: string
+    - name: "\u20AC manquants avant Upgrade"
+      data_type: string
+    - name: Date de fin de statut actuel
+      data_type: string
+    - name: Date de changement du dernier statut
+      data_type: string
+    - name: Valeur du changement de statut
+      data_type: string
+    - name: "% de remise li\xE9 au statut"
+      data_type: string
+    - name: legacy_customer_atg_id
+      data_type: string
+    - name: Deletion_date
+      data_type: string
+    - name: _rescued_data
+      data_type: string
+      meta:
+        origin: native_ingestion
